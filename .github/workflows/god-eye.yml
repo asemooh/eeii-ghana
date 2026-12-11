@@ -9,16 +9,28 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: god-eye-ultimate
+  cancel-in-progress: false
+
 jobs:
   god-eye:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
+
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: "@eeiighana"
+      STATE_FILE: data/seen.json
 
     steps:
-      - name: Download GOD-EYE
+      - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Prepare Python
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -26,395 +38,390 @@ jobs:
       - name: Install dependencies
         run: pip install requests feedparser
 
-      - name: Run GOD-EYE Intelligence
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: "@eeiighana"
+      - name: Run GOD-EYE ULTIMATE
         run: |
+          mkdir -p data
           cat > god_eye.py <<'PY'
-          import os
-          import re
-          import json
-          import hashlib
-          import requests
-          import feedparser
-          from html import unescape
+          import os, re, json, time, hashlib, logging, requests, feedparser
+          from difflib import SequenceMatcher
+          from urllib.parse import urlparse
 
-          # GOD-EYE ULTIMATE
-          # Eeii Ghana automated news intelligence system
+          logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)s | %(message)s")
+
+          KEY = os.environ["GEMINI_API_KEY"]
+          BOT = os.environ["TELEGRAM_BOT_TOKEN"]
+          CHAT = os.environ["TELEGRAM_CHAT_ID"]
+          STATE_FILE = os.environ["STATE_FILE"]
+
+          CHANNEL = "https://t.me/eeiighana"
+          TAG = "#EeiiGhana"
+          MAX_GROUPS = 8
+          MAX_PENDING = 1000
+
+          S = requests.Session()
+          S.headers.update({"User-Agent": "GodEyeUltimate/2.0"})
 
           FEEDS = [
               "https://www.myjoyonline.com/feed/",
               "https://newsghana.com.gh/category/breaking-news/feed/",
               "https://newsghana.com.gh/category/entertainment/feed/",
               "https://techfocus24.com/feed/",
-              "https://news.google.com/rss/search?q=Ghana+politics+OR+Ghana+government&hl=en-GH&gl=GH&ceid=GH:en",
-              "https://news.google.com/rss/search?q=Ghana+entertainment+OR+Ghana+celebrity&hl=en-GH&gl=GH&ceid=GH:en",
-              "https://news.google.com/rss/search?q=Ghana+MTN+OR+Telecel+OR+AT+Ghana+data+bundle&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=Ghana+politics+OR+government&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=Ghana+entertainment+OR+celebrity+OR+music&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=Ghana+MTN+OR+Telecel+OR+AT+Ghana+data+bundles&hl=en-GH&gl=GH&ceid=GH:en",
               "https://news.google.com/rss/search?q=Ghana+jobs+OR+scholarships+OR+grants&hl=en-GH&gl=GH&ceid=GH:en"
           ]
 
-          MODEL = "gemini-3.8-flash"
-          GEMINI_URL = (
-              "https://generativelanguage.googleapis.com/v1beta/models/"
-              + MODEL + ":generateContent"
-          )
-
-          SEEN_FILE = "data/seen.json"
-          MAX_STORIES_PER_RUN = 3
-          MAX_SEEN = 3000
-
-          api_key = os.environ.get("GEMINI_API_KEY", "")
-          bot_token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
-          chat_id = os.environ.get("TELEGRAM_CHAT_ID", "")
-
-          if not api_key or not bot_token or not chat_id:
-              raise RuntimeError("A required GitHub Actions secret is missing.")
-
-          os.makedirs("data", exist_ok=True)
-
-          try:
-              with open(SEEN_FILE, "r", encoding="utf-8") as file:
-                  seen_list = json.load(file)
-                  if not isinstance(seen_list, list):
-                      seen_list = []
-          except (FileNotFoundError, json.JSONDecodeError):
-              seen_list = []
-
-          seen = set(seen_list)
+          def request(method, url, **kwargs):
+              timeout = kwargs.pop("timeout", 60)
+              last = None
+              for attempt in range(4):
+                  try:
+                      r = S.request(method, url, timeout=timeout, **kwargs)
+                      if r.status_code in (408, 429, 500, 502, 503, 504):
+                          last = Exception("Temporary HTTP " + str(r.status_code))
+                          if attempt < 3:
+                              time.sleep(2 ** (attempt + 1))
+                              continue
+                      r.raise_for_status()
+                      return r
+                  except (requests.Timeout, requests.ConnectionError) as e:
+                      last = e
+                      if attempt < 3:
+                          time.sleep(2 ** (attempt + 1))
+              raise last or Exception("Request failed")
 
           def clean(value):
               value = re.sub(r"<[^>]*>", " ", str(value or ""))
-              value = unescape(value)
               return re.sub(r"\s+", " ", value).strip()
 
-          def valid_url(url):
-              return bool(
-                  url and isinstance(url, str)
-                  and url.startswith(("https://", "http://"))
-              )
+          def sid(url):
+              url = re.sub(r"[?#].*$", "", (url or "").strip())
+              return hashlib.sha256(url.encode()).hexdigest()
 
           def get_media(entry):
-              items = []
+              candidates = []
+              for field in ("media_content", "media_thumbnail", "enclosures", "links"):
+                  for item in entry.get(field, []) or []:
+                      if not isinstance(item, dict):
+                          continue
+                      url = item.get("url") or item.get("href")
+                      kind = item.get("type", "")
+                      if url and (kind.startswith(("image/", "video/")) or field != "links"):
+                          candidates.append((url, kind))
+              for url, kind in candidates:
+                  if url.startswith(("https://", "http://")):
+                      return {"url": url, "type": kind}
+              return None
 
-              for item in entry.get("media_content", []):
-                  items.append(item)
-
-              for item in entry.get("enclosures", []):
-                  items.append(item)
-
-              for item in entry.get("links", []):
-                  if item.get("rel") == "enclosure":
-                      items.append(item)
-
-              for item in items:
-                  url = item.get("url") or item.get("href") or ""
-                  kind = (item.get("type") or "").lower()
-
-                  if not valid_url(url):
-                      continue
-
-                  if "video" in kind or re.search(
-                      r"\.(mp4|mov|webm)(\?|$)", url, re.I
-                  ):
-                      return url, "video"
-
-                  if "image" in kind or re.search(
-                      r"\.(jpg|jpeg|png|webp)(\?|$)", url, re.I
-                  ):
-                      return url, "photo"
-
-              content = entry.get("summary", "")
-              match = re.search(
-                  r'<img[^>]+src=["\']([^"\']+)["\']',
-                  content,
-                  re.I
-              )
-
-              if match and valid_url(match.group(1)):
-                  return match.group(1), "photo"
-
-              return "", ""
-
-          def collect_stories():
-              stories = []
-
+          def fetch_feeds():
+              found = []
               for feed_url in FEEDS:
                   try:
-                      feed = feedparser.parse(feed_url)
-
-                      for entry in feed.entries[:8]:
-                          title = clean(entry.get("title", ""))
-                          link = entry.get("link", "")
-                          summary = clean(
-                              entry.get("summary", "")
-                          )
-
-                          if not title or not valid_url(link):
+                      response = request("GET", feed_url, timeout=30)
+                      feed = feedparser.parse(response.content)
+                      source = clean(feed.feed.get("title") or urlparse(feed_url).netloc)
+                      for entry in feed.entries[:25]:
+                          title = clean(entry.get("title"))
+                          link = (entry.get("link") or "").strip()
+                          if not title or not link or not link.startswith(("https://", "http://")):
                               continue
-
-                          key = hashlib.sha256(
-                              link.encode("utf-8")
-                          ).hexdigest()
-
-                          if key in seen:
-                              continue
-
-                          media_url, media_type = get_media(entry)
-
-                          stories.append({
-                              "key": key,
-                              "title": title,
+                          found.append({
+                              "id": sid(link),
+                              "title": title[:300],
+                              "summary": clean(entry.get("summary") or entry.get("description"))[:1800],
                               "link": link,
-                              "summary": summary[:2500],
-                              "media_url": media_url,
-                              "media_type": media_type,
-                              "source": clean(
-                                  feed.feed.get("title", "News source")
-                              )
+                              "source": source[:100],
+                              "media": get_media(entry)
                           })
+                      logging.info("Checked feed: %s", source)
+                  except Exception as e:
+                      logging.warning("Feed failed: %s", str(e)[:200])
+              return found
 
-                  except Exception as error:
-                      print(
-                          "Feed unavailable:",
-                          feed_url,
-                          str(error)[:180]
-                      )
-
-              unique = {}
-              for story in stories:
-                  unique[story["key"]] = story
-
-              return list(unique.values())
-
-          def analyse_story(story):
-              prompt = (
-                  "You are GOD-EYE, the editorial intelligence assistant "
-                  "for Eeii Ghana, a Ghana-focused news channel. "
-                  "Review the supplied story carefully. "
-                  "Reject advertisements, spam, duplicate-like filler, "
-                  "unsubstantiated rumours and stories without enough "
-                  "information. Do not invent facts, names, quotes, "
-                  "figures or dates. Attribute allegations to their "
-                  "source. Never present an allegation as proven fact. "
-                  "Prioritise important Ghana news, politics, public "
-                  "affairs, entertainment, celebrity stories, viral "
-                  "developments, technology, telecom offers, jobs, "
-                  "scholarships and genuine opportunities. "
-                  "If the story is useful and credible enough to share, "
-                  "set publish to true. Otherwise set it to false. "
-                  "Write a clear, engaging headline and concise caption. "
-                  "Use no more than 650 characters for the caption. "
-                  "Do not claim independent verification. "
-                  "Return valid JSON only, with the keys publish, "
-                  "caption and category. "
-                  "The publish value must be true or false. "
-                  "The caption and category must be strings. "
-                  "\n\nSOURCE: " + story["source"] +
-                  "\nHEADLINE: " + story["title"] +
-                  "\nDETAILS: " + story["summary"] +
-                  "\nORIGINAL LINK: " + story["link"]
-              )
-
-              response = requests.post(
-                  GEMINI_URL,
-                  headers={
-                      "x-goog-api-key": api_key,
-                      "Content-Type": "application/json"
-                  },
-                  json={
-                      "contents": [{
-                          "parts": [{"text": prompt}]
-                      }],
-                      "generationConfig": {
-                          "temperature": 0.2,
-                          "responseMimeType": "application/json"
+          def load_state():
+              try:
+                  with open(STATE_FILE, encoding="utf-8") as f:
+                      data = json.load(f)
+                  if isinstance(data, list):
+                      return {"seen": [sid(x) for x in data], "pending": []}
+                  if isinstance(data, dict):
+                      return {
+                          "seen": data.get("seen", []),
+                          "pending": data.get("pending", [])
                       }
-                  },
-                  timeout=90
+              except Exception:
+                  pass
+              return {"seen": [], "pending": []}
+
+          def save_state(state):
+              os.makedirs(os.path.dirname(STATE_FILE), exist_ok=True)
+              temp = STATE_FILE + ".tmp"
+              with open(temp, "w", encoding="utf-8") as f:
+                  json.dump(state, f, ensure_ascii=False, indent=2)
+              os.replace(temp, STATE_FILE)
+
+          def add_stories(state, stories):
+              seen = set(state["seen"])
+              queued = {x.get("id") for x in state["pending"]}
+              added = 0
+              for story in stories:
+                  if story["id"] not in seen and story["id"] not in queued:
+                      state["pending"].append(story)
+                      queued.add(story["id"])
+                      added += 1
+              state["pending"] = state["pending"][-MAX_PENDING:]
+              logging.info("New stories queued: %s", added)
+
+          def words(title):
+              ignored = {"the", "a", "an", "and", "or", "of", "to", "in", "for", "on", "at", "by", "with", "is", "are", "from", "after"}
+              return set(re.findall(r"[a-z0-9]+", title.lower())) - ignored
+
+          def similar(a, b):
+              x, y = words(a), words(b)
+              if not x or not y:
+                  return False
+              overlap = len(x & y) / max(1, len(x | y))
+              ratio = SequenceMatcher(None, a.lower(), b.lower()).ratio()
+              return overlap >= 0.48 or ratio >= 0.76
+
+          def group_stories(stories):
+              groups = []
+              for story in stories:
+                  for group in groups:
+                      if any(similar(story["title"], other["title"]) for other in group):
+                          group.append(story)
+                          break
+                  else:
+                      groups.append([story])
+              return groups
+
+          def choose_model():
+              r = request(
+                  "GET",
+                  "https://generativelanguage.googleapis.com/v1beta/models",
+                  headers={"x-goog-api-key": KEY},
+                  timeout=30
               )
+              available = [
+                  m["name"] for m in r.json().get("models", [])
+                  if "generateContent" in m.get("supportedGenerationMethods", [])
+                  and "flash" in m.get("name", "").lower()
+                  and "embedding" not in m.get("name", "").lower()
+              ]
+              if not available:
+                  raise Exception("No available Gemini Flash model supports generateContent.")
+              preferred = [
+                  "models/gemini-3.8-flash",
+                  "models/gemini-3.5-flash-lite",
+                  "models/gemini-3-flash-preview",
+                  "models/gemini-2.5-flash"
+              ]
+              for name in preferred:
+                  if name in available:
+                      logging.info("Selected Gemini model: %s", name)
+                      return name
+              available.sort()
+              logging.info("Selected available Gemini model: %s", available[0])
+              return available[0]
 
-              if not response.ok:
-                  raise RuntimeError(
-                      "Gemini API error "
-                      + str(response.status_code)
-                      + ": " + response.text[:500]
-                  )
+          def analyse(model, group):
+              reports = [{
+                  "headline": x["title"],
+                  "publisher": x["source"],
+                  "details": x["summary"][:1200],
+                  "article_url_for_internal_comparison_only": x["link"]
+              } for x in group[:8]]
 
-              data = response.json()
-              candidates = data.get("candidates", [])
+              prompt = """
+          You are GOD-EYE ULTIMATE, an editorial and news-verification assistant
+          for the Ghanaian Telegram channel Eeii Ghana.
 
+          Compare these reports. Identify matching stories, agreement, conflicts,
+          and whether sources appear independent or merely repeat one report.
+
+          Rules:
+          - Do not invent facts, quotes, dates, names or numbers.
+          - Do not treat copied reports as independent confirmation.
+          - Do not publish serious unverified allegations as facts.
+          - Be especially careful with crime, emergencies, health and politics.
+          - Reject spam, misleading claims, irrelevant items and adverts.
+          - Cover useful Ghana news, politics, entertainment, celebrity stories,
+            viral events, public information, jobs, scholarships, grants and
+            relevant technology or telecom updates.
+          - One credible report may support a straightforward announcement,
+            but never claim multiple-source confirmation unless justified.
+          - Write concise, engaging, natural English for Ghanaian readers.
+          - Produce a strong headline and informative details.
+          - Do not include source names, citations, website links, URLs,
+            social-media links, hashtags or a channel promotion in the caption.
+          - Return ONLY JSON in this exact format:
+            {"publish": true, "caption": "Complete news post"}
+          - Set publish=false if the story should not be published.
+
+          REPORTS:
+          """ + json.dumps(reports, ensure_ascii=False)
+
+              body = {
+                  "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                  "generationConfig": {
+                      "temperature": 0.25,
+                      "responseMimeType": "application/json",
+                      "maxOutputTokens": 1200
+                  }
+              }
+              endpoint = "https://generativelanguage.googleapis.com/v1beta/" + model + ":generateContent"
+              r = request(
+                  "POST", endpoint,
+                  headers={"Content-Type": "application/json", "x-goog-api-key": KEY},
+                  json=body, timeout=90
+              )
+              candidates = r.json().get("candidates", [])
               if not candidates:
-                  raise RuntimeError("Gemini returned no answer.")
-
-              parts = candidates[0].get(
-                  "content", {}
-              ).get("parts", [])
-
-              output = "".join(
-                  part.get("text", "") for part in parts
-              ).strip()
-
-              output = re.sub(
-                  r"^```(?:json)?\s*|\s*```$",
-                  "",
-                  output,
-                  flags=re.I
-              )
-
+                  raise Exception("Gemini returned no candidates.")
+              parts = candidates[0].get("content", {}).get("parts", [])
+              output = "".join(p.get("text", "") for p in parts if isinstance(p, dict)).strip()
+              output = re.sub(r"^```(?:json)?\s*|\s*```$", "", output)
               result = json.loads(output)
-
               if not isinstance(result.get("publish"), bool):
-                  raise RuntimeError("Gemini returned an invalid decision.")
-
+                  raise Exception("Invalid Gemini publish result.")
               return result
 
-          def send_telegram(story, decision):
-              caption = clean(decision.get("caption", ""))
+          def clean_caption(value):
+              value = clean(value)
+              value = re.sub(r"\[([^\]]+)\]\((?:https?://|www\.)[^)]+\)", r"\1", value)
+              value = re.sub(r"https?://\S+|www\.\S+", "", value, flags=re.I)
+              value = re.sub(r"(?<!\w)#[A-Za-z0-9_]+", "", value)
+              value = re.sub(r"(?im)^\s*(source|read more|link|website)\s*:\s*.*$", "", value)
+              return re.sub(r"\s+", " ", value).strip()[:850]
 
-              if not caption:
+          def final_text(caption):
+              return (
+                  caption
+                  + "\n\nFollow Eeii Ghana for more updates.\n\n"
+                  + CHANNEL
+                  + "\n\n"
+                  + TAG
+              )
+
+          def telegram_text(caption):
+              url = "https://api.telegram.org/bot" + BOT + "/sendMessage"
+              r = request("POST", url, json={
+                  "chat_id": CHAT,
+                  "text": final_text(caption),
+                  "disable_web_page_preview": True
+              }, timeout=45)
+              if not r.json().get("ok"):
+                  raise Exception("Telegram text message failed.")
+
+          def telegram_media(caption, media):
+              if not media or not media.get("url"):
                   return False
 
-              category = clean(
-                  decision.get("category", "Ghana Trending")
+              kind = media.get("type", "").lower()
+              media_url = media["url"]
+              is_video = (
+                  "video" in kind
+                  or re.search(r"\.(mp4|mov|webm)(?:$|\?)", media_url, re.I)
               )
-
-              hashtags = (
-                  "\n\n#EeiiGhana #GhanaNews #GhanaTrending"
-              )
-
-              message = (
-                  caption
-                  + "\n\nSource: " + story["source"]
-                  + "\nRead more: " + story["link"]
-                  + hashtags
-              )
-
-              api = (
-                  "https://api.telegram.org/bot"
-                  + bot_token + "/"
-              )
-
-              media_url = story["media_url"]
-              media_type = story["media_type"]
-
-              if media_url and len(caption) < 700:
-                  method = (
-                      "sendVideo" if media_type == "video"
-                      else "sendPhoto"
-                  )
-                  field = (
-                      "video" if media_type == "video"
-                      else "photo"
-                  )
-
-                  try:
-                      result = requests.post(
-                          api + method,
-                          json={
-                              "chat_id": chat_id,
-                              field: media_url,
-                              "caption": (
-                                  caption
-                                  + "\n\n" + story["link"]
-                                  + hashtags
-                              )
-                          },
-                          timeout=60
-                      )
-
-                      if result.ok and result.json().get("ok"):
-                          print("Published with media:", story["title"])
-                          return True
-
-                      print(
-                          "Media delivery unavailable; trying text:",
-                          result.text[:200]
-                      )
-
-                  except Exception as error:
-                      print("Media delivery error:", str(error)[:200])
+              field = "video" if is_video else "photo"
+              method = "sendVideo" if is_video else "sendPhoto"
+              url = "https://api.telegram.org/bot" + BOT + "/" + method
 
               try:
-                  result = requests.post(
-                      api + "sendMessage",
-                      json={
-                          "chat_id": chat_id,
-                          "text": message,
-                          "link_preview_options": {
-                              "is_disabled": False
-                          }
-                      },
-                      timeout=40
-                  )
-
-                  if result.ok and result.json().get("ok"):
-                      print("Published text story:", story["title"])
+                  # Telegram accepts a publicly accessible media URL as a form field.
+                  r = request("POST", url, data={
+                      "chat_id": CHAT,
+                      field: media_url,
+                      "caption": final_text(caption)
+                  }, timeout=90)
+                  if r.json().get("ok"):
                       return True
-
-                  print("Telegram error:", result.text[:300])
-
-              except Exception as error:
-                  print("Telegram connection error:", str(error)[:250])
-
+                  logging.warning("Telegram could not fetch this media URL.")
+              except Exception as e:
+                  logging.warning("Media delivery failed: %s", str(e)[:200])
               return False
 
-          print("GOD-EYE ULTIMATE starting...")
-          stories = collect_stories()
-          print("New stories discovered:", len(stories))
+          def finish_group(state, group):
+              done = {x["id"] for x in group}
+              state["pending"] = [x for x in state["pending"] if x.get("id") not in done]
+              state["seen"] = list(dict.fromkeys(state["seen"] + list(done)))[-20000:]
 
-          published = 0
-          processed = 0
+          def main():
+              if not KEY or not BOT:
+                  raise Exception("Required GitHub secrets are missing.")
 
-          for story in stories[:MAX_STORIES_PER_RUN]:
-              print("Analysing:", story["title"])
+              state = load_state()
+              logging.info("GOD-EYE ULTIMATE started.")
+              logging.info("Existing queue: %s", len(state["pending"]))
 
-              try:
-                  decision = analyse_story(story)
+              fresh = fetch_feeds()
+              logging.info("Stories discovered: %s", len(fresh))
+              add_stories(state, fresh)
+              save_state(state)
 
-                  if not decision["publish"]:
-                      print("AI filtered story:", story["title"])
-                      seen.add(story["key"])
-                      processed += 1
-                      continue
+              if not state["pending"]:
+                  logging.info("No stories waiting.")
+                  return
 
-                  if send_telegram(story, decision):
-                      seen.add(story["key"])
+              model = choose_model()
+              groups = group_stories(state["pending"])
+              logging.info("Story groups waiting: %s", len(groups))
+
+              processed = published = failed = 0
+
+              for group in groups[:MAX_GROUPS]:
+                  try:
+                      logging.info("Comparing: %s", group[0]["title"][:150])
+                      result = analyse(model, group)
+
+                      if not result["publish"]:
+                          logging.info("Story rejected by editorial checks.")
+                          finish_group(state, group)
+                          save_state(state)
+                          processed += 1
+                          continue
+
+                      caption = clean_caption(result.get("caption", ""))
+                      if len(caption) < 30:
+                          raise Exception("Generated caption was too short.")
+
+                      media = next((x["media"] for x in group if x.get("media")), None)
+
+                      if not telegram_media(caption, media):
+                          telegram_text(caption)
+
+                      finish_group(state, group)
+                      save_state(state)
                       published += 1
                       processed += 1
+                      logging.info("Published to Eeii Ghana.")
+                      time.sleep(2)
 
-              except Exception as error:
-                  print(
-                      "Story processing failed:",
-                      story["title"],
-                      str(error)[:400]
-                  )
+                  except Exception as e:
+                      failed += 1
+                      logging.error("Group kept in queue for retry: %s", str(e)[:250])
+                      save_state(state)
 
-          with open(SEEN_FILE, "w", encoding="utf-8") as file:
-              json.dump(
-                  list(seen)[-MAX_SEEN:],
-                  file,
-                  indent=2,
-                  ensure_ascii=False
-              )
+              logging.info("Run complete | processed=%s | published=%s | failed=%s | queued=%s",
+                           processed, published, failed, len(state["pending"]))
 
-          print("GOD-EYE run completed.")
-          print("Stories processed:", processed)
-          print("Stories published:", published)
-          print("Stories remembered:", len(seen))
+          if __name__ == "__main__":
+              main()
           PY
 
           python god_eye.py
 
-      - name: Save story history
+      - name: Save GOD-EYE queue and memory
         if: always()
         run: |
           git config user.name "GOD-EYE ULTIMATE"
           git config user.email "god-eye-bot@users.noreply.github.com"
           git add data/seen.json
-          git diff --cached --quiet || (
-            git commit -m "GOD-EYE: update story history" &&
+          if git diff --cached --quiet; then
+            echo "No state changes to save."
+          else
+            git commit -m "Update GOD-EYE news queue and memory"
             git push
-          )
+          fi
 
