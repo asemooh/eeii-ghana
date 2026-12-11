@@ -21,7 +21,7 @@ jobs:
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-      TELEGRAM_CHAT_ID: "@eeiighana"
+      TELEGRAM_CHAT_ID: "-1005811379212"
       STATE_FILE: data/seen.json
 
     steps:
