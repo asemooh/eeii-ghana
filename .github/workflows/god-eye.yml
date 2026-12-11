@@ -1,0 +1,216 @@
+
+name: GOD-EYE ULTIMATE
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  god-eye:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: pip install requests feedparser
+
+      - name: GOD-EYE intelligence engine
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: "@eeiighana"
+        run: |
+          cat > god_eye.py <<'PY'
+          import os, json, re, hashlib, subprocess
+          import requests, feedparser
+          from html import unescape
+
+          FEEDS = [
+              "https://www.myjoyonline.com/feed/",
+              "https://newsghana.com.gh/category/breaking-news/feed/",
+              "https://newsghana.com.gh/category/entertainment/feed/",
+              "https://techfocus24.com/feed/"
+          ]
+
+          SEEN_FILE = "data/seen.json"
+          os.makedirs("data", exist_ok=True)
+
+          try:
+              with open(SEEN_FILE, "r") as f:
+                  seen = set(json.load(f))
+          except Exception:
+              seen = set()
+
+          api_key = os.environ["GEMINI_API_KEY"]
+          bot_token = os.environ["TELEGRAM_BOT_TOKEN"]
+          chat_id = os.environ["TELEGRAM_CHAT_ID"]
+
+          def clean(text):
+              text = re.sub(r"<[^>]+>", " ", text or "")
+              return re.sub(r"\s+", " ", unescape(text)).strip()
+
+          def get_media(entry):
+              for item in entry.get("media_content", []):
+                  url = item.get("url", "")
+                  if url.startswith("https://"):
+                      return url, item.get("type", "")
+              for item in entry.get("enclosures", []):
+                  url = item.get("href") or item.get("url", "")
+                  if url.startswith("https://"):
+                      return url, item.get("type", "")
+              return "", ""
+
+          candidates = []
+          for feed_url in FEEDS:
+              try:
+                  feed = feedparser.parse(feed_url)
+                  for entry in feed.entries[:8]:
+                      title = clean(entry.get("title", ""))
+                      link = entry.get("link", "")
+                      summary = clean(entry.get("summary", ""))
+                      if not title or not link:
+                          continue
+                      key = hashlib.sha256(link.encode()).hexdigest()
+                      if key not in seen:
+                          media, media_type = get_media(entry)
+                          candidates.append({
+                              "key": key, "title": title, "link": link,
+                              "summary": summary[:1800],
+                              "media": media, "media_type": media_type,
+                              "source": feed.feed.get("title", "News source")
+                          })
+              except Exception as error:
+                  print("Feed problem:", feed_url, str(error)[:200])
+
+          candidates = candidates[:4]
+          print("New stories found:", len(candidates))
+
+          for story in candidates:
+              prompt = f"""
+          You are GOD-EYE, the editorial assistant for Eeii Ghana.
+          Review this RSS story and decide whether it is suitable for a Ghana-focused
+          news and trending Telegram channel.
+
+          Only publish genuine, newsworthy stories. Reject adverts, duplicate-like
+          filler, unclear headlines and stories with too little information.
+          Do not invent facts, quotes, dates, figures or allegations.
+          Do not claim independent verification. Keep allegations attributed to
+          the source. Avoid presenting rumours as facts.
+
+          Return JSON only:
+          {{"publish": true or false, "caption": "A short, engaging post of
+          no more than 650 characters, with a clear headline and brief explanation."}
+
+          Source: {story['source']}
+          Headline: {story['title']}
+          Details: {story['summary']}
+          Original link: {story['link']}
+          """
+
+              try:
+                  response = requests.post(
+                      "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent",
+                      headers={"x-goog-api-key": api_key},
+                      json={
+                          "contents": [{"parts": [{"text": prompt}]}],
+                          "generationConfig": {
+                              "temperature": 0.2,
+                              "responseMimeType": "application/json",
+                              "responseSchema": {
+                                  "type": "OBJECT",
+                                  "properties": {
+                                      "publish": {"type": "BOOLEAN"},
+                                      "caption": {"type": "STRING"}
+                                  },
+                                  "required": ["publish", "caption"]
+                              }
+                          }
+                      },
+                      timeout=60
+                  )
+                  response.raise_for_status()
+                  result = response.json()["candidates"][0]["content"]["parts"][0]["text"]
+                  decision = json.loads(result)
+              except Exception as error:
+                  print("AI analysis failed:", str(error)[:300])
+                  continue
+
+              if not decision.get("publish"):
+                  seen.add(story["key"])
+                  print("Filtered out:", story["title"])
+                  continue
+
+              caption = clean(decision.get("caption", ""))
+              if not caption:
+                  continue
+
+              message = caption + "\n\nRead more: " + story["link"]
+              telegram = f"https://api.telegram.org/bot{bot_token}/"
+
+              sent = False
+              media = story["media"]
+              media_type = story["media_type"].lower()
+
+              if media and len(caption) < 850:
+                  method = "sendVideo" if "video" in media_type else "sendPhoto"
+                  field = "video" if method == "sendVideo" else "photo"
+                  try:
+                      r = requests.post(
+                          telegram + method,
+                          json={
+                              "chat_id": chat_id,
+                              field: media,
+                              "caption": caption + "\n\n" + story["link"]
+                          },
+                          timeout=45
+                      )
+                      sent = r.ok and r.json().get("ok", False)
+                  except Exception:
+                      sent = False
+
+              if not sent:
+                  try:
+                      r = requests.post(
+                          telegram + "sendMessage",
+                          json={
+                              "chat_id": chat_id,
+                              "text": message,
+                              "link_preview_options": {"is_disabled": False}
+                          },
+                          timeout=30
+                      )
+                      sent = r.ok and r.json().get("ok", False)
+                  except Exception:
+                      sent = False
+
+              if sent:
+                  seen.add(story["key"])
+                  print("Published:", story["title"])
+              else:
+                  print("Telegram delivery failed:", story["title"])
+
+          with open(SEEN_FILE, "w") as f:
+              json.dump(sorted(seen), f, indent=2)
+          PY
+
+          python god_eye.py
+
+      - name: Save processed stories
+        run: |
+          git config user.name "GOD-EYE Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/seen.json
+          git diff --cached --quiet || (
+            git commit -m "GOD-EYE: save processed stories" &&
+            git push
+          )
