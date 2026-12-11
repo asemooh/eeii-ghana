@@ -61,16 +61,61 @@ jobs:
           S = requests.Session()
           S.headers.update({"User-Agent": "GodEyeUltimate/2.0"})
 
+          
           FEEDS = [
+              # Direct Ghanaian publisher feeds
               "https://www.myjoyonline.com/feed/",
-              "https://newsghana.com.gh/category/breaking-news/feed/",
+              "https://cdn.ghanaweb.com/feed/newsfeed.xml",
+              "https://newsghana.com.gh/feed/",
+              "https://newsghana.com.gh/category/ghana-news/politics/feed/",
               "https://newsghana.com.gh/category/entertainment/feed/",
+              "https://newsghana.com.gh/category/sports-news/feed/",
               "https://techfocus24.com/feed/",
-              "https://news.google.com/rss/search?q=Ghana+politics+OR+government&hl=en-GH&gl=GH&ceid=GH:en",
-              "https://news.google.com/rss/search?q=Ghana+entertainment+OR+celebrity+OR+music&hl=en-GH&gl=GH&ceid=GH:en",
-              "https://news.google.com/rss/search?q=Ghana+MTN+OR+Telecel+OR+AT+Ghana+data+bundles&hl=en-GH&gl=GH&ceid=GH:en",
-              "https://news.google.com/rss/search?q=Ghana+jobs+OR+scholarships+OR+grants&hl=en-GH&gl=GH&ceid=GH:en"
+              "https://rss.modernghana.com/news.xml",
+              "https://rss.modernghana.com/sports.xml",
+              "https://rss.modernghana.com/entertainment.xml",
+
+              # Major Ghanaian newsrooms discovered through Google News
+              "https://news.google.com/rss/search?q=site%3Acitinewsroom.com+Ghana&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=site%3A3news.com+Ghana&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=site%3Agraphic.com.gh+Ghana&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=site%3Aadomonline.com+Ghana&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=site%3Apeacefmonline.com+Ghana&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=site%3Apulse.com.gh+Ghana&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=site%3Agna.org.gh+Ghana&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=site%3Aonuaonline.com+Ghana&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=site%3Aghanaiantimes.com.gh+Ghana&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=site%3Agbcghanaonline.com+Ghana&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=site%3Abftonline.com+Ghana&hl=en-GH&gl=GH&ceid=GH:en",
+
+              # Politics, government and Parliament
+              "https://news.google.com/rss/search?q=Ghana+politics+government+Parliament+minister&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=Ghana+Mahama+NDC+NPP+political+controversy&hl=en-GH&gl=GH&ceid=GH:en",
+
+              # Entertainment, celebrities, music and viral stories
+              "https://news.google.com/rss/search?q=Ghana+entertainment+celebrity+gossip&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=Ghana+music+artist+showbiz+trending&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=Ghana+viral+video+trending+social+media&hl=en-GH&gl=GH&ceid=GH:en",
+
+              # Sports and football
+              "https://news.google.com/rss/search?q=Ghana+Black+Stars+football+sports&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=Ghana+Premier+League+players+transfers&hl=en-GH&gl=GH&ceid=GH:en",
+
+              # Telecoms, technology and digital services
+              "https://news.google.com/rss/search?q=Ghana+MTN+Telecel+AT+Ghana+data+bundles&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=Ghana+technology+internet+mobile+money+cybersecurity&hl=en-GH&gl=GH&ceid=GH:en",
+
+              # Education, jobs, scholarships and public notices
+              "https://news.google.com/rss/search?q=Ghana+education+GES+WAEC+schools+examinations&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=Ghana+jobs+vacancies+recruitment&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=Ghana+scholarships+grants+admissions&hl=en-GH&gl=GH&ceid=GH:en",
+
+              # Public safety, health and business
+              "https://news.google.com/rss/search?q=Ghana+police+crime+accident+emergency&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=Ghana+health+hospital+public+health&hl=en-GH&gl=GH&ceid=GH:en",
+              "https://news.google.com/rss/search?q=Ghana+business+economy+prices+cost+of+living&hl=en-GH&gl=GH&ceid=GH:en"
           ]
+
 
           def request(method, url, **kwargs):
               timeout = kwargs.pop("timeout", 60)
