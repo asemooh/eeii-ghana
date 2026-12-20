@@ -140,1085 +140,13 @@
     "0aa4d43c6f783c5ffd29eea572ab4a98d974c4b104ba9b60d3af8410ff9ac710",
     "50c47b4fd7f667156be1a450b30b188d0ecb3376787d23541ff7635c39ed71a7",
     "0dcf92ec9cbe40962d9657f6c4600562e148aac24974ef8ca5529b9784be2fb6",
-    "0de7394f9800ec4867c3f77f1b0a23dc3c4b7bc0add1d4c8562d4af0d7f797d4"
+    "0de7394f9800ec4867c3f77f1b0a23dc3c4b7bc0add1d4c8562d4af0d7f797d4",
+    "054238789f4e9afa791011c7a7f9a9687c9d8082158b4974d9b98dfde23b4f60",
+    "6e2a53dfc42457283aa134d62ca6b444fe1221ad0d0b2dca139faba3dbce19f7",
+    "3940e9868d262e6a9538f94a3e142ce619f7c8ddf5f8b28b609ffc4e1bc24c53",
+    "c1fd01cbd4ab364a534c8bb78ad2e3bc208ed3e9009d7d41e8ae5b0f3933b21d"
   ],
   "pending": [
-    {
-      "id": "f4c703edae5758e3e7501904338a3e4ba88f3420da221e3bcd6e74ed027a454d",
-      "title": "Stanbic Bank’s Stars Of Hope Illuminate Danquah Circle",
-      "summary": "The spirit of the festive season came alive at Danquah Circle on Wednesday evening as Stanbic Bank Ghana and the La Dade-Kotopon Municipal Assembly officially switched on the Christmas lights…",
-      "link": "https://newsghana.com.gh/stanbic-banks-stars-of-hope-illuminate-danquah-circle/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "3ba19bc54bba3374d965984c6999ee0f1778dc3ec53708d37012ab74c6bd1c99",
-      "title": "Greek court upholds convictions for Lesvos attack on journalist",
-      "summary": "A Mytilene appeals court upheld convictions over the 2020 Lesvos attack on photojournalist Michael Trammer and racist violence against 50 refugees.",
-      "link": "https://newsghana.com.gh/lesvos-appeal-court-journalist-refugees-attack/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "3bcad7bfb686126cca3d9864355dd89cbd130d625816621147429551c13a296c",
-      "title": "ECOWAS electricity project closes after reaching 490,000 people",
-      "summary": "The US$225m World Bank-funded ECOWAS electricity project electrified 490 localities in The Gambia and Guinea-Bissau, against a 2018 goal of 2.5m people.",
-      "link": "https://newsghana.com.gh/ecowas-electricity-project-490000-people/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "9367a473ab48dd1c1f061ab638dd77e4854a072991f83b019e2189a923e38b58",
-      "title": "Eco currency notes due around 2030, ECOWAS says",
-      "summary": "The ECOWAS Commission said the Eco currency could start as a unit of account in 2027 and that the 13 December summit did not discuss printing notes.",
-      "link": "https://newsghana.com.gh/eco-currency-notes-2030-ecowas/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "a2697b81d12cb9e953f1c53d6d8447707bb67b45aa69aaec7d7912fac4560262",
-      "title": "Swift Academy Accra showcase caps cohort of 25 creatives",
-      "summary": "Swift Academy Accra's 25 music creatives presented their work at a 6 December showcase, with access to the programme's hub running until 19 December.",
-      "link": "https://newsghana.com.gh/swift-academy-accra-closing-showcase/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "b064fc634592fcddb7c1a8ab53e37ece67788360814f33bab574deab1b68fa64",
-      "title": "Cocoa futures jump 4% as Ivorian November grind falls 10%",
-      "summary": "New York March cocoa futures settled at $5,398 a tonne on 17 December as six Ivorian processors ground 50,783 tonnes in November, down 10.4%.",
-      "link": "https://newsghana.com.gh/cocoa-futures-ivorian-grind-falls/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "e0a46ed4f8ec258e20f8b7a275c779229ba4f00bff6eb6b26bac307f633db85d",
-      "title": "US auction car buyers face duty on factory price in Ghana",
-      "summary": "Customs values a US auction car on its factory price less up to 50 per cent, and since 1 October each needs a pre-shipment certificate.",
-      "link": "https://newsghana.com.gh/us-auction-car-ghana-import-costs/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "60cfddcdcb32a51670d9b61a6cd624ff738ae17c59a7ee673311108f6f8adca7",
-      "title": "MTN Ghana network checks reach Kumasi switch centres",
-      "summary": "CTO Reuben Opata visited the Kaase facility on 15 December, six days after a disruption hit calls, data and payments on the MTN Ghana network.",
-      "link": "https://newsghana.com.gh/mtn-ghana-network-kumasi-switch-centres/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "23efd4504b51403fa35c707047caebdfa23b639485e0b015bd78e1a196298e4d",
-      "title": "Ghana Fixed Income Market trades GH¢1.28bn as 2028 bond leads",
-      "summary": "A restructured February 2028 government bond took GH¢428.43m of trades on the Ghana Fixed Income Market, as its yield eased to 11.70 per cent.",
-      "link": "https://newsghana.com.gh/ghana-fixed-income-market-2028-bond-leads/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "02895f2df12ad7665099703398f7417e3cdfa49db1dc9106176bf176ad835c5f",
-      "title": "TotalEnergies rally lifts GSE Composite Index 66 points",
-      "summary": "The GSE Composite Index closed at 13,649.57 on 18 December 2026 as MTN Ghana took more than half of a thin GH¢1.53m turnover.",
-      "link": "https://newsghana.com.gh/totalenergies-rally-lifts-gse-index/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "25ab6abe15824b8e58040cea842b22e725ae7ece24f843b6cb056e1c611d56fe",
-      "title": "WoPU hails Tinubu’s G20 outing, faults Miami ad trucks",
-      "summary": "Working People United says Tinubu's G20 push on borrowing costs served Nigeria, as it condemns ad trucks that circled the Miami summit venue.",
-      "link": "https://newsghana.com.gh/wopu-tinubu-g20-miami-trucks/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "2b17b8128a95752ad0d1a2d8774ab8ce4eccf5c17baa74a9b411ef27ed872d55",
-      "title": "Wendy Shay drops Girl From Ghana album with Sarkodie, KiDi",
-      "summary": "Ghanaian singer Wendy Shay has released Girl From Ghana, her fifth studio album, on digital streaming platforms worldwide. The 11-track record, made public on 18 December 2026, comes 14 months…",
-      "link": "https://newsghana.com.gh/wendy-shay-drops-girl-from-ghana-album-with-sarkodie-kidi/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "8c1446b7a81dbd7fd9cbddc02d3b6575f5e7e39222dfc7b6df2852d3517126b0",
-      "title": "GH¢1 fuel levy floated in Parliament to buy fire tenders",
-      "summary": "The Member of Parliament for Suame, John Darko, has proposed a GH¢1 fuel levy to raise money for new fire tenders for the Ghana National Fire Service (GNFS). Mr Darko,…",
-      "link": "https://newsghana.com.gh/ghc1-fuel-levy-fire-tenders-darko/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "cb6d8de6d4b351933a18bd1e413459bf5f1ddfde0e73db593d69f61419c82702",
-      "title": "UN rights experts ask Mahama not to sign anti-LGBTQ+ bill",
-      "summary": "A group of United Nations human rights experts on Friday, 18 December 2026, asked President John Dramani Mahama to withhold assent to the Human Sexual Rights and Family Values Bill,…",
-      "link": "https://newsghana.com.gh/un-rights-experts-ask-mahama-not-to-sign-anti-lgbtq-bill/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "eace78c9de5e2b28f3e309580b8de1ea88c09cb97f3e9b35d91f991cdea1b106",
-      "title": "MTN and Telecel not on AFRINIC voter register, NRS says",
-      "summary": "MTN Ghana, which holds almost half of Ghana&#8217;s internet addresses, was not on the register of voters for the September 2025 AFRINIC board election, while 12 Ghanaian universities were, according…",
-      "link": "https://newsghana.com.gh/mtn-telecel-not-on-afrinic-voter-register/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "041ea4a24d66b3d3ab7a4af77ebffaf79d8ebe2f4bc24dc58f592f7a5ef572b0",
-      "title": "Akanvariba seeks tougher performance targets for Chief Directors",
-      "summary": "Ghana should tie senior officials&#8217; performance agreements more closely to service delivery, Public Sector Reforms Minister Lydia Lamisi Akanvariba said in Accra on 17 December 2026. She named Chief Directors…",
-      "link": "https://newsghana.com.gh/akanvariba-seeks-tougher-performance-targets-for-chief-directors/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "5fab1083297fda12c476f0aca525cf23f7da97a2c81e743ccab8854fdbf73b1f",
-      "title": "China brings Xi governance book to Ghanaian readers in Accra",
-      "summary": "The Chinese Embassy and Xinhua News Agency presented the Xi governance book to Ghanaian officials, students, friendship groups and journalists in Accra on 17 December 2026. The volume, the first…",
-      "link": "https://newsghana.com.gh/china-brings-xi-governance-book-to-ghanaian-readers-in-accra/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "33dc7bfc905d47b951dfdd51752cd765f0d500028fb63d57dba992f6afbd88a9",
-      "title": "AfDB Nigeria loan of US$400m to take solar to 7.5m people",
-      "summary": "The African Development Bank (AfDB) has approved a US$400 million loan to bring solar electricity to about 7.5 million Nigerians under the first phase of its Desert to Power programme,…",
-      "link": "https://newsghana.com.gh/afdb-nigeria-loan-of-us400m-to-take-solar-to-7-5m-people/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "74e9e24da7de22c7895468b0c58e8f318cbdfce9b8e0ac0a3a867eb9aa8509e2",
-      "title": "TikTok fine: EU orders €1.91bn penalty over addictive design",
-      "summary": "The European Commission has fined TikTok €1.91 billion for breaching the Digital Services Act (DSA), finding that the platform failed to assess and reduce the risks of its design and…",
-      "link": "https://newsghana.com.gh/tiktok-fine-eu-orders-e1-91bn-penalty-over-addictive-design/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "bdbd46dc4052c3dae8df744f936827d8d1aa7cd025a44b2f60d42fe958e5b407",
-      "title": "Future Club Accra runs with no investors, AfroFuture COO Akosua Ayim says",
-      "summary": "AfroFuture is funding Future Club Accra, its new permanent venue, entirely by itself with no investors, Akosua Ayim, Chief Operating Officer of AfroFuture and Culture Management Group (CMG), told NewsGhana…",
-      "link": "https://newsghana.com.gh/future-club-accra-afrofuture-self-funded/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "adbfa4365b3829148eca9ba5174ec7e30a27efa101bff049c147f50732a60f48",
-      "title": "M-PESA merchant payments now reach Uganda, Rwanda, Tanzania",
-      "summary": "Kenyan M-PESA customers can now pay shops and businesses in Uganda, Rwanda and Tanzania straight from their mobile wallets, after Safaricom extended the service from money transfers to cross-border merchant…",
-      "link": "https://newsghana.com.gh/m-pesa-merchant-payments-now-reach-uganda-rwanda-tanzania/",
-      "source": "NewsGhana",
-      "media": null
-    },
-    {
-      "id": "addce68b27d2ecbb01eb5f83bc48788fd6c9b982bad3b8d67db04fd6ad404d4e",
-      "title": "MTN Group highlights digital Africa’s progress in connectivity and fintech in 2026",
-      "summary": "MTN Group President and Chief Executive Officer Ralph Mupita has described 2026 as a breakthrough year for digital Africa, citing progress in connectivity, financial technology and digital infrastructure across the continent. ‎‎In a year-end reflection, Mupita said more Africans came online during the year, while digital services became increasingly important in everyday life, transforming how [&#8230;]",
-      "link": "https://techfocus24.com/mtn-group-highlights-digital-africas-progress-in-connectivity-and-fintech-in-2026/",
-      "source": "TechFocus24",
-      "media": null
-    },
-    {
-      "id": "1b24a566420070b33339b2be85dd6db3c9a405f32550ec569965a7432af9a32a",
-      "title": "Vodafone IoT says AI and cellular connectivity could address global healthcare challenges",
-      "summary": "Vodafone IoT has identified artificial intelligence (AI) and cellular Internet of Things (IoT) connectivity as key technologies that could help address growing global healthcare challenges, particularly those associated with an ageing population and a shortage of health workers. ‎‎In an article, the operator unit said AI was having a significant impact on the healthcare sector, [&#8230;]",
-      "link": "https://techfocus24.com/vodafone-iot-says-ai-and-cellular-connectivity-could-address-global-healthcare-challenges/",
-      "source": "TechFocus24",
-      "media": null
-    },
-    {
-      "id": "1b44229032e5c01802952f3e7f45d70ad494536322a6a1011ea04d2a2321510a",
-      "title": "Geeman denies ever using drugs or alcohol, rejects claims over 1995 incident",
-      "summary": "Veteran musician and dance champion Nana Akwasi Agyemang, popularly known as Geeman, has denied ever using marijuana, cocaine or alcohol, rejecting claims that substance abuse influenced his actions during the incident that led to his imprisonment.",
-      "link": "https://www.modernghana.com/entertainment/85073/geeman-denies-ever-using-drugs-or-alcohol-rejects.html",
-      "source": "Entertainment",
-      "media": {
-        "url": "https://cdn.modernghana.com/content/200/120/1217202641955-wcrevihuto-geeman.jpeg",
-        "type": "image/jpeg"
-      }
-    },
-    {
-      "id": "c55b16e55af36f5af0309d09a03b2c125c1fe359db3bef2aab556730f9815553",
-      "title": "Afro-Arab Group chairman offers solution to Shatta Wale's concerns over Shaxi-YEA deal",
-      "summary": "The Chairman and Founder of Afro-Arab Group of Companies, Alhaji Salamu Amadu, has offered to explore a possible solution to concerns raised by dancehall musician Shatta Wale over his Shaxi transport initiative 39;s agreement with the Youth Employment Agency (YEA).",
-      "link": "https://www.modernghana.com/entertainment/85065/afro-arab-group-chairman-offers-solution-to-shatta.html",
-      "source": "Entertainment",
-      "media": {
-        "url": "https://cdn.modernghana.com/content/200/120/12172026113748-qulxocb543-1005720115.jpg",
-        "type": "image/jpeg"
-      }
-    },
-    {
-      "id": "900d035bdf64478c9404b05081eb0da0cc224739c18468ebeda79e57c15b5171",
-      "title": "Lawra MCE inaugurates new computer lab - CitiNewsroom.com",
-      "summary": "Lawra MCE inaugurates new computer lab &nbsp;&nbsp; CitiNewsroom.com",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LQWVlQUVIS3NTM24wMmpoUEpHRmJJbktWdFF1eVlRU1BqNUY2N3Z2UG9KQ09tVmpITkhueTg3NFBkak5XRi1FQkpPTnpDdHZsLU1sZVpIN1ZZTDA?oc=5",
-      "source": "\"site:citinewsroom.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "f2fbe915357e2224f9a96188bfcd7bb2a03447cba5064cf4acb09ccc827b82e5",
-      "title": "Citi FM/Channel One TV’s Heritage Caravan wins Domestic Tourism Promotion of the Year award - CitiNewsroom.com",
-      "summary": "Citi FM/Channel One TV’s Heritage Caravan wins Domestic Tourism Promotion of the Year award &nbsp;&nbsp; CitiNewsroom.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUGJ0RVlsOTZKOVF0d196dzJzVkxQRkJKLS0tMnVIWElya2VxdmI2a2tzTzRscU1wZVM5UEJiTXpTUGdKRlFHejBzZUwwc3JoM3BrMUZCcTRLWk42QnJDUkpUcE1ra2ZGenhIM1ZXSGx6YWVCWGRoZ29HRHJwMjY5aFVvS1cxMDU4Mk1GLU1kbFBaT0M0NUlpMmpRZ0Jpdm9Cc2hmUkJiRnp4cXNobTZ2dG11U0NXSDdFSjNSRm5Jam1ya2l3VU13?oc=5",
-      "source": "\"site:citinewsroom.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "87b285acbb14949a43e0f34fbcfeefe85f306eda3228792801c9d8e74b9a3506",
-      "title": "Meet Perez Musik: The voice bringing a throne-room experience to Citiuation 2026 - CitiNewsroom.com",
-      "summary": "Meet Perez Musik: The voice bringing a throne-room experience to Citiuation 2026 &nbsp;&nbsp; CitiNewsroom.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcnBNRV83M2dLSGlyR1QzX01RRXlsRWNMRjM3WXBVWWFtN0JEempiWkJ5ejEyRU5MV3J2ZERNTG9YNDRhODlQdXd3cXpwaEZKTFJPeVQtb2wzazZlaF94VUw5V1dnVlZJRmpDQ1Y5YXRGdEpWMHZOMGdvRDF3WVFrYUc4X2dFRkNOdFVhdHhoSVRfVDNoLThZZGlQZlRSVjZfQWRuRFFsV0o1ZjJ5WVhoUW1jQWFvdW00?oc=5",
-      "source": "\"site:citinewsroom.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "720ba53fd3a40bbedc1b89714af7b462d2ab843eda4b9c4e0303d81f065462b7",
-      "title": "UAE candidate for UN Secretary-General seeks Ghana’s support - CitiNewsroom.com",
-      "summary": "UAE candidate for UN Secretary-General seeks Ghana’s support &nbsp;&nbsp; CitiNewsroom.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPekk1NzV1eTdjVGEwTWxCYllFWjNZTFRncEVDaFpHX01JenBQNjNlaU14clUwWU9sTFFhMTZFelpJbFl2Z2MwUk95NFkxYlRmNmQ4ZWtscnRFNS1XRUpoc3pSUjdiZ2dOeGs5QmJmdkx1MUNsVFdocW5uN2tOVElMd3AyYXZPRThIb0dyeWgycXBKS2ZDTFBKTy0yMHlxdw?oc=5",
-      "source": "\"site:citinewsroom.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "8c81c6a76c429bc5d997f9381f49f96fe15541dae6ad8f60b072e90f38ac9dab",
-      "title": "FIFA confirms nine direct 2030 World Cup places for Africa and US$250m club fund - 3News",
-      "summary": "FIFA confirms nine direct 2030 World Cup places for Africa and US$250m club fund &nbsp;&nbsp; 3News",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94b25fRXJMdUhzeU51R1l5cjVWU0hwcm9Lcjl3NktnWEx5bDFrM3g5aFpyTGMzd0dKTVdoeC1DM0dTMkNocEd5T2Vhb1dZYjdOUV9DQTUzWnk0dTNLR0s3bnZiMzRZYlY4akEtb2Z1WFF2b3I1?oc=5",
-      "source": "\"site:3news.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "9f20012257f22c5f2a9b7478c6cd05fc1d23df728dda8b26518159d6943ace3d",
-      "title": "REPORT OF THE AUDITOR-GENERAL ON THE PUBLIC ACCOUNTS OF GHANA: MINISTRIES, DEPARTMENTS AND OTHER AGENCIES (MDAs) FOR THE YEAR EN - 3News",
-      "summary": "REPORT OF THE AUDITOR-GENERAL ON THE PUBLIC ACCOUNTS OF GHANA: MINISTRIES, DEPARTMENTS AND OTHER AGENCIES (MDAs) FOR THE YEAR EN &nbsp;&nbsp; 3News",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVmVkYVNhM3ZCTFhERUwtSGVlUlp0bGh3S1lqaldudzI0RWh5V19VbC1BS2JhbDdPdTAyaEZCU1dpV3ZuajI4QUZKQlV5ZzlwVm5jemhUOTQ2cTJEYXBla1ZINnc1RnRNN3h5WlZKUFlHTEw5N0hLZGxoTWV4MXk0M2o0V0duUW96QTA2ZmUwN2FpcmdmZE4xY0d0RFNyNVBvYVhVQV9QQk04b3FIODIwZG9XOWlqeXlUeGx0UXdUejhPMThqakRTTFBqSU9ueEZvR2wyZTJTTTk1TndSX1QydW9CTUZFOVFuUDFmR1FMb0Nvbk5vUlprMUZDeENjYWJFekdtS0h1UnJIdw?oc=5",
-      "source": "\"site:3news.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "acf617fcfaeb8784c750679f225fc3471a30ceb2248f732103e6d19bfe3916ad",
-      "title": "Ghana Election Results Portal | Presidential & Parliamentary Data Hub - 3News",
-      "summary": "Ghana Election Results Portal | Presidential & Parliamentary Data Hub &nbsp;&nbsp; 3News",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBSbE5FRThlMF9YRmZjckc2RFIyVGhjcEVmbnRhT1NSNzYxQmM3ZUM2Y2JVYk9aZkdPdVp0Q1FkSmJndw?oc=5",
-      "source": "\"site:3news.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "85a7c01c135e837a2ad560d33de6d219f30936b531db666b710ee8cd01eaebb4",
-      "title": "New ATOM innovation offers hope in Ghana’s fight against fuel explosions - Adomonline.com",
-      "summary": "New ATOM innovation offers hope in Ghana’s fight against fuel explosions &nbsp;&nbsp; Adomonline.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWk1meVY3bHBhQUdjajh5WnA4dHFwUndkMzZXZlBrRHdyd0o5d3Q0NGVDV2dsMXBtTEx5U1MwMjBHeGZWaFRycW9jVzkwU2dkU0JtWmpST19GWDZ0ZWlEM0lzZWQ1Wnc2OFZRT2NTYklQMDFZV1Rxelk3NkdOYkNTb2pSRnZXSklnVHVzMHJwNll6NzFhV19JN19hSk5WbUth?oc=5",
-      "source": "\"site:adomonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "c0b6ffec5fe40024b6b7375ee65c7e6b737c1c9ad53e2dd3e5ca76ed8a921980",
-      "title": "Wontumi calls for unity, forgiveness in Christmas message from prison - Adomonline.com",
-      "summary": "Wontumi calls for unity, forgiveness in Christmas message from prison &nbsp;&nbsp; Adomonline.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbWxFMkdDbXZQOHRsaFdnVXJPSE1FcmZpMlZScVZleTJjNzU4M0dNNXh1NkRlRUdwWG02MFFmN0NnVzZlR1pZZVNWRFA4a2tFRDJzbUJHelRYX0pNMjZtUUJLZjFyMHhKQ0FEUkdKd3FZSGdULW1RYXRISjNjbGthQ3dGQU1LbFFacHV6bzVsMnRWRm1fNXdXMkxHa2M?oc=5",
-      "source": "\"site:adomonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "97fd22da23123d3ad36609c50cca217c06f82163f7bb8e95a24ad449bc10cae8",
-      "title": "DrinkingTech: Bar owners introduce fines, bans to curb excessive drinking during Christmas festivities - Adomonline.com",
-      "summary": "DrinkingTech: Bar owners introduce fines, bans to curb excessive drinking during Christmas festivities &nbsp;&nbsp; Adomonline.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQczQ2OFBkNC1iYmVVQjdGbVh1TnJmcUNGd2pSNWpjbU1iWktDUmIxaUhLVE1RNERJeUhfb2FQd2RuR1A3d1RQUkNSdFQ3bGhyWU1DNHJZUENWQ1VPNnpQQ3pVVDhTWDBEdmdmNTgzY2pkMWtuOHk4TGJEeUJibGN1X2dQU2NKQXRGcXZ2ODZqalNKZkdEVDJzQmtmZEF2Z0FVWEtLVHpJUUpVVHpFLWJFcTBYWHhSU1JOaENmZmV3NU05aFoxbXpZ?oc=5",
-      "source": "\"site:adomonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "788f9d81b821849b51a5fbeab7a462e6614ce936c3e1f23ab365986c3ea82f90",
-      "title": "'Students deserve better': GNUTS demands action over conditions at Nerebehi Technical Institute - Adomonline.com",
-      "summary": "'Students deserve better': GNUTS demands action over conditions at Nerebehi Technical Institute &nbsp;&nbsp; Adomonline.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc0phSTk3blRoVVlxaV8tdVRDNGx5Q0VVNmdFRkZJaUhmd0NLNTQzWGJDQXQ1NFF2UzBXaVVFblJ4SE1RUVYxQ0dDR0pvOEVwdjlROVJZVVQyNjB4Snllb2xaOWVTN3BiYjEzSUZOUlYwaWhqczYtdjhvSlB6dEtwUnFIRGlJZ3k3aVphN0c4Mmh1QVVmeFpvV09aY0xveFpkUDl4UUF1UmlsclFpSUVDSHpudk5vRU5jZ3VRaA?oc=5",
-      "source": "\"site:adomonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "e025b51051406395c1a6aa6f952ba83558253f5003adf874a76388eef6835740",
-      "title": "Mahama to push for Africa’s economic emancipation during Ghana’s 2027 AU chairmanship - Adomonline.com",
-      "summary": "Mahama to push for Africa’s economic emancipation during Ghana’s 2027 AU chairmanship &nbsp;&nbsp; Adomonline.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVp6djdqQ1g4ZDNBSDBOcWt4ckEtNWs5alpQUWQ0LVBKeDR4MjVDRmRNaXNVeHdNaEhUUmo2YnhCSER2S3FkdWhJeGJ3RWxxZ0owVGtoUlphbE9yeHk2TWx1Wm1Ebm9TdEhxMWVFVGhXZ25Jai1lLVBxUE04Vnd5bnZxZmpHUjFqZXdYbnd0dXdOcVJtbnRTMlhncGptTDFLbW42RWg0Z1FXTWVOUVlMNg?oc=5",
-      "source": "\"site:adomonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "68bd529413f83c862eda8cccdbeaf77599e9982d220fc45bb89678c3f923cff4",
-      "title": "Saint Chicago withdraws from Northern Ghana Music Awards - Adomonline.com",
-      "summary": "Saint Chicago withdraws from Northern Ghana Music Awards &nbsp;&nbsp; Adomonline.com",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSlBtdXdld3cwVGM5cElJZ1lhMW9TVU56NXhzaVpkTWJzR2JQTUVwVFFVVXdnQjZvSGlHRXpNYlR2czA1RXVUcHhYR0Y0RzZIaUliSW5ubW9qbUgwcndZQzVSNERIdEN3dGxpN1d6OTMyd0Q3bWlWUkhqVV85Ym1nNF93RjdWY0cxcTdCRw?oc=5",
-      "source": "\"site:adomonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "4acae22d6ac4b2b8123ed8f61226b3759821638d2faadec4f735e15feb46a56d",
-      "title": "The Missing Five Years - Peacefmonline.com",
-      "summary": "The Missing Five Years &nbsp;&nbsp; Peacefmonline.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbjZxVWhtX0dvUlJCaXFMdXNmdUhUdUZRcDRDN1VFMVBDb19nZWFQNUJUU3lTRzN3YWRIS29pMGxtXy1pb3VCRlhjeHFHYVU4NTk5dEFuS0Mwc0c3aVNqMHBiZGZPNVFtRS1iSEozUWZSTTNtenUySFFBR2xUT3cyWA?oc=5",
-      "source": "\"site:peacefmonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "cbff4f04a9c9768256961c9b5ee7fc66bd2337fc793ef417f259118f452ec711",
-      "title": "Don’t Leave Our Young People on the Sidelines: Why Ghana Needs Its Global Generation - Peacefmonline.com",
-      "summary": "Don’t Leave Our Young People on the Sidelines: Why Ghana Needs Its Global Generation &nbsp;&nbsp; Peacefmonline.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSE1SVGp1UVhteW1BQ1NEWjBBNVA2dDh3M0w0bnBOdGtOZ21FdGt1YlVZVFhvNDNSMEh5ck8tTG40SGF6LU5xaFZwTEFpYWY2Z0EzanZOTmJZTlBMZkcxNnFQUEhSSkZxX1BmMkl0Y3RvV3cyN1JZaEZROWVRd3g3M0U3RGo5aDR1ZjR1bGNqejhtVGprdUl6OU5EZTNqblE2RnVCVkVBOUdibzZfa283UXNaZ01RM1Rac1Z3OG5NYUtfT0drMXc?oc=5",
-      "source": "\"site:peacefmonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "aafc91e559a917f26958dbad06e7faf5ad04d2bdba5a91e5398500c54bc30f1b",
-      "title": "Why Black Americans Are Leaving Ghana After Falling In Love With The \"Motherland\" - Peacefmonline.com",
-      "summary": "Why Black Americans Are Leaving Ghana After Falling In Love With The \"Motherland\" &nbsp;&nbsp; Peacefmonline.com",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbndkelRMVnVWcnIwRGRWdGdOYk5nTnZ5VjJJZ0JFMUY1WFRoVTZtR2pHSDhUY0RHQW5GN2gzenpoZkR3dGJydHM5Z1RjMVZVSW9Lbm02TDZIRWZCdEpoU3dRZ2Y5alc4UkkyMmNjWERwMWV5WnlIbXZhRlViQUd5bkE5d1NRamF6S1JXd2FPazNuSVlaY1Vjak1HMHlldGRsNkN6UlJwTTFxN1VwRlhhTFN6NDZub0lfdTV5MlRXUEdKVjNlS3FpX2NB?oc=5",
-      "source": "\"site:peacefmonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "bd6c6a5b9b09fbf66838ded580d3840b767d9fb9582540f7d556923f96806488",
-      "title": "$28-Billion Lot 2 MoU 'Resurrects' Hope and Confidence in Ghana's Petroleum Hub Project - Peacefmonline.com",
-      "summary": "$28-Billion Lot 2 MoU 'Resurrects' Hope and Confidence in Ghana's Petroleum Hub Project &nbsp;&nbsp; Peacefmonline.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNektqdURkVkYzS1VUM01SMTdrdnY4TGNjVFBRcEJoVFAwV3VFRFRmNnVFWEo2bWxkREwyRGNBLW1RcEpHYmVPb2hTOUZwMXBiTTVvM3NZeXFRaEplSmpzZFNOdkZmc2h3MTQtLUd6RWlLOFhuRy1KbF9JVmFsLTBKRDF6S0RKUWpaQk9Zckg2Rk9LU0VBMUpleXdoVEdpVm1uaXNXdnV0WG1OR2prY3lUS29kNktxT0VZNlNHWEwxcHBjNDhZd3RN?oc=5",
-      "source": "\"site:peacefmonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "a952d159526f5fe521b727f04d303ec959410d0e94382f0b522bf39427011dc8",
-      "title": "‘Top-Notch Delivery’ - Bank of Ghana Earns Public Praise As Heritage Series Banknotes Enter Circulation - Peacefmonline.com",
-      "summary": "‘Top-Notch Delivery’ - Bank of Ghana Earns Public Praise As Heritage Series Banknotes Enter Circulation &nbsp;&nbsp; Peacefmonline.com",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNd2hmdU0tSzVWRXhmN2JOX0F5RFJQQWU0SVcydkRKbGwzYU5TNUZkTjIzNnFZcEpMbWdxMEdMbUdURngtRzFfMGUyVWlKTlk3QUxWd094c1daOWZ0dkVrVjRGUlVEUmxrTnl0ZFZsb3FCX0oyaVViTFdfNTNSaWZHWXV5NDZNZUxCRE0tN1h6WDhXVVVHNjVtY2NmUVFPRDhKU0p2c3NTWEpWTEVHWkNiUWpmajRuaTFzSTktRV9FTF96bnl4bm9RUXlscm5Vci16aHJYbGh5aHEwN3l4RFpQalhEU2J6WG5iUVFEUklnVHFYS0xLYzZEMHJtUHNKZ0pxWVFmZ1p6b01hb1BvZmZOTlRTNm1Vc3JoanJoUHp4MA?oc=5",
-      "source": "\"site:peacefmonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "6420d8c89b48500f7a7449014a6d7faaee5ba5fd654b3c79e43297da2a374a6c",
-      "title": "MTN Ghana Salutes The Hands That Feed The Nation On 42nd National Farmers’ Day - Peacefmonline.com",
-      "summary": "MTN Ghana Salutes The Hands That Feed The Nation On 42nd National Farmers’ Day &nbsp;&nbsp; Peacefmonline.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ0NPZVhKQkJIc1ZhYURjYWdPeXlXNkRsaWhxUWRLWTRPYWNUU2NkYVdOLUNNWXFiYUlneGMzVkFNN3lmY2txRHpPUzg3OWg0UkZrbzdkS05uYWFpZ3R0S0t5S1ZxSkMxY3hLWm9GazhHSS0tRlQ1ekhtYlNzd3R4MEt4ZFN3OGRLbWxxUk9tSzVMQS1iVE55YTRCSWVQRnlqeVRRb0ljLXl1T1NybGhySE9mVV9QNm8teHAyT1BrdWJ3UQ?oc=5",
-      "source": "\"site:peacefmonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "6eff329c23cf11d9a662a9fc950fe369f90143e76ee4c0ac1172f0c9e8676e56",
-      "title": "Telecel Ghana Dominates National Technology And Communications Awards 2026 - Peacefmonline.com",
-      "summary": "Telecel Ghana Dominates National Technology And Communications Awards 2026 &nbsp;&nbsp; Peacefmonline.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbllzVGkxcUJBRGdUcWwteTQ4UWRnRFlNYWF0Z1NYU2FMeC1sc1hfVzA0Q3U4OGVidEgzSXc3VXZpQktCUE9TUmhhQm5oY0VmTExmNm9nb2ZpaWZBcDhMNlhYZ0dzR2NOVktJLXd4bVN4SHczeVlEa1dKVmg3cGdUS0t3YTFSZVIzTHd1elh6WDRtQThYTDBTR2I1ZzlGY3hVZEhFUURRU2RFSjUwZldURWxNX3c5cVJyQ3o2NWR3?oc=5",
-      "source": "\"site:peacefmonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "5d3ce7fa4a4b83473d200b196a0734850cf47cdd96ce70f63655e61679ec530d",
-      "title": "Ghana Shippers’ Authority Emerges Africa’s Leading Institution In Shipping and Trade Facilitation - Peacefmonline.com",
-      "summary": "Ghana Shippers’ Authority Emerges Africa’s Leading Institution In Shipping and Trade Facilitation &nbsp;&nbsp; Peacefmonline.com",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN1U4dVZWTWlDWEMxR09lbF9jNEk5RlFKdXgzOHBGVFNoN2Y0Y2VfS1VjbWVfV2liYjJRU3R2aV9OS25Xa0NJNHBrLTNpTHBoR1hLcFRwcDMzLVgtUjdjNGFHaDNtaE9ESkJ6YnpxZlk5X0VsZ3RmSkN2VjZYYjloQzV1UEM0Zkc5ei0xODFWVTY4bEctVmpCM21vU2xONEVGaUU3NnNPSWhkdW1QZWJENDNKbC1pSnN4UkZHa1BoVnE5WVp0b2h2NHVCbHV4bEx4cFJYUGhpQTZBdw?oc=5",
-      "source": "\"site:peacefmonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "28eb861dfddf59cfce0d45ea25433b5cae74177d1a4d5af3e1227232f88076e5",
-      "title": "Petroleum Commission Launches Local Content Fund Guidelines To Boost Indigenous Ghanaian Companies in the Industry - Peacefmonline.com",
-      "summary": "Petroleum Commission Launches Local Content Fund Guidelines To Boost Indigenous Ghanaian Companies in the Industry &nbsp;&nbsp; Peacefmonline.com",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaURwV3pGWWg3Q1JkaTBTQWNrdUdFNzI5V3dhaUZhTmFWNjhHYXhySFdISWVXTDEwLWtqNXJTTzlDQWNrbkc0SktsejAtdXVwS1l1VXV4aF9Vczk0TmdRSjc3RHZDX0ZuaURTemYtbjlhM3EwOEN1ZkJKZXI4TFpUSkZPZ2FsaU1wdUpzSGNlMDJjbWlHQ3J2UG9UTTQ4QUFEallKTjJLbzZJcUwteld0cF92bVJ0UE50WVpreFowUFBkcXR5elRjdDNtYVc0dFdteVpFRE51aXplSFJQaFc1QjNsZFdUVDFESEFWMGZpNmx4dzA?oc=5",
-      "source": "\"site:peacefmonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "813981987640cbaae87827f164eef56997810c5937151008bfa2b0f491751c0e",
-      "title": "NDC bans proxy voting ahead of Saturday’s national executive elections - Pulse Ghana",
-      "summary": "NDC bans proxy voting ahead of Saturday’s national executive elections &nbsp;&nbsp; Pulse Ghana",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS0RJTUZrMGVHYnN6YUxPOUlCdHVCbk5wOHdwblJCX1VKMUpNamlULVQ0S0hGT0IxajRKM3U0UVI5T051OUZnT0R3S2ItV2JHYzMwcnFYbkNjSE5ZVENud2J2a1MweGVNcElRcVVscHBmT1ZCbVhuUXhyc2dneWtYMlMxMjJsbUYxWFp1MGFMTEtzekdha1d1NDB1MjVOc3ZUekVr?oc=5",
-      "source": "\"site:pulse.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "8888f51f98479660bfbf20e681d95389212c2d8a5cd64850bcd9bef66a5b0202",
-      "title": "UN Human Rights Chief urges Mahama not to assent to Ghana’s anti-LGBTQ Bill - Pulse Ghana",
-      "summary": "UN Human Rights Chief urges Mahama not to assent to Ghana’s anti-LGBTQ Bill &nbsp;&nbsp; Pulse Ghana",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdDJqSEdDdGVnbWYxbERGVXNiMXZTRmF3Uk1ETXYwNG1NLUhXYmIzcEllNzRsaUFyQ3NOeXUwSUg1WWhLbGU1OUp0dzhwY2RhMUdhVjNxWHZVUHQxejR0V3BxVUQ0VHNyaHZkd05QRVdfazZYblpSZHAzZGZnazZmUlV1cEZPeTZCZnJrbEdQZXFoTEJLTzVXYXZVbjU3MkREQmpWSg?oc=5",
-      "source": "\"site:pulse.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "48870563d336a4ef6eb37f3f20e236240848985066bc95b63d4b1cf106870ba8",
-      "title": "Ghana's The Eyes of Ghana secures place on Oscars 2027 shortlist for best original score - Pulse Ghana",
-      "summary": "Ghana's The Eyes of Ghana secures place on Oscars 2027 shortlist for best original score &nbsp;&nbsp; Pulse Ghana",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTDRLYk5ERnp3R0MwR2pPYkVXZXJCTEJBRWY5TE5jRUI0c0ZTWklocGJpbklZWi16dTB4eEFTZEZHSE43NGFWMk5yVkh4aEN3a0JRZzdnNmtma0Q1S3RuenRaYlBJM0RDQUw4cnpPN1Q5dGVkMkVoV0RzeDR3anFkdHUzUlBCaFVhR2lCc1NQSk5qb2U4eWZPa1FUb3V5dw?oc=5",
-      "source": "\"site:pulse.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "df9a0c2c5c7d7dc1dbb551347f72b877d5f72741f4e58312d3b30cd43da22070",
-      "title": "'I sold my last car to pay my three workers' – McDan recalls losing his fortune at 32 - Pulse Ghana",
-      "summary": "'I sold my last car to pay my three workers' – McDan recalls losing his fortune at 32 &nbsp;&nbsp; Pulse Ghana",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPclpZMWptNU1jOURyVERmRXdOSUVrckk5NmdYOW80azR1eTlISUdRUmZRTGdxdkxjRkJlQjRCbTZ1SUpEV2xsWlpGM3Q0WmRYaTRWUXBRQmROLThTeGhCbnh6ZEZFejdOY0dZdkpMM2RQaDNTTFlKTjJqdFQxdU8zc0dOTF8?oc=5",
-      "source": "\"site:pulse.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "6feb443a49811ad827092b5b5425cbbfaa4192333c024df6b5ec7cf6d39f8856",
-      "title": "Court of Appeal strikes out Akosua Serwaa's appeal filings, orders her to pay Odo Broni GH¢10,000 - Pulse Ghana",
-      "summary": "Court of Appeal strikes out Akosua Serwaa's appeal filings, orders her to pay Odo Broni GH¢10,000 &nbsp;&nbsp; Pulse Ghana",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGpkcHF0R19uXzBYNExxYUhudm02bTM3ZlNSR0dYamMyNHgxN0FLdlptOFNlNUZ5Mm9jSHRIbGp0UV94dWswRnZwMldRTk9qdFdiU2hUYXk4M3JBRFZUaTZkd0lxcWhaZnlyWGZXZTIwdnpoNm00bjBFejJjbXdmOVRQQkJybHE4OW1CSVh0eHBncEJCak5Qc1l2LTk1Zw?oc=5",
-      "source": "\"site:pulse.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "e45a17cd853458e4b25f0f1e667ed42bbe3c3b8f1b6a4eb51104a4a79d401590",
-      "title": "TikTok fined €1.9bn and ordered to remove 'addictive features' such as infinite scroll - Pulse Ghana",
-      "summary": "TikTok fined €1.9bn and ordered to remove 'addictive features' such as infinite scroll &nbsp;&nbsp; Pulse Ghana",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNWJiSGMwX2ZoUFMtSmRhMm1LX05sZXpWQnpZck1wekpXNkhOMzRFMnM1c3F2ODZRYVNTUDRxT0JDNmNSc1pqSkV4VnVjQWhFZ0szbXpVdjRzUnZERkNkR1FWYVQydWUxZXIzLUZVYlNjTUJDNkwzSXhUQ0xFenhWQ0pnOFVzWnA5QjVENlBvbnJKRzFO?oc=5",
-      "source": "\"site:pulse.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "596e0ea476ee1fbb5ac8e0a37504175d78e1abd3de21a5da84cc41ca9b306728",
-      "title": "Stop shielding perpetrators of Gender-Based Violence-GLOWDEP - Ghana News Agency",
-      "summary": "Stop shielding perpetrators of Gender-Based Violence-GLOWDEP &nbsp;&nbsp; Ghana News Agency",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQzhuMVZIVmdHSDRtZ2lsekZidS1hLTJzMVRLeEhjT0xZYlhITTVxbGdNNlFJUjkyOEFOenhZY0RjR1YxNkpIN3NVdFdxdnBqUlotbzN3c0stNmF0elNoekF2OU9fX0kzaG9uYVJsYTlQZVNlM0c5M0hGWUY5bi1aTlR5cVdBeWxKQmZnbjJNazNyUQ?oc=5",
-      "source": "\"site:gna.org.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "400939f6c3803418052183553639752040c1795212fda787ed0782a33046f011",
-      "title": "UN chief sees positive signals from new Israeli gov’t - Ghana News Agency",
-      "summary": "UN chief sees positive signals from new Israeli gov’t &nbsp;&nbsp; Ghana News Agency",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTUJCRWwtc1laazdIeXBfQXpZVkFKenhILTE3Y3hJQnJVN205S2xBWVpqRUotQjh5SUFOYUZ2RmEzMGkxRWJVRzNIVkJDWVIwYllWQU5kLUJTaGUyb1NNb2pyZGN6Yy1maHJSR3lISlNBVk83cGJMc1pDaVMzN2pOb2IxWTZIX2s?oc=5",
-      "source": "\"site:gna.org.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "ac35eccfa4a38431ea1f8fb7cc7fafa06c35bf8b475fde810119204559ab2e09",
-      "title": "Police grant VRA, NEDCo staff permission to demonstrate against PSP - Ghana News Agency",
-      "summary": "Police grant VRA, NEDCo staff permission to demonstrate against PSP &nbsp;&nbsp; Ghana News Agency",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1dwOTRlSWJVVTRuWW82QjBzQmx1SG9LZnZDZGF2T0MyczhqWmRqQVZCRGNzd2oxbTJGQzFaX3RfcnNwbjBqVkpoWHA5S2xxVy1wZXhYbUlQWk80OXduaG9wM205SkQ0TS1GYXJjYVFHZXBqOVFHSVBWdHBNMGJKWlVDUkItVmo5elRLeTlZVkdTdnl1SGp3LXlR?oc=5",
-      "source": "\"site:gna.org.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "e8968d5d975294e51182a99a0b331bd75d42670c6244eb583cd7cb1e0cd5d033",
-      "title": "Ghana rejects foreign military bases, cites security risks - Ghana News Agency",
-      "summary": "Ghana rejects foreign military bases, cites security risks &nbsp;&nbsp; Ghana News Agency",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVIxNEppa0huUGJNdk9nQ2lWUHRGRUxYVEFRaVVrLUhZanZlZE50aENDVWxCR1NWWkt1VGo3eUJuUkh0MVJvVEF1dUF6WEZhbXhCY2FSOVZpOUxHNVdudU5jZENoOUhoMFNraXVZaUdNQmEyQ0JMSG01WnFoNWIzM19wcWxIRTFna1VIWmVR?oc=5",
-      "source": "\"site:gna.org.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "316f52f7e59797e036194c7974953854c9d1a367e2a721ba2afc2d39e5795faa",
-      "title": "Ex-NSB Boss Adu-Boahene challenges High Court jurisdiction over GH¢49.1m trial - Ghana News Agency",
-      "summary": "Ex-NSB Boss Adu-Boahene challenges High Court jurisdiction over GH¢49.1m trial &nbsp;&nbsp; Ghana News Agency",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFkxQ0JITE5SNjNEcFBkODZ2RXc4NGtnS0s1aUlNUDFoZUNld3gzdE5OZHBXVWlBUGJZaWI1eEFHUTA4SVdpMmZQb3B1TGlIVkpYdTNFSGdjSUVxVXV2TW5NeFVINXdKM1NNSUFKRG83Nmd5eGN6R3ozWDJYUDBTZ1NHX1M0ZlZhY3dDcWRUa2RFTmZYQTdpS2Z2MDVNcW9GNFZuc1VvWTlzZnRPNERCag?oc=5",
-      "source": "\"site:gna.org.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "92832fcd72eed9c0fd8546bc85189df01d3bb72ea44794fd416f0452ce3c3fbd",
-      "title": "VRA staff groups opposes proposed private sector participation in NEDCo - Ghana News Agency",
-      "summary": "VRA staff groups opposes proposed private sector participation in NEDCo &nbsp;&nbsp; Ghana News Agency",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFVUdXBzQ2RuNTU4OEdsQk90Sll4cE1DRFZXdVh6NDRqQzBhSWV5cXlRV1lNeDVXMlV0aTc0bXdOcFAtOWNOcm5EcVEwV21QSmZNbHVmbUVkSXlpVnVIS3ktOGwxdUFPa1didDBxVm84RURUM0NNVTZ6Ti1YZXpNR1dYR0daUk9ZeW1BdkhKbW85MU9zZlFJNWhuSW45ejIz?oc=5",
-      "source": "\"site:gna.org.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "a22f483115edb254016aee627e00ba8316aaca5cf8358e35c406a941506744fc",
-      "title": "One basin, two nations: AV-STEC Project champions Ghana-Burkina Faso cooperation - Ghana News Agency",
-      "summary": "One basin, two nations: AV-STEC Project champions Ghana-Burkina Faso cooperation &nbsp;&nbsp; Ghana News Agency",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUXlwNlVxaDBLSU1sYTJ1TGg1cVp1SXFfRHd1MU5tamx3MURxN29fcDdnVW9LbWxKNVh4RDlxQ0dZeXl2dkpXaWVFeGxFUWVQNVQ1ckluNlJCcEp5TnFmTjEzdFk3dmZOWG9ibzVkb3pZVnBBbFNwX3ROZzQzNTNIcm92UmxkYjBYaGdVdUd4UGs0MnJTS0R2eFpPclRoQ2w1bGFzd1J5QmlSdw?oc=5",
-      "source": "\"site:gna.org.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "6892515b3d920896da67ea998d6346b409b561c58cbb78b8ba44eb51e611af6e",
-      "title": "GPHA unions seek President Mahama’s intervention over operational concerns - Ghana News Agency",
-      "summary": "GPHA unions seek President Mahama’s intervention over operational concerns &nbsp;&nbsp; Ghana News Agency",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdklzVmN1aXEyM0p2WE1xa0hZa0ZfQ0ZnSEt5dWdXVnRKU05rZzllWWRPOVZKSXNxZkZjSXFXZHJjekxZWmc5SFV0ZjQ0X0ozam5tYk9jajV3OU9FSjlGWkQ4dW9jcG45bjZXWF9mNFQ0aTFacG9pWjBkX3R3NWNUc0dvZ2FyRjJlamI1Z052QkxCSWU5d0lfdWJCMjJaRTRqMXBj?oc=5",
-      "source": "\"site:gna.org.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "c35dfb115e633a422a23853ff1ed230b212b21733352646e4d8be154ac3c23ba",
-      "title": "Ghana Month: The quest for genuine independence - OnuaOnline",
-      "summary": "Ghana Month: The quest for genuine independence &nbsp;&nbsp; OnuaOnline",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0UkJtaXhmYWdlTVlyMzZ6WXJOV2g3RjFiZ2p4N19OXy0za1RKRkt5ZlhBMjYwY3JyWVRUTVNwWEVUM2VXRWMxemJLTG5oZ3RKRnVHbk9qOWx6WXRaVUlDUnJhdnI0d0JDaHJYMGlhZXhlVS1kRy1CdGRn?oc=5",
-      "source": "\"site:onuaonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "8f0383c72ec28d5ef3745e6c4e15d299c5fd546d1f1aa7d5eeecf6748ecd4d29",
-      "title": "Ghana cannot afford silent experts — Joe Jackson says after receiving Public Economic Literacy Award by UPSA - OnuaOnline",
-      "summary": "Ghana cannot afford silent experts — Joe Jackson says after receiving Public Economic Literacy Award by UPSA &nbsp;&nbsp; OnuaOnline",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNTlUTFRlN1V3aVBZa25wNWZlUTRHd19BVFpOYkRKUkUxbDdkd2tmYW44MXY0U2ZBbmk1VWVIOVR1M2dlUUMyZkttREk1R3NsRnppdHdGOUN5QmFueVBkcmlfaWtwOFJrSmZzN3hXQVp3WkVmQmRhalp0dmItTC1QTjFHT0NnRmpVRWhjV2t4V2RKclhNSnFEYXFmQXRnSXJELWFjRmNwRld3a2cyVUt5VmR0cGZjQUxKUm5zODFjMWNYOGJZdldtcHh3?oc=5",
-      "source": "\"site:onuaonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "3a2ea7835a169ef74460f71894db8fd8a1c9e57f5fbf983eb88afbe05855e900",
-      "title": "Nomination open for 3rd edition Of Ghana Youth Excellence Awards 2025 - OnuaOnline",
-      "summary": "Nomination open for 3rd edition Of Ghana Youth Excellence Awards 2025 &nbsp;&nbsp; OnuaOnline",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTGlBTl9kdU5lVmJaQ2ZJNlc5MFp2d3g5Q191YTdsdWdZbEhQcEZVeEtGLThSTG15dndoRDNsOHZEUl9CdDQzcW9iUzBJejk1dmpNUkdmNDktS2l2RTdhaWQyRE1zWEI1TWtRNHY1VUtzcVBZOVEtWWRCLWsyWnU2X2RES05FellDMkpycmZENS1XR09qT2ZNNw?oc=5",
-      "source": "\"site:onuaonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "587420931ba620b56c1e7b6f59dfbc31864f8c69a649ee8ebbea7807e90f3630",
-      "title": "In Ghana’s politics, hate kills trust first - OnuaOnline",
-      "summary": "In Ghana’s politics, hate kills trust first &nbsp;&nbsp; OnuaOnline",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYbXlYejBwRXd5TmVXS0haRV9kQm1kRnFpcXItNTZUUnNGaTNlamlCdE1CVGd0eHRZbVNFVlV2aUhfUzlQN1NTS3NsZDRqaVkxZ2t2LVNQSE1OS0JWU251WWZNbjVLd05zbmtRbWt5NmNhNWM?oc=5",
-      "source": "\"site:onuaonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "58811d51521932a1bca8c28e2d60f8105e8599bf4bb1f5acc3c6496e98dda66d",
-      "title": "Abossey Okai Spare Parts Dealers Association to establish interest-free fund to support members - Ghanaian Times",
-      "summary": "Abossey Okai Spare Parts Dealers Association to establish interest-free fund to support members &nbsp;&nbsp; Ghanaian Times",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNai1xTFVnRURhU2VkN014c1RUczFQMmlKSmRJYURLLUJMQWpRZFVJV0dmdENwR3NMYWNiQU9oc0Z1OHlHWEgtVjdOUFlUSUxZbElheTYwV3ozSWZWdFV4YjhNcldrc2V3Wnc4WFREWjhwcnIwclp4dFFiTG04czBrMm5mdU5OQ1dTZEVnY0pLazBjX2ZUbmxZdThtNmNDSk12bzZCSzhaOFVpc1lvcmFuTE53eldodHdaVnJYZjFZbnllUTQ?oc=5",
-      "source": "\"site:ghanaiantimes.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "3f1a9a28377dd938e0c343b6760a0eb2d2ca3cdd0cc8d32080e23429a8aac1f0",
-      "title": "Study urges integration of indigenous practices into Ghana’s water management - Ghanaian Times",
-      "summary": "Study urges integration of indigenous practices into Ghana’s water management &nbsp;&nbsp; Ghanaian Times",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOazF3M28yMzREenpWVVhWLUo0czhpRHRNT3V4NnB3ZW9NSjVXRzdJUDhhT1FSNzdGeWx3a0VpNFJUdHE1V1BuODJLc2prakNickEwbVc3eEhiTUFNMzNNdnhxU0FlOWk2Zlp0d09KR3UtRUN5X3NMSV9ubXJFa3VneFIzRFV6SUowN0dPMklvekhSRjlwbjVCcFNYVHhDVXNxd0ZSNEtrNXZmUQ?oc=5",
-      "source": "\"site:ghanaiantimes.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "15837e6b456157e95c9a9ca9ff227513380a1ee99f2b0c50a07d205bb2195a47",
-      "title": "Why Ghana must choose rail over national airline - Ghanaian Times",
-      "summary": "Why Ghana must choose rail over national airline &nbsp;&nbsp; Ghanaian Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRC12aG5qWUVjclNkWmJ6S0duQWpqODlhcWZSak4zZ1N1LXd1VENQZkRJX2NQMm4xM2xTNHRyMUNMdW51bUJnc1ZFQlBxMkxGcjJDUzRMZW9vVEZTbzhKNll6MkRadzNkcXpraFh1akktcnVhY3FQSDdTbEx0VnBmbWhJM2E?oc=5",
-      "source": "\"site:ghanaiantimes.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "1b65e6586cb5026d3551f5c7bedb5c93d118c5fbb91b0d43cc90a31ecb742d67",
-      "title": "Ghana-Malta Relationship: Building a partnership for the future - Ghanaian Times",
-      "summary": "Ghana-Malta Relationship: Building a partnership for the future &nbsp;&nbsp; Ghanaian Times",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWtORzhMUVB5SkVZQ21nUjI2YUx2R2hNN2J6RWZyaHJCRXNDTWY4bDRMdnFwa2h2WXY0QzltdnNBMk8tZXdLc3k1R3VPRUxJdGtUd1lIWXZPcWFtanpPZElpdXRSdUdqWHpsc2RyeVJtOTFRS1ZwcWRVTTZjdmlsM3dNS3pMaEpxVHRwOVBrVUV1NnpOQW5z?oc=5",
-      "source": "\"site:ghanaiantimes.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "45de4245a8788ad3377c1a0d5d5de87b33bf823efcfd73628c46c82490adbc3a",
-      "title": "Ghana’s BRICS ambition: Why governance will decide the outcome - Ghanaian Times",
-      "summary": "Ghana’s BRICS ambition: Why governance will decide the outcome &nbsp;&nbsp; Ghanaian Times",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRk5JRjNxYzVlOXVFNlVnSU1MXzVvcXNteFU4NDRFS1cwN09sWWdOZnlrZ0pmYUxQTTk3Vl9tOGRTbFNkLUtOLVh2R1dtblpZaFpxcUc0OVpDS3EyU0ZDdTZLeTZFd2hHMWUxTUNvRnJqdVhCYVhqRXVHN0VwNFNUREhOaWFGQVBtMERiMjJaNnN6YVBH?oc=5",
-      "source": "\"site:ghanaiantimes.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "4f863e10955f203680204d4d52d2ffdbca4f1de2afaabc9f3545089ccec4d904",
-      "title": "New cedi notes will promote Ghana’s history and culture- Prez Mahama - Ghanaian Times",
-      "summary": "New cedi notes will promote Ghana’s history and culture- Prez Mahama &nbsp;&nbsp; Ghanaian Times",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVoyZEl4UHdEbVNZV0ZUQkxKUGdUYmlubWtnalpiVmNWVE1GdFFHT181LUV5M2cwa0FaTDcxem0wek4xNF9TMTAwd3p4SFZxeHlHTjMybkZyMnp0TE9lWFV0SFM3YlRpX0FRMXZFTFVJa1pRTUhNMnVGeGgxeFhSVTV3cGFVM0w0ZG9pM3IyNzE2M2tkOVhPelhnMzU?oc=5",
-      "source": "\"site:ghanaiantimes.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "be0ea9f3f4c02b7ceebfe59fccc4d44aa364496c91ef6d4b593c9eb42527c591",
-      "title": "Dr Bawumia calls for peace, unity to safeguard Ghana’s stability - Ghanaian Times",
-      "summary": "Dr Bawumia calls for peace, unity to safeguard Ghana’s stability &nbsp;&nbsp; Ghanaian Times",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUU1JV3pMYTZzRWszTllFUTltV3pFLTR2dGhDNWYydktjUHFqRUVFYVNpQ2RjTl9qMUk0NS1xZFhFVUc2S0hyOEcycFZXNkFJWkNGOXUzZUM0LU5GRTRBTloyZ0ZlcE1lRVd4eXh6bzVGNktOYzZzSFltcHJoMFYzQ1Q4Z3ZkOEtQeTQyRDZ1Nml5RlZCSHo0?oc=5",
-      "source": "\"site:ghanaiantimes.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "35f96c6b199f3ff7111853a1ef3be4e39d7dacca244dba1b3ac139fe207d0a11",
-      "title": "At COP31: Ghana pushes for bankable China-Africa green projects - Ghanaian Times",
-      "summary": "At COP31: Ghana pushes for bankable China-Africa green projects &nbsp;&nbsp; Ghanaian Times",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1U5NU9INFJxOHljYTZILVd6YU5IN2Ywa0x2djk5UTBvMFF2cXVubmN4Sm92UHA2VGFIYm1WU1AzR0JZUTlsMkhXSG1RZ05CU3RrVTJhX3o2TU94cGtacEY1dktaaXhiZzFVOTFrSTN6Z3Frc3JMdXdyYmxuX0pLdTF2MmIzRjBXTlZBU05HR3hRT3RUZzE0?oc=5",
-      "source": "\"site:ghanaiantimes.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "663f8ec1fea8ee6b2f7aa7cfa82f9aa1850f1dd9acd7f0edc915d00a7f6c4514",
-      "title": "Ghana joins international community to commemorate 81st UN Day - Ghanaian Times",
-      "summary": "Ghana joins international community to commemorate 81st UN Day &nbsp;&nbsp; Ghanaian Times",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMG5nY0Q0UzVjaUd2c2tRaHhhS2pORjBCUVBHNms2VWFuN0hpWkQ3a1NMWlJ0TnBRSEROUzh3T20tVVdxemRkVndObnJPU0hFaG9FVzc5eENPQU5ZanpXNTBlSnBqaXFOdUdNRE1mUVU4V2VhVDRsSVZydUt4MDNBZ292a0h1S1g2aExrUVVNR2tFaVpKMmd3?oc=5",
-      "source": "\"site:ghanaiantimes.com.gh Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "d8672205d841c16f12f7cb3809335c160bc36faa8852117538dc6f32c26971dd",
-      "title": "Parliament passes Anti-LGBTQ+ Bill after fresh third reading - GBC Ghana Online",
-      "summary": "Parliament passes Anti-LGBTQ+ Bill after fresh third reading &nbsp;&nbsp; GBC Ghana Online",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15R19IeEo0S2VJNEc5R1J5cFlKYzdaQXhCbmI2bVp0V05UeXZ4WVh2QzhMRzFtbUpRU0pXaWRnTWVTY0dSMzlITjJmSnhHZkxiZ0Fkcm9VdFN2YWNqcnRoVWhPVXBZYkMxQ2c2TzFhZw?oc=5",
-      "source": "\"site:gbcghanaonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "bffca9ce41e2dd499179fc5cdbb5b269fc859c8ffeef50897bfe65a407c2b954",
-      "title": "Africa must take charge of its health security – Mahama pledges $1m to regional health centre - GBC Ghana Online",
-      "summary": "Africa must take charge of its health security – Mahama pledges $1m to regional health centre &nbsp;&nbsp; GBC Ghana Online",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uMkpIMHZTdWxtb1lqWHh2SF9XQVBtS09FM1VuOTZpeVBJbktxcWczUVB3UmJQQV9DYUs2NndJcU9RcF9YX0V5SjJheWZTTTRqUU1kZG9PM0llQ3pobWYxMHFCNGJyMjdOdHN5cnJ2NVdHdw?oc=5",
-      "source": "\"site:gbcghanaonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "a131f00c1211d590a81367613e1bfceaa2de504275c81740ebe916a9ca063b5a",
-      "title": "President Mahama urges whole-of-government to own Ghana’s 2027 AU Chair tenure - GBC Ghana Online",
-      "summary": "President Mahama urges whole-of-government to own Ghana’s 2027 AU Chair tenure &nbsp;&nbsp; GBC Ghana Online",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTU1RNjZISS1SeGFwc1MxZ0V4dldWTllkYWZ6LUxXQ1ExeEYxbG8yWDI1eVN1VlpRenJvU09VeU9UNWhzQUJLbUFRVzhCdUNsMXRUYWtNUUl4ZWV3WG83Mnh0Z3R2Sko4NVBKT2tWMGpOaWI1dy1oMzJVRHpMbkVwMDFyV2JHWEV6TGpVODVaVElOaUIxVUtrdUpCaWdwamg5NEx5MlQzaEFRNU5mcUZsMl9rOVA1RGJX?oc=5",
-      "source": "\"site:gbcghanaonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "3e19ba143c30651890878e388f63d67573ebb76bbca42c8aa4eb1211c5d604f1",
-      "title": "Afenyo-Markin warns against Parliament becoming subordinate to the Executive - GBC Ghana Online",
-      "summary": "Afenyo-Markin warns against Parliament becoming subordinate to the Executive &nbsp;&nbsp; GBC Ghana Online",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGM1ckdsbWVNUk1adVlSV1d1MDUzVnVNSnZtcG0xYVFkUUV0TWhoRzVuWGMyTHg0TEtoUlJwTHptVE0wbGFKQUNCN3NTWDZSZjBkVTVKWV9HekFQQzJzZ1hseXZwR1RtNU9FV1c3UjBkMlotOFdXNVpyNXdqdlpCM29DWjYwMUlhX3QzdEVqYVo4SkhBQzJpOUlDTV9ndGUzaTUwNG1raGN3X3hUaVZDeTY3RWotRjhQRlpVMnhGVDJaNFFNOEE?oc=5",
-      "source": "\"site:gbcghanaonline.com Ghana\" - Google News",
-      "media": null
-    },
-    {
-      "id": "e83cd563b92853a522d75000b198545d62c73344b1557adc4ccf092cdecb60ce",
-      "title": "Parliament ratifies €119m French Treasury deal for Ghana Navy patrol ships - 3News",
-      "summary": "Parliament ratifies €119m French Treasury deal for Ghana Navy patrol ships &nbsp;&nbsp; 3News",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sOXFqTnk4aUtyN0dxajZxb1RlZHNSakp1c25EcDRqTFA1TjRfWjFJMzZ2RnMtS19Jb3k0TW5kazZrVERNeGVsTXhqU0tXYkVLU29kU2Z2YkNSdldhOFh3VHgzcXBCRmZ1SzZqRUtKWQ?oc=5",
-      "source": "\"Ghana politics government Parliament minister\" - Google News",
-      "media": null
-    },
-    {
-      "id": "68beec3406bee5efbb5e9b3e1131f2383f711865f286ded52a6df8c72f2e21b3",
-      "title": "Parliament to be limited to 300 MPs as gov't accepts a key CRC recommendation - Yen News",
-      "summary": "Parliament to be limited to 300 MPs as gov't accepts a key CRC recommendation &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVi1ZQm9sYUlWdlJVaXNSZTdCSm1tbmxkQzFLTFg3aXRIQXZOQTI0QWVYU3liS0lCYVNvUDFVY0p3SDdhaGpNYmhzTkFIRGxYeUlBbS1FaE9HbV92SjZBS19tNTgtWHF0SkdiRlJHdFpPSXEwTThkamNhQ1dtMjhEdTNXX1RIYTltSlgzRUl3d0hvT2RPVjJmT0ZNa0E?oc=5",
-      "source": "\"Ghana politics government Parliament minister\" - Google News",
-      "media": null
-    },
-    {
-      "id": "a9e3cf016d3f2fefa386dceb96d24a168d12638268762dabac2f00d7a52c6361",
-      "title": "Abu Jinapor, Bagbin And The Minority's Parliamentary Conduct - Modern Ghana",
-      "summary": "Abu Jinapor, Bagbin And The Minority's Parliamentary Conduct &nbsp;&nbsp; Modern Ghana",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcFVhb3JyeHhEQk01SDBCaVhkNTNNR1cxMENZYS0xM0JJakJZWHduaUJ4MEpCRm0yT1pxZDBNOEV5M2d3d0h3SW1BT1FVeVlRSm11cU9GcURCY0JlZktzSWhYeTRpakdubVBLVGZrNFBCOGlhTU9icGg2RUdmWVpfM1JEVzN5c2pvZ0lPR3g0SERZWl9Uc1I5Q3NrY9IBmgFBVV95cUxOSmEwVnVCdkc5cXVRUkMtMkJsRXlFeXF6TE53SUk2RDl6Y21JeGlHc210TXMwMVE4aFpMREpiYm1KeERmZkx6bTN2c0tYOUZZeUFiNEVabTJiUXkzLTR3UUhBazdjTGRuXzU3WC1OdXkyMlNMSW9zbi1iZFpad0M1ODZHT00xcUg5U3BoT2lKY21BSjVialF0MERn?oc=5",
-      "source": "\"Ghana politics government Parliament minister\" - Google News",
-      "media": null
-    },
-    {
-      "id": "a5613ac94ece5e8c2e37bad0268570ad25d5760eb235bba3bddbb461bfdabc1e",
-      "title": "When NPP Distractors and NDC Bootlickers Take Centre Stage, Who Speaks for Ghana? - Modern Ghana",
-      "summary": "When NPP Distractors and NDC Bootlickers Take Centre Stage, Who Speaks for Ghana? &nbsp;&nbsp; Modern Ghana",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPai1xNFhPazBtNEx6Q2hxZDFxWER5NE9iNDBSakJqMFNjaDF4NWNlbHBVeHBiMDREVHRzQ3JFODZPamE5U2RKQlhlbVNBMFVHWGI5dE1zT2VQSWprYkM3eFFCYmRrZkZqVzItTHZlQVBVYmdOOG9RMnZXVi02bUFic2VTMEZzWlNIekg2LTluWkU2eFlXbFRua1BWVDfSAZsBQVVfeXFMUEhnc0h0WXBKYy1XcXRaOEk0MXRTNjRzVnBwWHlpUmJWRkhmTWNmYVd6WkZrclZaRUNLN082cnprZDNaSTE5SHNmcEdLdGlBRlR5NWh2bC1aa1FxNVRPa0d4aDliQmNkdWIybG9IdlNEb01vdVFJMDVhRjUyQUtYNlNKWjFRNFBraGl2QVFtaUxDcEw2T21KTmtsSHc?oc=5",
-      "source": "\"Ghana Mahama NDC NPP political controversy\" - Google News",
-      "media": null
-    },
-    {
-      "id": "ab3d199245bcb7b776468e44d669d176237bb0f203411c18bc4dc94d0f05baa7",
-      "title": "Ghana NPP: Supreme Court Action Seeks Mahama Third Term Clarity - Wansom AI",
-      "summary": "Ghana NPP: Supreme Court Action Seeks Mahama Third Term Clarity &nbsp;&nbsp; Wansom AI",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY3V1TE53dk13eWN0RnM1c1g2Y1NIOGZBVEFJY2h4S2M1aFotTVdnWjM3WWN4ejVHbjR4TDUycHpncVJ0cG5sdlZoZUFWa1UzamdwSmtVREY0X2xQX253cHllaVNzUlRpcXNJUko2WF9hcTlaSERMWFgwcllYblRHRTVQV3doUEViZFdOb19pT01FWDFmUGlQQnhiR3FVXzByOXp2b0pRMm5fRzFLU0phZFgwV2tOb0xJdGJjaw?oc=5",
-      "source": "\"Ghana Mahama NDC NPP political controversy\" - Google News",
-      "media": null
-    },
-    {
-      "id": "b90fee1a07da858a027ab0bbb1c8e5d49bdf797d8c57fd59063fb21c05e61f5d",
-      "title": "Blame NPP’s Supreme Court action for Mahama third-term confusion – NDC's James Agbey tells Bawumia - MyJoyOnline",
-      "summary": "Blame NPP’s Supreme Court action for Mahama third-term confusion – NDC's James Agbey tells Bawumia &nbsp;&nbsp; MyJoyOnline",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbUxzTXYwZUpkWmJGOFZqd1VqVmVqc01vdUlRMHJYZHBMeXQ3ZFFtcU1WMFV0WjRVV3ZKV0lwSkRMNHdCYm0zYmdmNU82ejV0LVFsa2xaUnZCZjlwV3Ywa2hneUZvb0szUmFROE5kd3BPSkpaVGp3UThjMnI5MnZDR1BKWklUMnJKUnkxTldDYXRJVjg2b3AyN2JfTlk3RHNCRjUzWTFscVRRdFBYTFc3RnZkRGJmNUxuX29pVDRWdnI?oc=5",
-      "source": "\"Ghana Mahama NDC NPP political controversy\" - Google News",
-      "media": null
-    },
-    {
-      "id": "3b0be8399b9c190e003661bf5122be2b1a4be1c11a69c802d90c32f6856cf302",
-      "title": "2025 in review: Controversies that shaped Ghana’s entertainment industry - CitiNewsroom.com",
-      "summary": "2025 in review: Controversies that shaped Ghana’s entertainment industry &nbsp;&nbsp; CitiNewsroom.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFE2RFlGWWxpck5FRE1iMkZac0JPLVZfQXVjTTlXZDlHWDFmdnotY2ROV3NQbUNGR29QZEVSbWdCT25BbV9uZDR1VGJLSkJySVRjcGRhRVlZWndNU0JSYkdEMmZzRmxjTXNoVUpQNlpjQ1BFbzFOY0Y0OGhWMVNYREJpV3F2STI3bzNCd1daazZmbjl3MmhfeHdCcnpSZlN4R2I1Wi15UXJQbTQw?oc=5",
-      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
-      "media": null
-    },
-    {
-      "id": "cc0b92f0b0f2b4093ac18d15e334b88e1bd284725edd879866b410c79bc1243e",
-      "title": "What happened to Larruso? All about viral allegation about popular GH musician - Yen News",
-      "summary": "What happened to Larruso? All about viral allegation about popular GH musician &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTUVyNmdtLXJuZ2ZGeXRxUDVRNEdNdU9CMTQtVUViZWxMcjczRXlHR3JFb2NsZHNrMHYzOWNiXzhfdFpVTFR1TFNrMUVOYU5Ceng4MS1fWE9hLWJZVm5hSkl5VVBqWXlETnh0VXREeUczZzE1b3RHZWNFR1o5dDRURXg0a2dmbHBHS0duWWlsa1ZNY19qTl9FeVVWZ0pfVFJkeE9keXpmSXBSbUdCd2wyQWFkemQ3OGJab2pOYkZoSldXelBiSFF3TA?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "c3e6b478cb729f7c2a77a735970bb5ca62a67d1001ab583be2c92415011c8f82",
-      "title": "TGMA Awards 2026 winners list: Black Sherif win Artiste of di Year for 27th Ghana Music Awards - BBC",
-      "summary": "TGMA Awards 2026 winners list: Black Sherif win Artiste of di Year for 27th Ghana Music Awards &nbsp;&nbsp; BBC",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tdDVtdEtyQWJFT0ZKT3FLTVhVNTNlYjhBOUZfVFJIOVJJM0g5c19yUndNXzNHS0txNnFGd2plWml3OGlzdFZObU9EY0M3N1doMXJsLURVUGhPVTd00gFiQVVfeXFMTWJmRXphdDREUXQ2R0NYWjg4S3VUZ0FPQWNUdFVGUm1lZUhvNTJMakUxalVwSHRwMEk4azNXYnM5R3hFdkFoSlpTcTZ6SzJkbTFCSXJ2S1F3a0ZHdmJtZFZzalE?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "31c39dc7dddc7aa498eb11b464a05e2f69dc3c27f0844a9d80cca04d760c657e",
-      "title": "\"Is that really her?\": GH Singer OV resurfaces with major transformation, video - Yen News",
-      "summary": "\"Is that really her?\": GH Singer OV resurfaces with major transformation, video &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb0FqODFJWEIyWGlaa09tLXFrOGVxNTNRT3pxZlNMdHBMNXFrcHhwcUZJLWttRWpJZk5Ba05Ocko4bzMzZ3IwTmhWZTkzZnVDQ19vM0NzY1F6Qm4ya3BrdDJxbGlvbkhrcXF1SUZhcnEycE5ZR3h6cldpeWo3TWxJU3pMaEF5aWFqbTNVOXgzbzlQTldITVY5OTY4UHpDWVRTLVNTcG9DcWRQUjdjT2NZU2F4d0lOaW83M1pJcE5xbF9Sb0p6V25HdkRBT1BQNG14?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "db931d5fdc363a1ac7131abbb0088bfc87175452d05ec21076ff00d08c5100d1",
-      "title": "6 Ghanaian musicians who have released songs to support the black stars for the world - Pulse Ghana",
-      "summary": "6 Ghanaian musicians who have released songs to support the black stars for the world &nbsp;&nbsp; Pulse Ghana",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM0h0NFNEYkxqbTM4cFpnTFZrOU9sRXVDWkpjSHZncVNWZTVzZEItZzBfRXlfTDQ5ZEZhUGlTS253S3VWMGpmNGFNdlY4U2ZYM0QwX0NyQTRxZGdUT3BpdWg4N1lyZV84SHFfMTMtajFXdEVETW1GRWVuUWFBY0stbERKWXBFLUVUU2Z0MnhlQ0JVZ1lhRzRlVzVrd1lneDdpdG1ZNDRuWENtaUNGTlUzMkV0VEtRTFR0eXBlR283WHRrLUNBVnd0ZlpwTFVqamgwb3c?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "d44f6f9a06fbc5f49af8cbe66a19c9ec2d5b7aa7095c449c0d6caa443c75ccf2",
-      "title": "Stop chasing hits, build your legacy — Daddy Bosco to Shatta, Samini - Graphic Online",
-      "summary": "Stop chasing hits, build your legacy — Daddy Bosco to Shatta, Samini &nbsp;&nbsp; Graphic Online",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWk9WNUhibVI2djFma2pnLXJEQndncGdoTHl4V1h1a0o1NXpmQWVUbDhiSjI5RFJ5U3N4d0N1VHllNWhQSG5HbUlZR211WGNDa3Y0SzNEYmpqZjhFUDViNVhOYlIwZEt1bmJfbnJ6ZDVSbWFMbTc1dWQtTnhXQnVoV1ZZS0U2T015YkZqTlhkZC00SVhUakFqTGhrVVhlTUtnTHA2VmRicmFaaU45Q1FRb2pHZ3pnaHNjR2ctaW00dmw?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "e7e3ff9a4102b76290e296e1025ab1d9315717d4e58a016724f2baba985b4120",
-      "title": "An Investor's Guide; Ghana's Entertainment Industry - Legal 500",
-      "summary": "An Investor's Guide; Ghana's Entertainment Industry &nbsp;&nbsp; Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMkQtSlczdDdhUkY0YTFpNHo3bzBBd2VBT2MxNm9XRFdWTUN5MlFWZE9yM0pkd1ktTjNwTjMyZ2xRYzRja2dIczh0eTdpa0J4bk9WLUxKa1JpVURHdUNwcjd2eUI2TFpSNC1EbGxGY1ZDbm9LdXMyUFZLbm5BOHdUNmpwRlEyOWRxZU4yVlREbFJ6dE1hcXNJNF80UGFSaWh0alRLVF9zeV9LZWdqcmhlcEFJYnRHNk5iLUFxQktsdDhDUVM2X1E?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "ee512553e30be08f04d0996f12c56998043f405347484919966b77bb94aebb8a",
-      "title": "A Beginner’s Guide to Breaking into the Ghana Music Industry - Modern Ghana",
-      "summary": "A Beginner’s Guide to Breaking into the Ghana Music Industry &nbsp;&nbsp; Modern Ghana",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUlMWkxiVUpLcVhjUGJ0NUNVOGgzRHRrc0M4eS1PeXVYWkVKQUFfQkh4T3cxaVNvWWZ5eXFCak4yeUpUVVZ4ejdPYmRFMFJYQlduOUdFamZ6VjVlVU90c2FHbDMwTklnOE1HUzBZeDJkZXBGVDJvS2dUYXdEaTBWNFB5cVV0YVpsVzQ3YjU1QkxoMHVsUHZKbjVUZjA0RXVaelRfMNIBowFBVV95cUxPYjVNcVRQd0F2eXRsRXllQkdfZG1fS2VsV29mR3p6SGNGT2hMb2dRYWhjN0RqUFQ1UklWaU8xUzcwUkgtM19VVTAwM2lDZmZmMVoxWEE1SjV6Z1E1WE5qckFia1hTbWsxSUV3b0Z6Z2pONjVvbGYyQmstZ0xxWWxmNFpid3NEZVFMa2dTLVZMLUQyTjJadTVDSUdMeTNxNjZQWXo0?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "259c20e122b580e62e89f4be65ad29035dcf36851ea5dd6a3c74543c00c9bffb",
-      "title": "Lionel Lawson: Popular Ghanaian Media Personality and Gospel Musician Reportedly Passes Away - Yen News",
-      "summary": "Lionel Lawson: Popular Ghanaian Media Personality and Gospel Musician Reportedly Passes Away &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQTVJR05IblRENThONlRZRW1UMXU0eUxsaU5hX3BULVlLNDVIazRnc2FyLTNpZEU5N1ZKeDMtR1MwZWV6QnhVLS0xb2FNdnh6MEUxVzdCRmFmU1RFUy16SjFvQ2hUbEJnN3R4ZU1GRUZMQ2tKSUtlWHJBZWpueFRrZThIanpNbEhsbElkZ2liV2RqVjh3WXY4QTJqRDA3VEU0MWZNM2NGOEhFd2hSZ2xpSVBmTG5pemxJWDVtRkZNeU9lQUVrMzRJdE83RmRMUnVlNkNGQ1EzTQ?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "11048c229048fd3cbaf97058ed3d045f28c6e1ab859198381e59ec903797bd4b",
-      "title": "10 Ghanaian Artists Set to Dominate the Music Scene in 2026 - Pulse Ghana",
-      "summary": "10 Ghanaian Artists Set to Dominate the Music Scene in 2026 &nbsp;&nbsp; Pulse Ghana",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFNEU3AycG53S0NkSV9sSll0eGhqM24wWlo0ZHR4cncwY0pFRkIwMXI3eDMySmtiTGYxYXF6T0Q0T25XR1V1bmJQeWRHSEtVZF95emx3Wlk3SU1ucFFaQ3c3dmFPOUd5MlV4R3JfeWRieHFmUW5QQnp6eFkyLWc3cnpyRThkTHU5eXFDcTdyQU5ta2twTTZXRl9qU2h6TFJFZEE1cmRmcGgzOUR4NGlJ?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "9bc23a7c68a4eb667017dc6b6e65b3bde317537c4539b3ac4e7b88a6450f4a80",
-      "title": "\"Enti SK Originale nie?\": Popular singer confuses fans with current state abroad - Yen News",
-      "summary": "\"Enti SK Originale nie?\": Popular singer confuses fans with current state abroad &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVWlkemRaa2V0c0d5RE9aYzVEUnhMMWtScGljMUpmY2E5SXBxckI4N0N1UnNBUjFqdTVob04xMG5TSUxjUk5QWDBwVjUzU1BybEU2aTNCcUFQNEZDOTBQRnlPZFRrV1ZmeUNOUV8xbTNWYUJQWE03d0dPdFFqbDktLTE1ZWNWc0RyeVJiRmdaN2lDYXB0aE9OQ2QwSlk4dXBuaGg0VjF6ZkdNUHphT19aenhWVHR3aWowdDJXNnFNcVhjZlM0STUwc0NZemZIaTg5QlBBbXhpWUNnQQ?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "65bc9348be182b94690cf2c78846f438dbcc78a7ea6003d4686633a909cb0c7d",
-      "title": "Popular Ghanaian musician B4Bonah's camp breaks silence on viral death rumours - Yen News",
-      "summary": "Popular Ghanaian musician B4Bonah's camp breaks silence on viral death rumours &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjA0Um9qSllIMVdWUkNLcmxnaU9oTTg5MkEwN25IaXpQTllXM01LV0tWM3BPNnJNUGlTbzhiNzNoeHlYaUNTVW5WZnc4dzRaRDYyZ19XemZ3cUxvVGEzLUxuSkZuM05SeUY1QjFXYmRsWF9vdVNaLVZRS1VhMEo1ZEM5SWNFVWlLcmtxSmplajFrWlkxMlZsdmQ2Wnh2Y1AySVNYOHVDcFQxU1FlQnlPU0tjVS1lQXNYVDZKVE96dFBmM0R2Q29jWkc2M3FnbDZuQ1lsTlZUSERER2JlYkE?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "ca08decb24163395b17080d7a6dfa458c2cc6c3aea41a9bcf18596ddd420cc06",
-      "title": "Ghanaians 'warn' popular content creator after tight hug with Black Sherif - Yen News",
-      "summary": "Ghanaians 'warn' popular content creator after tight hug with Black Sherif &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWjU3WUZCeEdkc2hUdzNFcVFmZko5Tlh4Q0FsdE53X3c2WGZmbDF2bkNnMi0wd0RSNWl0ZkFkT09IbHRPbUZFczNlSGRBdDJ3MjVFWHlnSm1TTGtaZlI5V1kzeGZPTWJmVVJyUHVBSWFHQmJNRmFKT0Q0SmxCb1BwX0p4TWNDenZ2N3JhaTd3bnpuQU9pSHI3NDhnN2otRC03QnItNlJXRXhmN0xjeWFyNWxpSE1IT2tFejFIWHB1ZEFFQjgtZGVyaThYQ3ZKcC1UY1oyclNRQ3oyUVRkb01TeUVuYTE?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "d05e4d009bba58fa980097106e4391ba2b79b0b2c092e19ac8be211881032b90",
-      "title": "Popular dancehall star declares bid for NDC constituency executive elections - Yen.com.gh",
-      "summary": "Popular dancehall star declares bid for NDC constituency executive elections &nbsp;&nbsp; Yen.com.gh",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbXdud0Z3RU1XNE5EckZtXzZtcUpFSGN2a19TSnkyWDNXeTdsREdGYmxKa1g1eURKYlBLTTQ5QzFYWHFyekowSFJhRkQ4OEZCdTVFVXB4NTl2T0VyVXNDa0x2bWI2TzY5MjFDZG9OckMxTUZXZUdkekR1WGIyMVNKRzdBNTVwc1lLZFhabUhrbjhLQ2djZFdfcGpGeXYzb0VIaXR4eEpiX0VjdGp1QWt5VnBLN01QQ1BHc05aLXJJZmxmWnFwMnU1Mk4yZ1ZDbHZuR3J5TmNKTl9hT0l3?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "488acdc393ed6ffd5b26ff71745f255ddc5f39f6ebc60d60ea7c432f20897bf2",
-      "title": "\"Abrabo mu nsem\": Delay starts GoFundMe to support homeless Barosky in the UK - Yen News",
-      "summary": "\"Abrabo mu nsem\": Delay starts GoFundMe to support homeless Barosky in the UK &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMk9mZFlvbDUxMHFxeHlhOWpCWUFOUHVkZHB5QkJ5OWo4YV84TjNyZldVRE5rVEMyTl9KOEdyOEdOV1VWc2ZSOUdncTg0TUo5eERHdzd5MktLazZzdHRMc3hQVjVNWDFiaHBYWndfTDR5bURnTWt0YUFXbURKR0VQWVFpX01EMjVxZ2M3cjVERGJ1SndEd0xhN3BDZU5NcUFobVhVSG11endnMS1uNUNveVNVOVJLSGx1eEIxSlZxTkpHZ1NN?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "c383d2664117e51bb7a07c88ad9dc17e296b44390a2abc710747d6c3f90e98f3",
-      "title": "Heartbreak as popular GH musician behind the hit song ‘Odo Wo Din Ye Me De’ dies - Yen News",
-      "summary": "Heartbreak as popular GH musician behind the hit song ‘Odo Wo Din Ye Me De’ dies &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMEdQOHFMS1E3MTFCaVJ2YnR1UUxISEh5a2lOQmlZbUlMa193eklXaW13eGExUU5PVmdDbWVoNm5Db01LVV9HczZIOXV1OVlCQUNsc0dQOHdiZlhndU91V2xiaEVLdXl5S2FnczN1VmFZYWhVOGVnUGJpRDVobkptV2htUC1aYVVuSVhBZHNFb1VycnNZWUJmbkpXQzhqOVlNVTlWcldMOTRaRmdvakIwejN4X3I1M0tsTEMxbS1rYVZ4VjA?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "92570421b50d3f94d1c2d9d381d82b10311c1c496a720ca326a0d9820f6eb6b0",
-      "title": "\"Fameye must surprise him\": Ogidi Brown's wheelchair dance at his wedding trends - Yen News",
-      "summary": "\"Fameye must surprise him\": Ogidi Brown's wheelchair dance at his wedding trends &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdGRkY01keUgwamZmaVlQUTF3cjgzR0xYc1JRZ2VSMXk0SmZaVUxkeE9mTEFRczFUMHJmcUUwa182MWp4T3lNSnplUnJJeE16LWtJOE1zX05yU1RBOGt1WUVYQ0NaRW9BbEV2UU8tRDZETHBuc2RBR2xNeml3VkNmeHRkUmZFVmdjNm5ITTBrMmpmdTNObHQwYjBqMlMxcVZKRXRVaU5XeTQwenVzX1pNNzdB?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "9a54f1a1a7c208fcfd2760e1118bd0e14f3ee18b25668df2f379b5fdd595eefe",
-      "title": "Popular Ghanaian highlife singer Lucky Star is dead; details pop up online - Yen News",
-      "summary": "Popular Ghanaian highlife singer Lucky Star is dead; details pop up online &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUHh4REh5RFFQNGx0cG9lWFU5SlF6WFFMdG1uSDkxOEdBeklfMDd6QnNBN0VKRFptVGIxeUF5STBFcmdOWjJoZ3kyaU9MOEJ5M0g5VmgwQ1JfNkhQcllrZG1Xc041OTg4TG1JNEZOeTVEVDFuN2M4cWVfQWhCOWNSaWFEVDJublhwdjlKeTc3ejVzUzlMQlZxdzJLcVprc1FKOWQxdmdpbnE1RlhJWFh3bFowNFpEY3pUcDhJSldiTHE0OFE?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "6dd7964f8da8381115d9211dbea03d09b80b424f4848304785aa421ee048c69a",
-      "title": "Full list of winners for 27th Telecel Ghana Music Awards - Ghana News Agency",
-      "summary": "Full list of winners for 27th Telecel Ghana Music Awards &nbsp;&nbsp; Ghana News Agency",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXBKUEp2X21ZLUlnWE9Wdy1GUnU2N3dCUFhWUktyaGg0VDFRc2xBWDFVeWd6OVoyX0s1WmVhUmYtVm5VM3lPaGpvZmUzdjk4ajRfdkdHd2dWVG9zYVdGQ3VMbUstb0pwUzQ3TXh3M1BranJsem9Ra1o0YldyN3RHM01lSWZ2allfM1BNdQ?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "9ab080eb583456da0437abb0e5b38e96bcde15c996e6ea7d35ae1bb043acd070",
-      "title": "Kojo Black pushes authentic Highlife with Love | Graphic Showbiz - PressReader",
-      "summary": "Kojo Black pushes authentic Highlife with Love | Graphic Showbiz &nbsp;&nbsp; PressReader",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xanNaMkhfLTV5dllZYmFYY0lOd1p2NTc1ZDZIN0pXNUYxOEpvTGhZZEQ1VGFjVjd0bGJISnp3SWdleTMwb1hMOVNreDAyNjF2c3pyQWctSlFCZjBCNXcyblpncFZEOENjYlFkRk4xbFRsOGF1cms1VlJJQm5NZEE?oc=5",
-      "source": "\"Ghana music artist showbiz trending\" - Google News",
-      "media": null
-    },
-    {
-      "id": "6884c46b1d7ea3390357bd72fe5ee26585f3df3473216464aaa7a82a0ceac584",
-      "title": "COP31 showdown: Video of Ghana minister pushing back against disrespectful Turkish host goes viral - WION",
-      "summary": "COP31 showdown: Video of Ghana minister pushing back against disrespectful Turkish host goes viral &nbsp;&nbsp; WION",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa29HX0x5ZXF6MUFIbVJvRm5aNnU5cnAwYmNBNmppOGtYX0pXUGhVMjVPVHhaVjdoRUdscmpSQ2kzZ1hsWWFhLTV4YWxLTlViTlZCUlppUVRkcXM1UUQ2aG9KdDZ6X3ZDQUVVd1AxMFl3VzRGSGVfc201dHlzdElhU3FHaXNLWUctczQ0cWdfdk9WZUdZMHpxNmRHM2tnOXo5Q0VEdjhUbmgtbGdmcWpmU2ZKbmcwVTB0dVJKY25qT29ESVNfODl6ekQ0dDhUb3Boc0ZzYWNBajBzRFZQ0gHiAUFVX3lxTE5KN3JVZ0NVQ2JjLThaTWotbzBjRXVLSlpkYUN2aVBWVXNNT1RtZGt4R0kyUnl0bEVjV3dGX21MTFNRYnk0SEsyYTRpSHdUam1iLVRuaHZMYjZGRkFzU2ZmSzFCWkxmMHRQMXFCNDc4aXR3bVJMcW1DWEtSM0NSNTZaa0F3ME5mSC00UFhaQ0JkTkNURFRmR2czVmRtLWFGMWxtYVQydjd4X3Y2YmVoMGFTanhQbkZhOFhXT0xCdGdIc1FFdkFfaVRxd0pmUjdaQVNnSXNBaXVZRUFJTlNVeXltdlE?oc=5",
-      "source": "\"Ghana viral video trending social media\" - Google News",
-      "media": null
-    },
-    {
-      "id": "5bdb0ffa706848ba69fe6d5e6e43a52f1993dcddffeb713bae2dbbe9ceb6c8d3",
-      "title": "Meet Djifa, the influencer and doctor going viral after Asake's O2 Arena concert - Yen News",
-      "summary": "Meet Djifa, the influencer and doctor going viral after Asake's O2 Arena concert &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMGQxWWlZSUJSU2FmRmdrMnBReWQ3TG9kR1hDNzBPbEJDdkYwUkd6ekhsM3A0TlJNbWRzOFZrUEd6bUNWZVFrUGZVdW5xTW5jdWZPZTRjLWhIZ2xWbG96YzlKYWlDUkp3WXBjcm1PSDNlaE1ESDVFSG9pNXl1TVFObFlUbC1uNDAzN3dDTU9BOHNEb0ZRVlNGWUotMlZoYW1USHA4bjR4ZTZpT0ZFejNTZFhOb0VFNVNycGdZcnExUHYxa2Ut?oc=5",
-      "source": "\"Ghana viral video trending social media\" - Google News",
-      "media": null
-    },
-    {
-      "id": "91691bf4a28b31e7edaccc3e8fd7fd06e9bc3a69209d0ff996e0500ad8addb8d",
-      "title": "Nana Akua Addo reacts to viral video of alleged domestic incident with husband - Yen News",
-      "summary": "Nana Akua Addo reacts to viral video of alleged domestic incident with husband &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR0s5UWN1R0NxRXI4ZzhsWXhaVVNESDNuZGhFTy1YN1lFS2NUZmRubzRTRTlMOUVIRC1xanRMemRoZzd2S3VxNlU0bm5qcEVUSTltdmxpQ2ZMZXVjMXZiTS1yaEZOT1NvXzk5bS05SkJ0LXVlODJBLWdxbXFTanE4QTFCWVVSdEFaQkZmcEhnR3ZUZElBRlJDLTh1Y2l0YjZvTExSaERXdnk1RlgwY1AxbWx0eG5WRHdlSE1heW5zSTdzUnNhUVhqT29HQVQtZnIwZ3hudzYtR0d6QQ?oc=5",
-      "source": "\"Ghana viral video trending social media\" - Google News",
-      "media": null
-    },
-    {
-      "id": "562660a1958d6f20f94f3fd2f249ad1d2cd4a639813ab0263785645c6562588a",
-      "title": "Nana Aba Anamoah slams adults in viral video involving young GH TikToker Adobea - Yen News",
-      "summary": "Nana Aba Anamoah slams adults in viral video involving young GH TikToker Adobea &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORzJZQ256UDJoZlVZUjhTekNOc3VvUTVXek5pZkwwbDU0ejdkZGM3RllEaTlQdXJHbFhQM1R2LXRubHNFZDBTNDRyRDk0Qk5ydFV4dktaejVqOEVoMGdWcFlOMmxITUtWaXlYczdmazJHVWZxOUwwZTBmYV8yeDlKMXctQm5LdnV2ZG5uUXhuQ2lRX05yWGlrdWhmQlVnMzR1Rk51dEYzZXFnNjdjeXpuSTBQSk05aTRtZVdYRDFWbU9vSTB6a3JGeVpMeDRHaFVWSFE?oc=5",
-      "source": "\"Ghana viral video trending social media\" - Google News",
-      "media": null
-    },
-    {
-      "id": "7b7cb1e221db2abf530b3719340ba939b5bb46a3062d833d8ee145062043dd27",
-      "title": "“Abai, nsa aka no”: Police give fresh update on manhunt for viral clergy - Yen News",
-      "summary": "“Abai, nsa aka no”: Police give fresh update on manhunt for viral clergy &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeE5WdjNhWFFTUFgwMDRZbUxkdTZ3UGh4SXlZVlN0Q0N4a1hkQ0c5ZGtBcU0xekVhS01TeFhNRWxrYXR3NzkzcTBfZ1g0RFZnSTA2YXRxV1RtRlgwUGdzc0xBYzRTWnVzcmZaWjFrN3ppbkNPa1RfbWlYM29EWHg2amxDaF9kcldIakVndzZYSnljbloyVk96UnJGejhqSGx3clE?oc=5",
-      "source": "\"Ghana viral video trending social media\" - Google News",
-      "media": null
-    },
-    {
-      "id": "ca721b376ad20925890409ddd88823e01ddaa152dd3618aa975fd58fd6641453",
-      "title": "The Trending TikTok Video Camilla Alhassan Made Against Mahama That Landed Her in Jail - Yen News",
-      "summary": "The Trending TikTok Video Camilla Alhassan Made Against Mahama That Landed Her in Jail &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYWVlZml0dFh4dzktZDJiTEY3emV2WjRmTmtxVV9lQU5Nd1NoemRQUkVrS0syVEM0cm5Ldm1aTFg1WHd2YzNsemdzTGI0VzNLbDBBVVo5cG1DVEl0UWFnN1RWWkstZHdoQTdJMEJqbEFCVEdTTzFtWTBCWF9BbG9ZYm00ZllnajgxdnVsUjN6ZWhvSXphb2g0cW93?oc=5",
-      "source": "\"Ghana viral video trending social media\" - Google News",
-      "media": null
-    },
-    {
-      "id": "99e86168488fdf5ed307436f171ed05020d3c361a9f9f778d2e416816c112cbb",
-      "title": "\"Lord help me\": Ama Parone breaks her silence amid alleged trending video saga - Yen News",
-      "summary": "\"Lord help me\": Ama Parone breaks her silence amid alleged trending video saga &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMklyTHAyeVN1ODBURkF1eWJ0YWhMb1Jhc05RbkFVZlZKV2l0MkVhSmxmYVlXeXkwVUhBT1pHbUJxMDlqN3V6S2lvRWRtNGVjV3dLbDlfTzRZbjEyU0g4dFNGYW11YU5yRDcyUTRLMlliVUJSUDhUMEZ5MXJDSk13SjQzYkZCRWlwV1ZESGxSU09yYklQQUphQklNcjQtTzQ2V2d4MFd2ZFM?oc=5",
-      "source": "\"Ghana viral video trending social media\" - Google News",
-      "media": null
-    },
-    {
-      "id": "67c7d88a2339565f556d64f7fc5da66b3cbe685151dcdb8ac1346a6989f27509",
-      "title": "\"He caused fear and panic\": Police arrest suspect for threatening churches - Yen News",
-      "summary": "\"He caused fear and panic\": Police arrest suspect for threatening churches &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM1pDTnBKcTZqQk5pX2c4eEhPMFdUNy0yNzlJdTJWY25TWGNydVRzbGt0ZERLcUw5WFp4eHI3M2JZZWNUNHh3NWVYSVVwN2lTbEFYXzVWV2hTYzN3akFQWTM4T1NVRDYxRTREcDdicm00dXhabk1QUHJJWW1STlRJVlRubS0tdjYtYjVMUHRlS3ktcGZu?oc=5",
-      "source": "\"Ghana viral video trending social media\" - Google News",
-      "media": null
-    },
-    {
-      "id": "c49b7934eae772c041d24a4d5f09fc784931b81d427795f24bc9f1b59f463671",
-      "title": "Telecel Says It Plans to Launch 5G in Ghana by December - Tech Labari",
-      "summary": "Telecel Says It Plans to Launch 5G in Ghana by December &nbsp;&nbsp; Tech Labari",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT216cUFXSzl5d3NnVEN2ZC1XWEl1Skp3UTBBWXVQeGhsSm13Yk85dEJGdHd4TzNzRXJLdi1hR1g1TEh3WkRFX2cxUkRWaUdfNWxRb2k0c1JNY3drdlpLNEpja1czTWFzdnVtVjIxbUc4dGxjclhhb24zMEtSSGt1ekpqTEdVZw?oc=5",
-      "source": "\"Ghana MTN Telecel AT Ghana data bundles\" - Google News",
-      "media": null
-    },
-    {
-      "id": "035daaf76850c4512a1663807c34424928054421e912a481a326a1c3eb047f8b",
-      "title": "COMAC projects fuel price reduction from June 16; See expected prices - Pulse Ghana",
-      "summary": "COMAC projects fuel price reduction from June 16; See expected prices &nbsp;&nbsp; Pulse Ghana",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbkNkQ1lWOUM1OVZnMWg5eFMtalA1SlJMQ2k1VmZzZ19fUVpTSXU1c1RvbVExV3ZVRTNfZ2drQV9qR055Wm5DYmc3T0RZRF9JczBiS3V2MllXc3lwcWRJZDZ1bi02aFdPcTIwMFY5MUJDM1RhYjk4ekJvNVlVU0JzV1VobG1zSzBUOFhFd0dQZjd1Q3RoZnlfTkRRYlRRQ3daTzFMTGxCLVNtQU5ZTHZwUm5Sa29ybmUwclJN?oc=5",
-      "source": "\"Ghana MTN Telecel AT Ghana data bundles\" - Google News",
-      "media": null
-    },
-    {
-      "id": "3fa9ceb461d7384650e25a8e27b7578137f88e4ebddef47b2cb093c89d6531d7",
-      "title": "GMet forecasts mist, sunshine and thunderstorms across Ghana today; see affected areas - Pulse Ghana",
-      "summary": "GMet forecasts mist, sunshine and thunderstorms across Ghana today; see affected areas &nbsp;&nbsp; Pulse Ghana",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlZSQmlSMFZPMEdzYjJyeTY4U1h0amsxbzRiMlpkM0hHVjU5UU1aZUlmOGNHU255NmVVZUJ1RmpIbk44YXFoYlNUMEJlTXEyalRsYnlJSUhFLXdEek5VS2Q0TUlNeFdEYzh2eWl4YmY2S213dHgxTFN2OHhZd3ZpY1BtdDk4b0J5a2RlME5jRzNNa3prWVBuR3pyUVVOb003R3ZLRW42dy1MRGx4OTV3V2NENTdyaC04dXlPTjBVLTRaamhoeEpKeUtCd3JzQVBs?oc=5",
-      "source": "\"Ghana MTN Telecel AT Ghana data bundles\" - Google News",
-      "media": null
-    },
-    {
-      "id": "e93922c0f99eef858c1e6dccadb96f1611714a14e775d0e5935568ee17675399",
-      "title": "Gov't declares Friday, July 3 a public holiday - Pulse Ghana",
-      "summary": "Gov't declares Friday, July 3 a public holiday &nbsp;&nbsp; Pulse Ghana",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTlVQV0dwNWRmYzI2T2Z5bU9LakZDc2ZDbVpTZXRmb1ZNV2NKajBEY1EtSWNENnU2TUprSGtSVUc5bkNSdEJBY044bnNQTGdvdkFlQzJHTUJaRTJzOFFqTU5WYWhOeG0xS2lVUUt0U2pxS1ZNalBMTEdDQnN4SWVFRkl6VWZXUF9IRTNlRWRUa0ZXZnlpMlBfSTcwTQ?oc=5",
-      "source": "\"Ghana MTN Telecel AT Ghana data bundles\" - Google News",
-      "media": null
-    },
-    {
-      "id": "34b565fb48c08a721aaf6430726c931bfbd048547175b8a4dfa702c29c16acf2",
-      "title": "GMet forecasts mixed weather, sunshine and late-day rain June 16; see affected areas - Pulse Ghana",
-      "summary": "GMet forecasts mixed weather, sunshine and late-day rain June 16; see affected areas &nbsp;&nbsp; Pulse Ghana",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNTRQVGRId1ZQcnJ1dzM4TDAtVUNYempHdEVJalo5VnlJUmFpLXF4Sy1GdkFZXzB0bm9PV2tuSERPNjl6Sm1oOFExVi1qZGhYNkNDSmZ6SDVRRG1Va3E2bXJqTEUwUEtJOHQ0cm53OUc0UzY3WkFsMHJ3aUI5NHZjUFgyOWl3bVU3WURWbXZ5RjctSFJOMWVHNmM4aS1sSUMxYjdoR1RBX2UtN3VjaThiWlYyNFdNbmVWRUVBVnktMnlZZmxSeHJuc044N0I0Zw?oc=5",
-      "source": "\"Ghana MTN Telecel AT Ghana data bundles\" - Google News",
-      "media": null
-    },
-    {
-      "id": "b4e4392264ef46ba653f441d9518e89556c3b51e6446e5c0530ac24ae4c74c3f",
-      "title": "Maranatha University College courses, admission requirements and contact details - Yen News",
-      "summary": "Maranatha University College courses, admission requirements and contact details &nbsp;&nbsp; Yen News",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1BoTWxqb05QckhxRUx5ODVLTm9GdWd1aFU3dFNIOGlTbEM1MFUyWE9oSDl3bEVRZmZuUnI0THB2MlNfaldaelJuTDJDdTc4cFBYUmtOdzlXTmhyNkNoLTFxbm5VSV9POWpIZC1fQWpaV1V6dkR6ZDY0SEpDTUcxRVVkZjB2TXdBWWdwaV9jTWZzMV9NbHFvc2QtaC1yOEl6?oc=5",
-      "source": "\"Ghana scholarships grants admissions\" - Google News",
-      "media": null
-    },
-    {
-      "id": "fa4e3312caff6df31499a01e899c58344c40aa6aae70bad1f6766fba67a76227",
-      "title": "Mahama allocates over GH¢200m in 2027 budget to complete Police Hospital expansion - Modern Ghana",
-      "summary": "Mahama allocates over GH¢200m in 2027 budget to complete Police Hospital expansion &nbsp;&nbsp; Modern Ghana",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMS14UDBkVFAtS3NCVHFxczVqU1JzcHF5dlZXQ05UQ3ZRNXlvODUzRF9nZDdtVzZTeVEwLThJRXBMVy1xYUg1QlA2NUxmU0lxM3Nza0ppUVlqVk83RUxMRHBBVHoyWE5Yc1dRTVcwSE9ZNWJkazc2WXBLdHRweDNzY0ZCcVJKczUxalJWVURDZ3QzeHVpa0Vj0gGWAUFVX3lxTE9MQmxCNi1BQ3RkNFFIMzM3ZHp0NkFNZzV5ZlZ3Y0lDS1pMSEY3Y0tPV2lWLTROYllodlNya2VzT0paLU5zMGg0RVNSTVdXUnlmUXoteG9Gd0hsRXJDTklHNlRJQktKOGN2QU9UTzFrMHdUZTFSUl9zM0JNMG54aDZYZ01GekVXMWhKeEVlRFpfM0VuMlVKZw?oc=5",
-      "source": "\"Ghana police crime accident emergency\" - Google News",
-      "media": null
-    },
-    {
-      "id": "3c083b8bd3fd53fee21ffc387acacd155b694210c58549adee9e44c6dc2d6d1e",
-      "title": "Health Minister directs integration of DHIMS and GHIMS to unify health data systems - MyJoyOnline",
-      "summary": "Health Minister directs integration of DHIMS and GHIMS to unify health data systems &nbsp;&nbsp; MyJoyOnline",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0JiVlZFUXBDX01WNENvMHpiVnRyN19hcEI5WTduN3FYLWctVUl0d3Jub1JaSXdOYzNDeG90N0VpbnllVUszTVQ4ZFdfbG4tdEZVZzRDaGhVWnl0WXZRb0hDSFVmWVUyNXJNQW5YQUtINHNRUGdZd1l0NGNmOXhXQm9BR2JHVFp1TnRtSkItWHVKWEZjakdJd2xDYkpOMGdrUzBZTUdZaVU5bjBTdHpsNzdB?oc=5",
-      "source": "\"Ghana health hospital public health\" - Google News",
-      "media": null
-    },
-    {
-      "id": "fdfe3d508f22b97349a6f1891305d8dbc71105e5ce3241faf56d7824ee258297",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro’s ouster",
-      "summary": "A US special forces soldier has been found guilty of wire fraud, but was acquitted of other charges after pocketing more than $400,000 (£304,000) in bets on the ousting of former Venezuelan leader Nicolás Maduro. Federal prosecutors accused Gannon Ken Van Dyke, 38, of exploiting information he obtained through his involvement in a January raid [&#8230;]",
-      "link": "https://www.myjoyonline.com/us-soldier-found-guilty-of-wire-fraud-in-400000-bet-on-maduros-ouster/",
-      "source": "MyJoyOnline",
-      "media": {
-        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg.webp",
-        "type": "image/webp"
-      }
-    },
-    {
-      "id": "bf8ba0efa2062700f6e8573e183610d7e600e4faf5e6d8489a2fc2e334ed90d5",
-      "title": "NDC elects new leaders today as four battle to succeed Asiedu Nketiah",
-      "summary": "The National Democratic Congress (NDC) goes into a defining leadership contest today, Saturday, December 19, as about 9,500 delegates gather at the Accra Sports Stadium to elect national executives who will shape the governing party’s political direction and preparations for the 2028 general election. At the centre of the contest is the race for National [&#8230;]",
-      "link": "https://www.myjoyonline.com/ndc-elects-new-leaders-today-as-four-battle-to-succeed-asiedu-nketiah/",
-      "source": "MyJoyOnline",
-      "media": {
-        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/Aspirants5.jpg",
-        "type": "image/jpeg"
-      }
-    },
-    {
-      "id": "53dead4ecb7b6aa59a608ad6ad5f2c5b2af1489511a1edac7ac3753fa1acfcb6",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson. The sentence in New York ended an emotional day in court, where a judge heard moving testimony from Thompson&#8217;s family on their heartbreak since his death and a detailed apology from Mangione [&#8230;]",
-      "link": "https://www.myjoyonline.com/luigi-mangione-sentenced-to-more-than-35-years-in-prison-for-killing-healthcare-ceo/",
-      "source": "MyJoyOnline",
-      "media": {
-        "url": "https://www.myjoyonline.com/wp-content/uploads/2024/12/image-612-1024x575.png",
-        "type": "image/png"
-      }
-    },
-    {
-      "id": "ff96f256e162989c52e875141c90f81a4e6ee930b73b381bc70613375c7fb655",
-      "title": "NDC has contingency plans to start, end congress on time – Agnes Naa Momo Lartey",
-      "summary": "The National Democratic Congress (NDC) Election Committee says it has put contingency measures in place to prevent delays at its National Delegates Congress, with organisers working to complete all preparations before dawn. Dr Agnes Naa Momo Lartey, an executive member of the committee, said the arrangements were intended to ensure that the exercise began and [&#8230;]",
-      "link": "https://www.myjoyonline.com/ndc-has-contingency-plans-to-start-end-congress-on-time-agnes-naa-momo-lartey/",
-      "source": "MyJoyOnline",
-      "media": {
-        "url": "https://www.myjoyonline.com/wp-content/uploads/2025/05/Dr-Agnes-Naa-Momo-Lartey.jpg",
-        "type": "image/jpeg"
-      }
-    },
-    {
-      "id": "6bcf30594839296898d68aebfcab3ba0a41cdd69d8ace1e25fcd6d1267faef1b",
-      "title": "‘Look beyond candidates; NDC needs strong leadership for 2028’ – Naa Momo tells delegates",
-      "summary": "Executive member of the National Democratic Congress (NDC) Election Committee, Dr Agnes Naa Momo Lartey, has urged delegates attending the NDC National Delegates Congress to put the party’s future ahead of individual interests and elect leaders capable of steering it to victory in the 2028 general election. She said the choice of national executives should [&#8230;]",
-      "link": "https://www.myjoyonline.com/look-beyond-candidates-ndc-needs-strong-leadership-for-2028-naa-momo-tells-delegates/",
-      "source": "MyJoyOnline",
-      "media": {
-        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/05/687768070_1323145096674346_122137487249074793_n-1024x739.jpg",
-        "type": "image/jpeg"
-      }
-    },
-    {
-      "id": "acf0b93c49b2718ef70b8569f87b2ef14d9dde116c770cf161c48066392d4dcd",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Ukraine has attacked a key bridge connecting Russia to occupied Crimea, the Russian-installed head of the region has said. Sergei Aksyonov said train services had been halted after the overnight strikes on the Crimean Bridge, though Russia&#8217;s transport ministry said these had now resumed. It said the bridge had been attacked by &#8220;enemy drones&#8221;. Russia&#8217;s [&#8230;]",
-      "link": "https://www.myjoyonline.com/ukraine-strikes-russian-bridge-to-crimea-russia-says/",
-      "source": "MyJoyOnline",
-      "media": {
-        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg.webp",
-        "type": "image/webp"
-      }
-    },
-    {
-      "id": "331de002a27ed4797be2676c82ada7fb34e21a13aa3de3d9299f43063f702e82",
-      "title": "‘No baby was trafficked at Ridge Hospital’ – Management",
-      "summary": "The Greater Accra Regional Hospital (GARH) has denied any involvement in a baby-trafficking operation for which a medical doctor and two other persons have been convicted, demanding a correction from some media outlets over a publication it says falsely linked the facility to the offences. The hospital says the crimes for which the three individuals [&#8230;]",
-      "link": "https://www.myjoyonline.com/no-baby-was-trafficked-at-ridge-hospital-management/",
-      "source": "MyJoyOnline",
-      "media": {
-        "url": "https://www.myjoyonline.com/wp-content/uploads/2025/08/ridge-hospital-706x424-1.jpg",
-        "type": "image/jpeg"
-      }
-    },
-    {
-      "id": "d4dcd1e4c6dd508f79c2509a54e1f2aacade0088d2d5fd2c933f36453734a29f",
-      "title": "Why Ghana’s internet keeps asking if you are a robot",
-      "summary": "​You tap a link, and a grid of grainy traffic lights blocks your screen. You click three crosswalks, get locked out of a banking portal, or watch a video call freeze. ​Most Internet unsers blame the website. The real culprit sits quietly inside our local telecom networks. ​Why does this keep happening? ​Every phone and [&#8230;]",
-      "link": "https://www.myjoyonline.com/why-ghanas-internet-keeps-asking-if-you-are-a-robot/",
-      "source": "MyJoyOnline",
-      "media": {
-        "url": "https://www.myjoyonline.com/wp-content/uploads/2025/09/Internet-1024x685.webp",
-        "type": "image/webp"
-      }
-    },
-    {
-      "id": "054238789f4e9afa791011c7a7f9a9687c9d8082158b4974d9b98dfde23b4f60",
-      "title": "Bawumia vs Bawumia and Bawumia",
-      "summary": "“You could at least have left me my reputation.” Nobody responds. The room has three chairs. Sitting in them are three versions of Dr Mahamudu Bawumia: the Economic Messiah, the Vice President and the NPP Flagbearer. In this phantasmagorical encounter, they cannot deny knowing one another, so they might as well speak the truth.. BAWUMIA, [&#8230;]",
-      "link": "https://www.myjoyonline.com/bawumia-vs-bawumia-and-bawumia/",
-      "source": "MyJoyOnline",
-      "media": {
-        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-21.36.58.jpeg",
-        "type": "image/jpeg"
-      }
-    },
-    {
-      "id": "6e2a53dfc42457283aa134d62ca6b444fe1221ad0d0b2dca139faba3dbce19f7",
-      "title": "The captain, the cadet and the trader: Why Ghana must empower its maritime regulator",
-      "summary": "A ship’s captain, a young cadet and a Kumasi trader may never meet, yet each of them depends on the same institution. As Tema grows into West Africa’s leading port, strengthening the Ghana Maritime Authority is how we make sure all three of them share in that success. Picture three people on the same Monday [&#8230;]",
-      "link": "https://www.myjoyonline.com/the-captain-the-cadet-and-the-trader-why-ghana-must-empower-its-maritime-regulator/",
-      "source": "MyJoyOnline",
-      "media": {
-        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/Albert-Derrick-Fiatui-wew-1024x740.jpg",
-        "type": "image/jpeg"
-      }
-    },
     {
       "id": "d4e99ba983a3b681c95c4c93e9398d2bb2ee11de710d32204238b68bc134d31c",
       "title": "Soldier rewarded for rejecting ‘galamsey bribe’ donates part of peacekeeping earnings to GAF project",
@@ -1228,28 +156,6 @@
       "media": {
         "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-21.26.545555-1024x674.jpeg",
         "type": "image/jpeg"
-      }
-    },
-    {
-      "id": "3940e9868d262e6a9538f94a3e142ce619f7c8ddf5f8b28b609ffc4e1bc24c53",
-      "title": "GLADNET honours HR leaders, launches five committees to advance workplace learning",
-      "summary": "The Ghana Learning and Development Network (GLADNET) has honoured leading Human Resource and Learning and Development professionals for their contributions to workplace learning and people development, as part of efforts to strengthen the profession in Ghana. At its maiden soirée in Accra, the Network conferred Honorary Membership on the President of the Chartered Institute of [&#8230;]",
-      "link": "https://www.myjoyonline.com/gladnet-honours-hr-leaders-launches-five-committees-to-advance-workplace-learning/",
-      "source": "MyJoyOnline",
-      "media": {
-        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/IMG_0575-1-1024x683.jpg",
-        "type": "image/jpeg"
-      }
-    },
-    {
-      "id": "c1fd01cbd4ab364a534c8bb78ad2e3bc208ed3e9009d7d41e8ae5b0f3933b21d",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "summary": "A court in Chile has sentenced seven former firefighters and forestry officials to jail terms ranging from 20 and 38 years for starting massive fires that killed 138 people in February 2024. The country&#8217;s deadliest fires devastated the central coastal cities of Viña del Mar and Valparaíso, as well as the nearby Quilpué, and leaving [&#8230;]",
-      "link": "https://www.myjoyonline.com/chile-firefighters-and-forestry-workers-get-long-jail-terms-for-starting-deadly-blazes/",
-      "source": "MyJoyOnline",
-      "media": {
-        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/1941a3d0-1a76-11ef-80aa-699d54c46324.png.webp",
-        "type": "image/webp"
       }
     },
     {
@@ -8578,6 +7484,1157 @@
       "summary": "7 out of 10 Ghanaians concerned about high food cost - IEA survey &nbsp;&nbsp; GhanaWeb",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUM4UGZqT0ZTWjJqb1NfNkNFY2s3MzFfTDhFSnNRelM3VXFxa2R6VUhkTnJLbG85Q2ZUek5Id0xoU1dhLUpMdk5Gbm1YRGgzaERpNlNWVXQ3QV91eVlyb1ppZE1nSlhmSldtZ0lyeFQwdmdtTnZlQnlnemxqVWRYeHZhWXd5bWRGcm14SmR1bVBzNjF5LUp2MklEVHp2Z3lFbWpDTVhqUkRBZURzYUFDQ0F6YXlCZ3pMTmNF?oc=5",
       "source": "\"Ghana business economy prices cost of living\" - Google News",
+      "media": null
+    },
+    {
+      "id": "f8d446df57accec6f82f4d1caa17fe3686917e8e17156294b687f869cffab4a3",
+      "title": "GPL 2026/27: Asante Kotoko cruise to 3-0 victory over Port City in Kumasi",
+      "summary": "Kotoko went into the Matchday 15 encounter looking to revive their campaign after managing just one win in their previous five league matches.",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-asante-kotoko-cruise-to-3-0-victory-over-port-city-in-kumasi/",
+      "source": "MyJoyOnline",
+      "media": {
+        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/Kotoko.jpg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "9e18e96bc891672551270f2cd90d5773c86ba595405edb154d1fb0909c42cb3d",
+      "title": "MobileMoney Fintech LTD rewards 26 fintech partners",
+      "summary": "MobileMoney Fintech LTD, Ghana's biggest digital transaction platform, has organised its end-of-year dinner and awards ceremony at the Kempinski Hotel in Accra.",
+      "link": "https://www.myjoyonline.com/mobilemoney-fintech-ltd-rewards-26-fintech-partners/",
+      "source": "MyJoyOnline",
+      "media": {
+        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/IMG_7119_2.jpg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "f19627cfb94d7528e2bdadfa830135451217e3923c4faf4abfafb417fa782c5e",
+      "title": "Why polls matter, what the statistics mean, and how political actors can use them to change electoral outcomes",
+      "summary": "One of the recurring misunderstandings in contemporary political discourse, particularly within Ghana’s political environment, is the tendency to interpret opinion polls as definitive declarations of electoral outcomes. Whenever a polling organisation publishes its findings, political supporters, party communicators and even some political actors are quick to either celebrate the results or dismiss them, depending on whether the findings favour their preferred political candidate or party. Unfortunately, this approach undermines the actual purpose of opinion polling.",
+      "link": "https://www.myjoyonline.com/why-polls-matter-what-the-statistics-mean-and-how-political-actors-can-use-them-to-change-electoral-outcomes/",
+      "source": "MyJoyOnline",
+      "media": {
+        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/images-12-3.jpeg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "9cc853c8e3201a866c02a8343ad6f0e1a9e75f9ccd84c1a5f56e8a9f5740a595",
+      "title": "Samson Deen presents national disability sports stadium proposal to Sports Minister",
+      "summary": "The presentation, held on December 17, 2026, outlined plans for a 3,000-seat stadium and a national training centre designed to improve facilities and support the development of athletes with disabilities across the country.",
+      "link": "https://www.myjoyonline.com/samson-deen-presents-national-disability-sports-stadium-proposal-to-sports-minister/",
+      "source": "MyJoyOnline",
+      "media": {
+        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-15.23.17-1024x682.jpeg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "cbd08ce7f49f3f9b64d59cce7ca2139d71f3740c195ff9105bccf485594215bb",
+      "title": "Sogbordjor, Amezado emerge winners of Danny List Junior Golf Tournament at Achimota",
+      "summary": "Charles Amartey Sogbordjor and Achimota-based young golfer Ellen Amezado emerged winners of the Danny List Junior Golf Tournament held at the Achimota Golf Club, following impressive performances in their respective categories. Sogbordjor, one of Ghana&#8217;s promising young golfers, battled past stiff competition from Yao Abal Ekla and Prince Adjei to claim the boys&#8217; 15–18 category [&#8230;]",
+      "link": "https://www.myjoyonline.com/sogbordjor-amezado-emerge-winners-of-danny-list-junior-golf-tournament-at-achimota/",
+      "source": "MyJoyOnline",
+      "media": {
+        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-08.39.23-1024x683.jpeg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "a68a730a35f9ff697a6af3917d48664e7f7bf147b21a5360e102dcb2d72fe975",
+      "title": "Celebrity Golf Club honours late Fiifi Brandful with leukaemia fundraising tournament",
+      "summary": "The tournament, held on Saturday, December 19, brought together golfers to celebrate the life and legacy of Brandful while raising funds to support people living with leukaemia and other blood-related conditions.",
+      "link": "https://www.myjoyonline.com/celebrity-golf-club-honours-late-fiifi-brandful-with-leukaemia-fundraising-tournament/",
+      "source": "MyJoyOnline",
+      "media": {
+        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-11.46.46.jpeg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "f7c7c41070b06f0fa8dd35624117063435909b352dc90d5b0b6fe9829acf9608",
+      "title": "4,844 graduate as TTU calls for investment in technical education",
+      "summary": "A total of 4,844 students have graduated from the Takoradi Technical University (TTU), with the Chairman of the University’s Governing Council calling for increased investment in technical education to accelerate Ghana’s industrialisation.",
+      "link": "https://www.myjoyonline.com/4844-graduate-as-ttu-calls-for-investment-in-technical-education/",
+      "source": "MyJoyOnline",
+      "media": {
+        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-13.41.54.jpeg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "9c6031de03df32e3a1ef9bffa76afd0758201b2b4f1f9d21c61216c0f9bf2bd9",
+      "title": "Make unity count after NDC congress – Julius Debrah tells new executives",
+      "summary": "Chief of Staff Julius Debrah has called on the newly elected national executives of the National Democratic Congress (NDC) to bring all factions of the party together and work towards a common goal following the party’s 11th National Delegates Congress. He says the outcome of the elections should mark the beginning of a renewed commitment [&#8230;]",
+      "link": "https://www.myjoyonline.com/make-unity-count-after-ndc-congress-julius-debrah-tells-new-executives/",
+      "source": "MyJoyOnline",
+      "media": {
+        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/03/Julius-Debrah-1140x570-1-1024x512.jpg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "2cc0d1ba7feece8b2586a8c8e4158e60cf16941370dfee4c1a5346d438703fa1",
+      "title": "Samson Deen wins Sports Personality of the Year award – See full list of winners at 51st SWAG Awards gala",
+      "summary": "Deen claimed the award, beating off competition from Antoine Semenyo and Portia Boakye who were named Male and Female Footballers of the Year.",
+      "link": "https://www.myjoyonline.com/samson-deen-wins-sports-personality-of-the-year-award-see-full-list-of-winners-at-51st-swag-awards-gala/",
+      "source": "MyJoyOnline",
+      "media": {
+        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/Samson-Deen-NPC-1024x683.jpeg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "7921c346ae70c7ee857c90224f3b530b72610c986eadde44c35909bb0981c5e4",
+      "title": "Fire destroys 13 structures at Adabraka Workers College",
+      "summary": "Thirteen structures were destroyed when fire swept through parts of the Adabraka Workers College in Accra on Saturday, leaving behind damaged property and a vehicle. The blaze consumed nine wooden structures and four metal containers, including their contents, before firefighters brought it under control. The Ghana National Fire Service (GNFS) said its crew from the [&#8230;]",
+      "link": "https://www.myjoyonline.com/fire-destroys-13-structures-at-adabraka-workers-college/",
+      "source": "MyJoyOnline",
+      "media": {
+        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/938169497_1113629098302392_4039045647934403050_n-817x1024.jpg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "fc9f5d4bba34ab8fbefff984768b20f319dab107cd76739fd93d24ac1e2392d2",
+      "title": "Oyarifa-Madina accident: One dead, another battles for life",
+      "summary": "A woman has reportedly died, and a man sustained serious injuries after a Hyundai Elantra crashed into a tree on the Oyarifa-Madina road in Accra. The crash, which occurred on Saturday, December 19, left the 2017-model vehicle, with registration number DV 4206B, extensively damaged. Images and video footage circulating on social media show the wreckage [&#8230;]",
+      "link": "https://www.myjoyonline.com/oyarifa-madina-accident-one-dead-another-battles-for-life/",
+      "source": "MyJoyOnline",
+      "media": {
+        "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/vlcsnap-2026-12-20-13h12m13s459-576x1024.png",
+        "type": "image/png"
+      }
+    },
+    {
+      "id": "cf25c327e38e9677fb25dd930d8db99e97cf805856b34a0c8fb2c89bcb34fd58",
+      "title": "Junior golf winners Sogbordjor and Amezado to play abroad",
+      "summary": "Charles Amartey Sogbordjor and Ellen Amezado are set to represent Ghana at an international junior golf tournament in Europe or the United States after winning the Danny List Junior Golf…",
+      "link": "https://newsghana.com.gh/danny-list-junior-golf-sogbordjor-amezado/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "5f814634c20c3301abffbb0b3befa1446800a1327484dc3c1823ddd2825ebe64",
+      "title": "Stolen vehicles bound for Ghana, Togo recovered in Canada",
+      "summary": "Police in Canada have recovered 40 stolen vehicles worth more than C$1.7 million, some of them already packed in shipping containers for export to Ghana and Togo, after a six-month…",
+      "link": "https://newsghana.com.gh/project-vacancy-stolen-vehicles-ghana-togo/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "e39cf06dd496d340ad428867bbe0ecfdbb2e7c5a36411f80a81fd5610ffbc784",
+      "title": "KATH cardiology centre to open early 2027 as hospital marks 70 years",
+      "summary": "A specialist cardiology centre at Komfo Anokye Teaching Hospital (KATH) in Kumasi is nearing completion and is expected to be inaugurated early in 2027, the hospital&#8217;s management said as it…",
+      "link": "https://newsghana.com.gh/kath-cardiology-centre-70-years/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "01ae83c3b9f597144188c9f4d8239c14849bf665bb3a07f9ad74d332cfb9d6fd",
+      "title": "Minority to watch GH¢3bn GoldBod allocation in 2027 budget",
+      "summary": "The Minority in Parliament says it will keep a close watch on the GH¢3.08 billion GoldBod allocation in the 2027 budget, and has asked why the Ghana Gold Board&#8217;s operations…",
+      "link": "https://newsghana.com.gh/minority-goldbod-allocation-2027-budget/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "0e6085642bd547fde86e3a90aa814db379ae1b0b45675a04f91daa917467a585",
+      "title": "Labadi Beach Hotel wins five-star hotel award in 35th year",
+      "summary": "Labadi Beach Hotel has been named Ghana&#8217;s Five-Star Hotel of the Year 2026 by the Ghana Tourism Authority (GTA), an award that comes as the Accra beachfront hotel marks 35…",
+      "link": "https://newsghana.com.gh/labadi-beach-hotel-five-star-award-2026/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "2e93f672acac64d511bef36d89455171c437d461d5e9d85c08bb27bc24f845ee",
+      "title": "Yhung Steppa takes first Godfather Amani Empire single to Dubai",
+      "summary": "Ghanaian dancehall artiste Yhung Steppa released &#8220;Steppa&#8221; on 11 December 2026, his first single under Godfather Amani Empire, with an official music video shot in Dubai. The audio is on…",
+      "link": "https://newsghana.com.gh/yhung-steppa-takes-first-godfather-amani-empire-single-to-dubai/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "6a7c136923754663382e6a140d436b2c10f4785c661283d1ca67c9f941a0074d",
+      "title": "Piusthestreamer uses TikTok livestreams to promote Ghana tourism",
+      "summary": "Pius Yaw Asare, a Ghanaian content creator who streams as Piusthestreamer, is asking TikTok viewers which places in Ghana he should feature on his next livestream. His profile, @piusthestreamer.com, showed…",
+      "link": "https://newsghana.com.gh/piusthestreamer-uses-tiktok-livestreams-to-promote-ghana-tourism/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "07d903cd5fb61953d1e028a8555e7f397539230c0f69fbff4005249c249b8626",
+      "title": "“The True Beauty of Christmas Is in the Lives We Touch”: Prophet Ajagurajah",
+      "summary": "Story By: Felix Ernest Odamtten / Mohammed Faisal Mustapha&#8230;. As Christians across Ghana and the world prepare to commemorate Christmas 2027, Bishop Kwabena Boakye Asiamah, popularly known as Prophet Ajagurajah,…",
+      "link": "https://newsghana.com.gh/the-true-beauty-of-christmas-is-in-the-lives-we-touch-prophet-ajagurajah/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "33daa6c394515ea934f96b67db4b3eb746c7fc7a1bcc81680cddcd6934348d96",
+      "title": "AEI Hails Peaceful NDC Congress, Highlights Leadership Changes Ahead of 2028",
+      "summary": "The African Electoral Institute (AEI) has described the National Democratic Congress (NDC)&#8217;s 11th National Delegates Congress as a peaceful exercise that has ushered in a new phase of leadership for…",
+      "link": "https://newsghana.com.gh/aei-hails-peaceful-ndc-congress-highlights-leadership-changes-ahead-of-2028/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "3ccdce9aaa5842f9612e2fb6ebc020895ccf06b15453d71f28bcfa94ef3e3586",
+      "title": "Public sector December salaries start Monday, 21 December",
+      "summary": "Civil servants, Ghana Education Service (GES) staff and other public sector workers on the government&#8217;s mechanised payroll will start receiving their December salaries on Monday, 21 December 2026, four days…",
+      "link": "https://newsghana.com.gh/public-sector-december-salaries-21-december/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "3bfbe59d0a57d51fb12dc90bc335dcf9d7ecdf4fc6626ad8b92e8bce93438a21",
+      "title": "Women’s representation in NDC, NPP leadership stuck at 22%",
+      "summary": "Women&#8217;s representation in the national leadership of Ghana&#8217;s two largest parties stands at eight of 36 elected seats, about 22%, after the National Democratic Congress (NDC) congress, below the 30%…",
+      "link": "https://newsghana.com.gh/womens-representation-ndc-npp-leadership-22-percent/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "548e97686a4da4b68e40561524a2bd9cb0d31fec5d68eba691d1d075b74b5d60",
+      "title": "Blakk Rasta, Eedris Abdulkareem Release ‘Anjola’",
+      "summary": "Ghanaian reggae and Kuchoko musician Blakk Rasta has joined forces with Nigerian hip-hop veteran Eedris Abdulkareem on a new collaboration titled Anjola, accompanied by an official music video. The collaboration,…",
+      "link": "https://newsghana.com.gh/blakk-rasta-eedris-abdulkareem-release-anjola/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "af155dac5c6b2b3fa92f3c7238424b81759b659893d3d3eb7454f90ecb87611b",
+      "title": "Absa, military engineers among 62 ACBEEA 2026 award winners",
+      "summary": "Absa Bank, the engineers of the Ghana Armed Forces and the Real Estate Agency Council were among 62 organisations honoured at the African Continental Built Environment Excellence Awards (ACBEEA 2026)…",
+      "link": "https://newsghana.com.gh/acbeea-2026-award-winners-absa-military/",
+      "source": "NewsGhana",
+      "media": null
+    },
+    {
+      "id": "5b14a08e327145a972fc229555b30390b516fc891c4439b839b6d1dcc8763212",
+      "title": "Jane Rita Wows Crowd at Her Upper Room Encounter 26 in Tarkwa",
+      "summary": "Ghanaian gospel singer, preacher and performer Jane Rita, who is based in the United States, has successfully staged the 2026 edition of her annual Upper Room Encounter, delivering an unforgettable…",
+      "link": "https://newsghana.com.gh/jane-rita-wows-crowd-at-her-upper-room-encounter-26-in-tarkwa/",
+      "source": "Entertainment | NewsGhana",
+      "media": null
+    },
+    {
+      "id": "ff0acf0103286ebdb527b5f5e68e979f38a0eef3310049c30da7b019647e7e75",
+      "title": "Kay Kenneth Unveils Official Music Video For “Yebebo Wodin”",
+      "summary": "Ghanaian gospel music minister Kay Kenneth has officially released the much-anticipated music video for his song “Yebebo Wodin,” giving the inspiring track a visual expression. The official video is now…",
+      "link": "https://newsghana.com.gh/kay-kenneth-unveils-official-music-video-for-yebebo-wodin/",
+      "source": "Entertainment | NewsGhana",
+      "media": null
+    },
+    {
+      "id": "6eaa69034c563e6f814e3ef2e5448f8783369d798d16d0590c3a7b77945a890c",
+      "title": "CTRL 2.0 Presents Sound Clash with MOLIY at Bloom Bar This December",
+      "summary": "Beats People Moment and AXA’s CTRL 2.0 returns this December with its biggest night yet after a soldout show. On Saturday, 19 December 2026, Bloom Bar at Untamed Empire in…",
+      "link": "https://newsghana.com.gh/ctrl-2-0-presents-sound-clash-with-moliy-at-bloom-bar-this-december/",
+      "source": "Entertainment | NewsGhana",
+      "media": null
+    },
+    {
+      "id": "4430301ce7dca9faa69d473c3ea18478fd43587251812333425223ad0d033501",
+      "title": "T1mmy, Milona and Kayflip join forces for new collaborative EP “Daily Bread”",
+      "summary": "Ghanaian producer and sound engineer Zodivc is rounding off an eventful 2026 with “Daily Bread”, a three-track collaborative EP featuring T1mmy, Milona and Kayflip. Released through Sun Up To Sun…",
+      "link": "https://newsghana.com.gh/t1mmy-milona-and-kayflip-join-forces-for-new-collaborative-ep-daily-bread/",
+      "source": "Entertainment | NewsGhana",
+      "media": null
+    },
+    {
+      "id": "9ec01de9680da92994162e22f2290a923465405b070e21ba9f59cb0b556d75a0",
+      "title": "Tetteh and Ahorgah clash at Showdown II faceoff in Accra",
+      "summary": "Unbeaten light-heavyweight Jonathan &#8216;Worldwide&#8217; Tetteh and Elvis &#8216;Soldier Boxer&#8217; Ahorgah went head to head at their faceoff in Accra ahead of their bout at The Showdown II on Sunday 20…",
+      "link": "https://newsghana.com.gh/tetteh-ahorgah-showdown-ii-faceoff/",
+      "source": "Sports | NewsGhana",
+      "media": null
+    },
+    {
+      "id": "8e7582994d8ca5225aecb0694b6baa86f3fc4e6e5b78985106ceae86da2746e0",
+      "title": "Twelve Ghanaian juniors play for Florida places in IMG Academy finals",
+      "summary": "Finalists in the Under-12, Under-14 and Under-16 draws in Accra are playing for places at the IMG Academy event in Florida in May 2027.",
+      "link": "https://newsghana.com.gh/img-academy-discovery-open-accra-finals-preview/",
+      "source": "Sports | NewsGhana",
+      "media": null
+    },
+    {
+      "id": "4a666de94cf99fbe415873d06b9cc022424a7ae43cbe145223a121fb2569e7aa",
+      "title": "Chasing par holds golfers back, says PGA coach Mike Pickett",
+      "summary": "A PGA coach argues in a new book that the number golfers chase on every hole, par, is a mental distraction that costs them shots. Mike Pickett, a PGA professional…",
+      "link": "https://newsghana.com.gh/chasing-par-holds-golfers-back-says-pga-coach-mike-pickett/",
+      "source": "Sports | NewsGhana",
+      "media": null
+    },
+    {
+      "id": "917ec8047b62753577687f9a0a3c650d49f9ffea08923f15e51afaa5b2214606",
+      "title": "5G signal appears on phones as Minister directs NCA to start live testing across networks",
+      "summary": "5G compatible phones in Ghana have started displaying the 5G signal as Minister Communications, Digital Technology and Innovations, Sam George directs the industry regulator, National Communications Authority (NCA), to start a one-month live testing of 5G across all licensed networks. In a Facebook post, the Minister said he had issued a policy directive to the [&#8230;]",
+      "link": "https://techfocus24.com/5g-signal-appears-on-phones-as-minister-directs-nca-to-start-live-testing-across-networks/",
+      "source": "TechFocus24",
+      "media": null
+    },
+    {
+      "id": "a993b3df4a8070a7b59b2d9e40584a864f81851e41cca4650176d31ac8588e93",
+      "title": "NDC Congress: Be gracious losers, work with winners – Mahama to defeated NDC aspirants",
+      "summary": "President John Dramani Mahama has appealed to unsuccessful candidates in the National Democratic Congress (NDC) national executive elections to put the contest behind them and support the newly elected leadership to advance the party 39;s interests.",
+      "link": "https://www.modernghana.com/news/1555239/ndc-congress-be-gracious-losers-work-with-winner.html",
+      "source": "News",
+      "media": {
+        "url": "https://cdn.modernghana.com/content/200/120/1220202651111-8cs1vjiuup-9721538981163472766611735581820758272750001n.jpg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "b89c750eeb9d5b12105802797aabba882cf7bc659e2116078a5f63b803f5be82",
+      "title": "One dead, another injuried as vehicle crashed into tree on Oyarifa-Madina road",
+      "summary": "One person has reportedly died, while another has sustained serious injuries in a road crash involving a Hyundai Elantra on the Oyarifa-Madina stretch. The vehicle, identified as a 2017 Hyundai Elantra with registration number DV 4206B, reportedly crashed into a tree on Saturday, December 19, 2026, leaving it severely damaged.",
+      "link": "https://www.modernghana.com/news/1555314/one-dead-another-injuried-as-vehicle-crashed-into.html",
+      "source": "News",
+      "media": {
+        "url": "https://cdn.modernghana.com/content/200/120/1220202623609-otkvn0y442-1220202621456-frontview1.jpg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "bbf07420b6b921f3201eecfe5ba1e64d187f55f55a2e6704ee90e316dd047090",
+      "title": "Revised basic school curriculum submitted to Cabinet for approval – Apaak",
+      "summary": "Government has forwarded the revised basic school curriculum to Cabinet for consideration and approval, Deputy Education Minister Dr Clement Abas Apaak has disclosed. Speaking during Thursday 39;s parliamentary sitting, the Builsa South MP confirmed that the review process had reached the executive level, indicating that preparations for its implementation were advancing.",
+      "link": "https://www.modernghana.com/news/1555318/revised-basic-school-curriculum-submitted-to-cabin.html",
+      "source": "News",
+      "media": {
+        "url": "https://cdn.modernghana.com/content/200/120/1220202645139-wbrduhgtto-dr-clement-apaak-copy.png",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "94368ad1f8280337a701260e17d0916bf99879c12a4f9522a63b978c401100b1",
+      "title": "Public sector workers to receive December salaries from Monday",
+      "summary": "Public sector workers are expected to begin receiving their December salaries from Monday, December 21, ahead of the Christmas celebrations, according to the 2026 payment calendar issued by the Controller and Accountant-General 39;s Department (CAGD).",
+      "link": "https://www.modernghana.com/news/1555321/public-sector-workers-to-receive-december-salaries.html",
+      "source": "News",
+      "media": {
+        "url": "https://cdn.modernghana.com/content/200/120/1220202623622-m6htk8v331-onuaonline-c0f0bd0aa4ee1404f48d6b4013f832a5.jpg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "4a93356595c87149b76a6cd80430331e4e2e3448ecf101d091fc6a97f0123922",
+      "title": "President Mahama challenges NCA to extend 5G benefits beyond major cities",
+      "summary": "President John Dramani Mahama has called on the National Communications Authority (NCA) and telecommunications operators to ensure that the rollout of fifth-generation (5G) technology does not leave rural and underserved communities behind.",
+      "link": "https://www.modernghana.com/news/1555344/president-mahama-challenges-nca-to-extend-5g-benef.html",
+      "source": "News",
+      "media": {
+        "url": "https://cdn.modernghana.com/content/200/120/1220202644910-qvlxpcb543-936197467291484096615255116013135550916235150n.jpg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "92d980bb7ce174b46f55d86927ccf1db9d09644462a1d2cb7cc6fca717e7413b",
+      "title": "Patient England crush South Africa by 218 runs in first Test",
+      "summary": "England overcame stubborn resistance by South Africa and won the first Test by 218 runs on the fourth day at the Wanderers Stadium on Sunday. South Africa were bowled out for 332, with Gus Atkinson and Ollie Robinson wrapping up the innings with the second new ball.",
+      "link": "https://www.modernghana.com/sports/1555347/patient-england-crush-south-africa-by-218-runs.html",
+      "source": "Sports",
+      "media": {
+        "url": "https://cdn.modernghana.com/content/200/120/afp_a_frustrated_lhuandre_pretorius_kicks_the_turf_after_his_dis.jpg",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "144b81df7a31a01bad0cf5f527ec9330afbbb409429e11a737f254945509084a",
+      "title": "CAF Confederation Cup: Al Ahli Tripoli maintain perfect record, as AS FAR snatch dramatic victory",
+      "summary": "Libya rsquo;s Al Ahli Tripoli strengthened their grip on Group B of the TotalEnergies CAF Confederation Cup with a commanding 5-0 victory over South Africa rsquo;s Durban City on Saturday, while Morocco rsquo;s AS FAR secured a dramatic 1-0 win against Tanzania rsquo;s Azam FC to consolidate second place.",
+      "link": "https://www.modernghana.com/sports/1555341/caf-confederation-cup-al-ahli-tripoli-maintain.html",
+      "source": "Sports",
+      "media": {
+        "url": "https://cdn.modernghana.com/content/200/120/1220202631450-uypctgfsrm-screenshot-2026-12-20-141434.png",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "135b08efd9a5a528f32035b368d2d5659762cb02ce2a43480813498d0d2770b1",
+      "title": "CAF Confederation Cup: Ten-man Singida Black Stars hold Red Arrows as Group C battle intensifies",
+      "summary": "Tanzania 39;s Singida Black Stars overcame the dismissal of defender Benjamin Tanimu to secure a 1-1 draw against Zambia 39;s Red Arrows in their TotalEnergies CAF Confederation Cup Group C encounter on Saturday, leaving both clubs firmly in contention for a place in the Quarter-Finals.",
+      "link": "https://www.modernghana.com/sports/1555340/caf-confederation-cup-ten-man-singida-black-stars.html",
+      "source": "Sports",
+      "media": {
+        "url": "https://cdn.modernghana.com/content/200/120/1220202631321-qulxoca443-screenshot-2026-12-20-141304.png",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "6d49e4d174e985bdd8e9e08f87c7f19425bf5cd8dcf8a5cc37350bb7b108dcc4",
+      "title": "CAF Confederation Cup: Primeiro de Agosto edge ASKO Kara to strengthen qualification hopes",
+      "summary": "Angola 39;s Primeiro de Agosto strengthened their hopes of reaching the TotalEnergies CAF Confederation Cup Quarter-Finals after securing a hard-fought 1-0 victory over Togo 39;s ASKO Kara in their Group A encounter in Luanda on Saturday.",
+      "link": "https://www.modernghana.com/sports/1555339/caf-confederation-cup-primeiro-de-agosto-edge.html",
+      "source": "Sports",
+      "media": {
+        "url": "https://cdn.modernghana.com/content/200/120/1220202631202-m5htk8v331-screenshot-2026-12-20-141145.png",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "04632a0305b4454e764687e919d3a57a9489d0419eec5d8c9f618e66095bf107",
+      "title": "CAF Confederation Cup: Bouzok and Ben Hammouda inspire CR Belouizdad to victory over Maniema Union",
+      "summary": "Algeria rsquo;s CR Belouizdad strengthened their chances of reaching the TotalEnergies CAF Confederation Cup quarterfinals with a convincing 2-0 victory over DR Congo 39;s AS Maniema Union at the Nelson Mandela Stadium in Baraki on Friday evening.",
+      "link": "https://www.modernghana.com/sports/1555338/caf-confederation-cup-bouzok-and-ben-hammouda.html",
+      "source": "Sports",
+      "media": {
+        "url": "https://cdn.modernghana.com/content/200/120/1220202631040-qulxoca443-screenshot-2026-12-20-141024.png",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "b3a56c04d3c91a3745598ef6c5ffca8cb82e7d375e16b2ed2de8f1d26cae3124",
+      "title": "‘Economic gains must reflect in the lives of Ghanaians’ – National House of Chiefs - CitiNewsroom.com",
+      "summary": "‘Economic gains must reflect in the lives of Ghanaians’ – National House of Chiefs &nbsp;&nbsp; CitiNewsroom.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGEtS1ZBNV9zU3prYWl5cGducVBzbHI3anJBSlJuN0YxRzVmYUJSaWhNaGRrVjd5YVloU3lLUzFXMFZ5ajdNblJ6TjFIMjEzM1dpODA1cXN2YXVDYUNYdU45MDV4Wm1UNU90T29PTGl4TFpwZVV0MlJQNDhZTnBaNE1nY3lPdFdWS0RCTF9WelpVLURBOHpJMllkX3VPX1RUZlJCTVJqUEx4eG5Dai1VeHZrTmxpZEU?oc=5",
+      "source": "\"site:citinewsroom.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "11a79133d3b9f97bffa2e25ef399d1fd76a8148e0b3504c8dabaf4dab5046d3b",
+      "title": "Bulsa Traditional Area celebrates heritage, ancestral resistance at Feok Festival - CitiNewsroom.com",
+      "summary": "Bulsa Traditional Area celebrates heritage, ancestral resistance at Feok Festival &nbsp;&nbsp; CitiNewsroom.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0ZKZ2ZwNFZZSWNwS3dJeXI4QkxwQzBXM0lMMDN2VXJCcUNBZUFDUFZaVVRsUzY3Qm53WEVNbkx4NGkyQ184QXZPTU9kSGpaUnVHSnR3RGhSZEt0Q0JVNXE0MFM4S1pENk55Q0lxaG5qcTZlVGw0WEYzTUoxdlVYN1hCVV9RWWxOQURHNW84MnNiX1I5X0U3VnlvcGc3aHktYWk2THJvRUZXQzZoZ3dXRldBeFFUSkpmeXc?oc=5",
+      "source": "\"site:citinewsroom.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "9096429807430a0fa0b57d01b959b2a4b8ee5062af1d1b520a209b7cc8df159e",
+      "title": "Parliament approves GH₵421bn expenditure for 2027 financial year - CitiNewsroom.com",
+      "summary": "Parliament approves GH₵421bn expenditure for 2027 financial year &nbsp;&nbsp; CitiNewsroom.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHZrdzYyMGFmd0E3Mk11RWJBWFBTRGd0TTkxX2RtTldoV2tZd2RMekJTX1FfZWU5eEZQekxoWEdUaXNjNjF1ckFMX1V0dHpDajhaSUVDUzVMcThvQUtpUzdrUkhsLTVOYmJ5dGxLZTNubmpfbUYxNkp1LV9McVBvbk9NR0RYdUh2UHJpWTFFWjZ5dFZXRlp5bHVTZ1FDTkZwbTMtUlBJWlg5bnB2cXJB?oc=5",
+      "source": "\"site:citinewsroom.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "cf802d265f7685987f9c47d3c1658610767121d7ef4919ce6e5a5a26d59bb6b4",
+      "title": "Making Ghana a Regional aviation hub – Bice Osei Kuffour writes - CitiNewsroom.com",
+      "summary": "Making Ghana a Regional aviation hub – Bice Osei Kuffour writes &nbsp;&nbsp; CitiNewsroom.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV0R3SDBISkJTcHpYWFJNUUs1Wko5NHJVOU5GWXFsYVpaSFFjajdDYVlnZG5aWUo5dks0Mm1YZldYSWhjMTZicFgxX093Ty1CLXZrejJQR1YybUpOcldac3Q2bHlxYnl0akItQTNkVmlRejlEVC13dWI5bk1rQl9FcnQyM0k0M2dEY0JNcHAyS3VlWm5TbktFcWlGTW14UFVx?oc=5",
+      "source": "\"site:citinewsroom.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "36ab066952e39306707612fd0cfd5e027949ee66c621ed0dfd8c60514835e146",
+      "title": "2027 Budget: Parliament approves GH¢3bn for GoldBod - CitiNewsroom.com",
+      "summary": "2027 Budget: Parliament approves GH¢3bn for GoldBod &nbsp;&nbsp; CitiNewsroom.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3p2ZWZGQlVqSlNyR3NnTGVHUktZODRFbUtaaS1hbUY2SzN5SmdPOVhCSURIN25HeWJXcU9MMU9kX3hqX3Q5Zl93QUg2aWctN090MVNXQTlIRE1saWdGTm9CbjJpdnVtbndxZlpGbmdTVVlrS3FMaV9KWVN1aGdxTmxoTlFjUC14anRrdXJPUDNCb0pQUm9IWA?oc=5",
+      "source": "\"site:citinewsroom.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "6a18952653607fb52b666e9afcbc92009314273e57c84e8aa99572d65fa7d87b",
+      "title": "ECG plans power cuts in Central Region on Monday and Accra West on Tuesday - 3News",
+      "summary": "ECG plans power cuts in Central Region on Monday and Accra West on Tuesday &nbsp;&nbsp; 3News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0J3YTVmbGExMEgzYWVmNTBRYkFaM1RSbjk1dDJZcS1WZ2JHNmZid2JaR3JSZzBlN1NsdkJvdmhOUVRtdzd6NHpuUWRCZW1VbHBYeURVQUh1OGRHSXlXRUpFR3d3ZE8yeFRvSHRLX3lIUHpqS3Zib3F2Mk5QMkRIcjI4WjVVb01oaDFDdVBhaGo?oc=5",
+      "source": "\"site:3news.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "52497a8092da8944dea4f304f1bda9f8f853429fe593378dfb68812eea3fc3f6",
+      "title": "Western Region 2024 Ghana Parliamentary Election Results - 3News",
+      "summary": "Western Region 2024 Ghana Parliamentary Election Results &nbsp;&nbsp; 3News",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52dGU5aGNFR2ZLaEw4RUhhLVdvNHRWT05BV3oybWtvMGVreWZlUFVPN0lfUU9uRzNGaV96bVV1X09acDlYRnRQUlRpT3lta3VRNk1nbWV2MGpnMXlFVTBQUllOVWYtaWZfQUUzZFE3bw?oc=5",
+      "source": "\"site:3news.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "a910dbd7d2d9528cf2674c96f8baa0fef50cab3fd0b441f2bce3c344bc5e205d",
+      "title": "Same family, different party: 9 Ghanaian political families split between NPP, NDC and others - Adomonline.com",
+      "summary": "Same family, different party: 9 Ghanaian political families split between NPP, NDC and others &nbsp;&nbsp; Adomonline.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdWdwNmVFZDdBajdveVpGN0JETjQxcm4tRk1TbDBsbFNSbVpyczVLcjg5dXl4MXZhT19QTjkwM1R5NXJISW9mLUlTZElhMTREdmpFeTE0Uy1Pa2NWTEhUU1ZtWThkU19fNHZmbEgtX0pXSDBoWW54RGEwTGc4QVFLaWZJMHZnWnhWcXdEUXVqM2Juc0twZFRXVjRyNVRqOEZFTTlfTzFxMWttbUw5dXU4a1N0TjQ2MGtoMWc?oc=5",
+      "source": "\"site:adomonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "d330b6e121ddbdd80f6b499d33660888379db04815eade48e9abbcb60a3ead0a",
+      "title": "Suspend TraffiTech fines on roads without proper signage – Bibiani MP - Adomonline.com",
+      "summary": "Suspend TraffiTech fines on roads without proper signage – Bibiani MP &nbsp;&nbsp; Adomonline.com",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWm5wWTlreGp4eEs1eXBnR2VKQjFxaTBEbVUxTXluWXpxTmRpQjYxelpreVNfSjU2Nm14X25wbV9mWUVkR1l3Y0x3dGhJVjVaa1BlWUpaY2JMU1dsWGNrMlFtN2V5RGR1N29HMkxRQlRyd3JiTVVVaVVpWUFxanVzTFlkcDJlbWh5WVhkbUJaWENvZmdYYU5uZzB4SQ?oc=5",
+      "source": "\"site:adomonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "40d6be2310a269d6d2d9a75498a15a06fbb3f66f0aef11f2030cfddd2cea3602",
+      "title": "Sammy Gyamfi mourns NDC founding General Secretary Huudu Yahaya - Adomonline.com",
+      "summary": "Sammy Gyamfi mourns NDC founding General Secretary Huudu Yahaya &nbsp;&nbsp; Adomonline.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaTJTRDllWXhnbDlYS291N2FLTG4tc0VuV2kwOTBMeW9BWmVnZTlkeW94ek9MZ0JXS3NhR2FHNmNpZXluSFZsb3Vrb1h1THltQk83TVNPLWRsQ0lMb1haTzk2d25RYk5qcUVjdGN4WF8xMUNKSThyOGQ0M0dfdWlpWVBVX1pzREZVbmtpTmJRMXByWUtNUVE?oc=5",
+      "source": "\"site:adomonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "8ce2ce383f3ef99e1f4ed354ae5a79ace2ad8e1e1632a9a46b4662fc5db2226f",
+      "title": "ECG deploys emergency teams across Accra ahead of festive season - Adomonline.com",
+      "summary": "ECG deploys emergency teams across Accra ahead of festive season &nbsp;&nbsp; Adomonline.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUXNzV1RPNWQzWEJaMG5MRlVkTk1haXRNTzFQRzBjeU1hOFNXd0pPUk1Hdms0b01VSV9Na3BGNlBFTURqMFYzVmtwWmtYR2Z4WnlXMURaejBHTU5IeVMyM0dqblFLSG5SUjFrS3lSOVlKVmxhSGw4dEhTWEc4MERWbE4yemJEaGRGVzZjWE9wcTVFMXlqOWRV?oc=5",
+      "source": "\"site:adomonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "4d0f02b06bfaf0ec11a07eb879e1a0d0700ba73930546c4004ca3fe781315545",
+      "title": "Ghana, Japan sign agreement for proposed 540-metre Volivo Bridge - Adomonline.com",
+      "summary": "Ghana, Japan sign agreement for proposed 540-metre Volivo Bridge &nbsp;&nbsp; Adomonline.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1hwZXJZMHVsTERLNjF3RXNPMDhGeV9wMTN0aVQ0aFlkTEowajlJNDQ4bklfRnd6eGg3WFdPUFUwUkFuRURReWRFQkZYRjhPTUVmR1Vhdk5iVktoM3FTWFB2RkU5R1BZcmhrNmw3anlkZjhpYmUwNVluTGpqYzU4eXJTWkhUeGozX2s5b0VDamNzeTczSlE?oc=5",
+      "source": "\"site:adomonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "40f10ca719364a8953dd0cb73e463adc5eb2b33aff9363cb76255bcd5730c880",
+      "title": "DPS International Ghana Celebrates Outstanding Student Success At Queen’s Commonwealth Essay Competition 2026 - Peacefmonline.com",
+      "summary": "DPS International Ghana Celebrates Outstanding Student Success At Queen’s Commonwealth Essay Competition 2026 &nbsp;&nbsp; Peacefmonline.com",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNy1uXzlsU2xOY2dZV0F3N1ZQcFdVa09EYUVPcGVtOVZEaDM1eFZldHZkS3htdDZ6ZUNDd28yU1BpMXB0WFJ2Wk5pRERNeGx4TWJQYUYycVFhNjM4bHdfWDdVbFg0UnBTNlJvLTVzR1BDajVqNkxYa0p2T0V0bHNmTjFxNDNDdHYzLUJOYlhtbm1LRGhRaUFOR2FMbEJPVHB1RUs4MlU4ektUcmVyNEczak9UcmF0R0JKaFN1VE9rY0tDYmhRN1B2VU5mMF9mRktDaWxEeWZwV3UySTV1MnB3UEk0VXNIdw?oc=5",
+      "source": "\"site:peacefmonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "95b266aa841ad8b84fdec6a172f3d8cc47b4ebe3531799fbd935f7ae7b8ac161",
+      "title": "ACCA Ghana Summit 2026 Explores New Frontiers In Technology, Sustainability And Accountancy - Peacefmonline.com",
+      "summary": "ACCA Ghana Summit 2026 Explores New Frontiers In Technology, Sustainability And Accountancy &nbsp;&nbsp; Peacefmonline.com",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeGhWQzFBVVBiMlJacks2SDJaTGlBbHpYT1ducTBXVmMxdUwwWDNfcE52TTdBWVhzdWRQeFRPeTlUSy0zZEM1bm1SeGZHSjFfSDNCMDdNSGw3RnROOTdZN0RrS3dWNHlGNmdsMkJDQVNHcHRtYk5zU2VLdk5XRFlHbGlDWFc1MU5nc29KSTlMWEtUZWZvMk5CTTd4cGxsZjdMOUF2bXNPbWpxbzJGRTdyaUZiTFBHUlRXSEVycmp2RE5kZlN6UzhoM3VsdFN1dw?oc=5",
+      "source": "\"site:peacefmonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "3ce5b9b8e40a3c9cf7082a5d506e64c23b207af30ecd62ff6cc57ec5d793cc9f",
+      "title": "GCB Bank Emerges Highest-Ranked Bank in Ghana Club 100, Places Fourth Overall - Peacefmonline.com",
+      "summary": "GCB Bank Emerges Highest-Ranked Bank in Ghana Club 100, Places Fourth Overall &nbsp;&nbsp; Peacefmonline.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTllGQlM4bFFiWk9mdldsNG9TMWVBd293MVk4LU4tbW5tWTJrVkRvcFpVUE5FTkhfWjZ2cGZRd0g5Z1dyS3k5RURERGpUVEp0XzhvMlB6TDdNNVQyRG5xY0gzN1dMTG5ocTFqRzdxeExVbFNhd29nT0lSTXlVU0g2UWZCNUVjOFM2RGdlSXlvSHNVQmNncGRNc25FS251Q2RTS044R1c4NzQ5WDBxUGJhV3o2WWctVFNRb3FEQ3p1aw?oc=5",
+      "source": "\"site:peacefmonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "381e983919637e71bbe6c3aef1a14135b44d7a40438738bca675ba22f40a560f",
+      "title": "Ghana To Suspend Electrictity Exports To Neighnouring Countries - Richmond Rockson - Peacefmonline.com",
+      "summary": "Ghana To Suspend Electrictity Exports To Neighnouring Countries - Richmond Rockson &nbsp;&nbsp; Peacefmonline.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUDV1YWVILUJlT2hCUWIzQV9xTUpIcEZMaGdNYVVISGVUZFJYeDRnSkZPYXItR2plbzhUa3N5Tko3RE1GQmdkTjloaXBLQlI2OUMtNGhvbVFZak1WODFkdjFZckNQLUZDUWZPZlBQeE93N0hNYlhWdVNLZWhPTlh1cENwcml1TTJQeGxYWTVfVERZMFZUQU5WS3VjblVqTmU1UUtjVmxKdzRGdlVYbmViVFpheFZKNkZCc3hSQ1ZvWXIzV1d0?oc=5",
+      "source": "\"site:peacefmonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "06cfa82d69f7909d2fcfbb49994ba6de4732ef375d2481cce8d8a6fe98a3c4b2",
+      "title": "ECG announces power outage in parts of Volta, Accra and Central Region starting Monday, Dec 21: See schedule - Pulse Ghana",
+      "summary": "ECG announces power outage in parts of Volta, Accra and Central Region starting Monday, Dec 21: See schedule &nbsp;&nbsp; Pulse Ghana",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdUxvVF9CRTNWZUdSaTFNaEdFczNNNVlCbGJlbVFTbHVOYVcxMzNLVzM0b3htYVZxS2w0YnBKZzNtR09kWkZMRXFjVzF3WUNPT25tb1Q0RzNzWXA2VUg5ZG8xeUs5MktmaXlJZlowVVZiemdFZVVBdC1XTThZTEVPMVMxQUJVcDhsSk9QcVNlV25KMi1qM1ViR3h2WUZjSG9mMzFaaEpZRkFab2ho?oc=5",
+      "source": "\"site:pulse.com.gh Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "9318c739980b070a032083676e3311c306d99974a3b173a79c3c63f8e9af5b5e",
+      "title": "Kofi Mole reveals how hit song ‘Balotelli’ came about by chance( VIDEO) - Pulse Ghana",
+      "summary": "Kofi Mole reveals how hit song ‘Balotelli’ came about by chance( VIDEO) &nbsp;&nbsp; Pulse Ghana",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQldYS20tNlEzb3BhUVUtb3VkbEtCanZMYWpTNENxN0hYb19BUmZQMXhIS293X2s3OEVyV2FKZnpFUHRoenpyRlVEMUM3bGxTSmprUElQR2xDU0U4Ti1uUUpXam02Ukp2M1hUeUxIeHVRYVZIYzU4b01GZnV1anp4NjZxM0JuWWt4QUt2ZmlqUQ?oc=5",
+      "source": "\"site:pulse.com.gh Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "5e439026192256fed6dfe0e8cf2e3d578a8b1736cbc953f7f527d04191090e70",
+      "title": "ECG completes 104 projects, improve Eastern Region power supply - Ghana News Agency",
+      "summary": "ECG completes 104 projects, improve Eastern Region power supply &nbsp;&nbsp; Ghana News Agency",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZlFNaS1reFZTbF9PQXlTVFpQd0lVYWRrdkpJX1FWUzl3TkluRnhMU01teDlmR0NmY1lqNUFPVlhxUi1YYnJ0X3NVLXp0MXZYbmk2OXJqWVlGZmE4RUVmNDhMQzUweUJNb2M1OEpycVFrczRjeURfVWZtY201ajZ3ZWlkZUdIWGFYNlI5N3VJMktWNDVm?oc=5",
+      "source": "\"site:gna.org.gh Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "29de7f12479c79be1ee75e794988e32c1f7c79530e8dcd8e2df2f1bbfa4603ff",
+      "title": "Motorist demand safety installations on Asitey road after 20 deaths in crash - Ghana News Agency",
+      "summary": "Motorist demand safety installations on Asitey road after 20 deaths in crash &nbsp;&nbsp; Ghana News Agency",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTV83NDFTaHA4QzFxQUsyMF9faTE4U25tZnhkcU5KMllkbHB0TUJlMV9yZ0RtSU5BQWxULXZCSU1iaUpXRVJiM2lpOTNObTdrVkp0TktoRHVTeFZHZEViWm5oSkF6eXVNY1FmbGltblpYRzBtNjl5OWpLS2ZFTGMtWWZDNjBuRVR2NENzVmY4Q2hCZDQ0YjI0dVdTMEs3SjBnay1IWXV0VQ?oc=5",
+      "source": "\"site:gna.org.gh Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "2ac8695386b58b6c53c6acfa944092a233647d3b6cefb0fa8955db741f8f8cd4",
+      "title": "Sustaining investments made in Ghana's healthcare requires prioritisation of resources - WHO Country Rep - OnuaOnline",
+      "summary": "Sustaining investments made in Ghana's healthcare requires prioritisation of resources - WHO Country Rep &nbsp;&nbsp; OnuaOnline",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZVktbWdGWVJOMnBOcGtFdllzTVUtSDV2czlfQ0JzZ0laRVZ6TmJwNW9WOWh1bXZQR3lMdEYyV2ZyY3QzXzlIMS0yNkRhNGRhT2h0a2xBR2VBb2tuREtlRnpHbkZJSG1WS2F5M3c4T2hYOFVyWTN2M3dsU3BwYjUzTkE3Q19TWkJ3M0J5NnJENUNGd3JJU0Vhc2dDeXJyQ3ZhX2QtTmdtS0dQSkhjUGJtcTVhZC1tTkl2bFh1NXptNnFKbms?oc=5",
+      "source": "\"site:onuaonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "acf2fc11c6bd85d43de67fb9cc830ad502b6521d7e57006af74c3e2f76b78b75",
+      "title": "The 9 constitutional amendments made by NDC at its 11th National Delegates Congress - OnuaOnline",
+      "summary": "The 9 constitutional amendments made by NDC at its 11th National Delegates Congress &nbsp;&nbsp; OnuaOnline",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNFRWMGhsRld6WVVSaVdjRGloQWNWek5zMFBKSjNJVmlaaFFYYzFFUFp5M1RGOVFnQnJjZ1RTY3lIQjE3N3hBQzlwZ2w0TDdaUVRlSUpJR0V1Z3czcFhObnlWcnBKU0tHc21zeEc3Z19VN3hXdGZmVUZDZm9RVTd4dS00RVhtN2NxME9rRG5HR01tR2l5TEJnajVXZlY1S0xhV1gtbUg5cC1pLW8?oc=5",
+      "source": "\"site:onuaonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "55df4d224ef9cc25d4915a7bc3b2debd6e766b715eab6bdaecd8e4eb11eadfe9",
+      "title": "E-commerce Archives - OnuaOnline",
+      "summary": "E-commerce Archives &nbsp;&nbsp; OnuaOnline",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iZkY3T3FXNldrUGNkTTR0ZnM0V2k1Rm1rWmhTSkxMbmlGY3ZoUU51ZEkydEdvUnU5MlhIdmlLcFRnQ1dSYkczRHh1U2lFTk0?oc=5",
+      "source": "\"site:onuaonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "2ac879faf783a5dc8491cf55353221f5043af7a7f09662a009efb76737a18667",
+      "title": "Alhaji Hudu Yahaya passes on - Ghanaian Times",
+      "summary": "Alhaji Hudu Yahaya passes on &nbsp;&nbsp; Ghanaian Times",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yZ29kV2hZVHZtaXM0SWZQYVRldHoteEQ4czF2WWdxQXlqdy14cE94Z2tsN0ZiZG5wTjk5aE5kLVRWUkx1c08wQnliS0VUbGRZSFlwc1lmNm1wQVFWN1BSMHZNUWpmOEwzamc?oc=5",
+      "source": "\"site:ghanaiantimes.com.gh Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "4ba567c73257752f6fbc506345feaa1c422166a8246fa871e6b3490d5c8089ac",
+      "title": "Accra traders lament slow Christmas sales despite drop in food prices - Ghanaian Times",
+      "summary": "Accra traders lament slow Christmas sales despite drop in food prices &nbsp;&nbsp; Ghanaian Times",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0tYaV9QcGFFTlg4SThUM3FHcDFYYm1nYnF1ODdabUpSVzRyVHpubmNVVXB0cGJHRkRMVkpSOVBTRl96aUNWeW5XQlFZWUVneVNZdnNQT1VaRlBOdk9iSDd3VXowN3AtdS1QeXFXRzhuQUU5MHhrZnBjd1ZmMzFmWHczd2ZsVkdUN2JPZUNENkhiT0IxbWttWmlLT0lENUND?oc=5",
+      "source": "\"site:ghanaiantimes.com.gh Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "0032eb31cbc934981592da49c65168a08c2c360a68143d7880ea4343b550a8f5",
+      "title": "Unbalanced air: Why Kumasi remains Ghana’s air quality blind spot - Ghanaian Times",
+      "summary": "Unbalanced air: Why Kumasi remains Ghana’s air quality blind spot &nbsp;&nbsp; Ghanaian Times",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdTl3cGtLa3dwQmNDWVFBclZ1VjMydzhUckdZdGN0VHhqS3VyS2ZjaFBIS2ZOSnl4Y2FWdlhyZHNJdWRhMjhiZWxJbUhyRDF5Qi0wUzRCY2QyTFQxSFA5Zy1sZTc3NjFHbkpjRG5pZURrRGpsb3lHVTdZV0czQTh0aHJNZ3BfMHBiQVY2RExOR3Ffc3g2UFRYUA?oc=5",
+      "source": "\"site:ghanaiantimes.com.gh Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "f0f1887c108c21ca76f8690eab580be6e085efdf9b874ba0975d25af2615eb88",
+      "title": "The Price Of Telling The Truth: Ghana Cannot Fight Corruption While Abandoning Those Who Expose It - GBC Ghana Online",
+      "summary": "The Price Of Telling The Truth: Ghana Cannot Fight Corruption While Abandoning Those Who Expose It &nbsp;&nbsp; GBC Ghana Online",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdVpSNFUxRmdGQ25NNkVrall3Q1REbkRKWlFYRzg0X3pfT29OVVl2S0VzTWF5QkJiR0NlM2ljVC14eHB5WXRaejhKWVRsc0cxYWJUTTZYa2ZwUkVTcE9SR0s3a0FkMGY3SEw3a18yS29kR1JHNjctckJaSHJxbUQ2VmFCaGhhdTUyZjdvNk5zZ3Q3N1AxYldiSS1keURmOGVFdHFhOGFNX0dxZDVpRlBWVmhvQ05DUklKemVFSzI4QzA1eXZJQUd4c3BVMkZIMGxvZE9JTTF5QTh4dw?oc=5",
+      "source": "\"site:gbcghanaonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "e8c574b1729b2d1e7c4c6a298fc3245b65d3585b090e73a34565ab77cc55940f",
+      "title": "Ghana calls for bankable projects under China-Africa climate partnership - GBC Ghana Online",
+      "summary": "Ghana calls for bankable projects under China-Africa climate partnership &nbsp;&nbsp; GBC Ghana Online",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzOUs2M3QwRmhlQ1BwdlVRNGxiUThSS29RV21Xd2ZneURsaVNZQ1EwU1dHSUhtWS04aDdXcldlZ0h3M2Z1dmNLa2M5ZWJoZzdqLUMtMC1UUkx3bkVWU29UMXNuVHVpdUZta1Y5SEhQdE5IQQ?oc=5",
+      "source": "\"site:gbcghanaonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "d143d1a862c3433bddfe415663695cd6741bbc4ed47924a934058f9a75383517",
+      "title": "Ghana, Barbados seal new deals to boost health, agriculture and economic ties - GBC Ghana Online",
+      "summary": "Ghana, Barbados seal new deals to boost health, agriculture and economic ties &nbsp;&nbsp; GBC Ghana Online",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY3JPTHNieHpMeUdVQm5IdUQxZ213Wnh1ejM0alE1UXRES0tGekZfaHZBTWxWX05ua0tUT1BmbGZYa01Dd0huVnJRYkl5dHVyMmQ4TXJFdzRYbFhWNzdzNWdrRzM3ellzMk16cHk0QVk4X2lGSjVkdi1NMTE2bXdQYTc2ZFlXOXVybnpOeVhsOU9YOXRaTTdTZGl3Ti1oUXFxeENhZ1hrc3hPVTdvRTB1a2sxYnVyaHBVNHhYNg?oc=5",
+      "source": "\"site:gbcghanaonline.com Ghana\" - Google News",
+      "media": null
+    },
+    {
+      "id": "3d3205b79dd46b3a533a4e003e0844c0166de2bb217afa8c0d512cb063e5e002",
+      "title": "Finance Minister to Present 2027 Budget on November 12 - Ghana News Agency",
+      "summary": "Finance Minister to Present 2027 Budget on November 12 &nbsp;&nbsp; Ghana News Agency",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSENrZEpkRXlTTGJOSmF1V3h4NDdNZGNyTzhBRkVzSThZUXN4eEg1c1F2TWJlczcyRXM2Q0JUUWttTHUxTDZ6azVNX241ZHAwYnhfV3BUOTJFV3Y4RXRpSUozOTdObDNBYllUcG5KMWdzdlBsa2M0R3JEcnNKRmRydVJQZTVpNVBGQmEtOQ?oc=5",
+      "source": "\"Ghana politics government Parliament minister\" - Google News",
+      "media": null
+    },
+    {
+      "id": "8243a11ce3ca257a4cd5cf935745307b1ea4ee7727d9f4d8befe1d0cbc4df2df",
+      "title": "James Agalga takes over from Mahama Ayariga as Majority and Leader of Government Business in Parliament - Graphic Online",
+      "summary": "James Agalga takes over from Mahama Ayariga as Majority and Leader of Government Business in Parliament &nbsp;&nbsp; Graphic Online",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOajRFYVpuQkdFS3FZZHJFYUZZU3RtM2Q5Z1U3N2Z2dDU4azVfNzZiQUctM09hUUxLRFFLb1N2QjF5VlJhenV2bXlJQXdJcVBqMmx6cTlTTFFuYWt3U2xWVUIwcmR6WEpqSTBEYzJwSjJZWDBhOHRSX3YyeDR6Y0ZCNTNzUW41eUR1dUpRUW41NjNSNkVkT1NwSk5yT2VnYnRzYktIWEM1WXVUZVBzOXZXX2duRDBrUjgzNTM0NHNaUXgwZw?oc=5",
+      "source": "\"Ghana politics government Parliament minister\" - Google News",
+      "media": null
+    },
+    {
+      "id": "f6059eea89b094f8ff01e3c361f3caab5ba6c9e18f530b97c658d6ffb0911c70",
+      "title": "The Big Issue: NPP and NDC Communicators Debate Mahama’s Possible Third Term - Modern Ghana",
+      "summary": "The Big Issue: NPP and NDC Communicators Debate Mahama’s Possible Third Term &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZSWNuZnpRRXB6SHFMVXk3WUFyS2JtNl9WUEJDb1pTRFZzb3pWMGhuZHp3TzlMaTlNalpxOTQtY01Kbk9HZVBqUC1JRlR5TXdwVjh2bjNsLUZhU2poOTJSZ0Z3VdIBXEFVX3lxTE9RRnR6WEQ5cnFRRW00QUU4TG9taGl4Z3NrMXFDZlJUX2s4bmdiWjNTYXgxN24tMmVjbEtOT0N3QTRrbkZhcVdwWjA2STd0ZUNDMFQ4M3hBQTIzT3pR?oc=5",
+      "source": "\"Ghana Mahama NDC NPP political controversy\" - Google News",
+      "media": null
+    },
+    {
+      "id": "7b5e9ecd61f13e6ab3cfb5e5e281134465f35e820b579b60684f0a324c70aa39",
+      "title": "How The NDC’s Anti‑Corruption Drive Has Shifted Ghana’s Political Landscape Ahead Of 2028 - Modern Ghana",
+      "summary": "How The NDC’s Anti‑Corruption Drive Has Shifted Ghana’s Political Landscape Ahead Of 2028 &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOVNQalhMbG15VUw2eVNEV3FwZ0JIZ1N3d3VmODBTTGNjTXJPcTI0T3RxRVFBVTFMS1ViejNGMnc1eVY3NGI0UEpCZ1pxU3pLRUlia0VIS0lMVjVxY2ZPVTQ0d0ZFdHN0aHJlWXVPdm0teVdmSDBXcmlObmpIb243NC1CVmc2emdnOHd5cEJDOUtrd1JUeGfSAZQBQVVfeXFMTUlFLTBxX2YtRWxPa3FzaEhaazdUdUlMaGhmbGtlamlHdU90WjAyby1IOWhmYnJOZ0tnUFhDNWI3OVE2TGl2QnJ1U1NWN2ltYzlMR1Jqd21KZEZXcHFGLVhIaTNpSEJLN2ZLb2kzVC1hYncyT1lPUTB6QnNpVGtfRDdxQ2pKZF8xOWdhTUlnU1ZCRHhJWg?oc=5",
+      "source": "\"Ghana Mahama NDC NPP political controversy\" - Google News",
+      "media": null
+    },
+    {
+      "id": "592656bfc78b55005c15547c8f3c88404601d4853bb1e1c6e2ca8d21295bfd3e",
+      "title": "Ghana: Mahama accuses NPP of trying to buy votes with free tablets to students - The Africa Report",
+      "summary": "Ghana: Mahama accuses NPP of trying to buy votes with free tablets to students &nbsp;&nbsp; The Africa Report",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb3lNeUJjc3NMY1FUZjNtRkZwUVQxcE5kWjVZdHNFNElweEFBZHBWaXhBd2NvS1QzT2dMU3JLdTQ4dE0ySHFpNjAzcjB4ckM2Vy11THN4LVRrejBiTkhabDlfbXZTS1lVQURHRC1HTG1Fam1OcWZud2tuU0RJQXl1d0NockZQelpWel8xS3F4MzQycHVHQ2pmeEdSZWFEVjR5c1BvT2VGV3M3S09hMTluQ3d6b09POFRB?oc=5",
+      "source": "\"Ghana Mahama NDC NPP political controversy\" - Google News",
+      "media": null
+    },
+    {
+      "id": "c360e50ecc1d9c09c034793db23adf60e62756954e9f6cd7a88ac2a88ba19695",
+      "title": "Freedom of Speech: The NPP is setting an agenda for the NDC - Modern Ghana",
+      "summary": "Freedom of Speech: The NPP is setting an agenda for the NDC &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWURuUkhORzFXa0dOZjJVQ1liaTZjeHN0NTR5b2ZlYkdLOGZxbk9EdGFKOWdENHhyUjVHTVF2Snp2akE5SjNEdEZPdU1IdkxjWXFWWUFHcnZGbmYwRUppQXRoM1piYmRDWnpfWHZxcWR0VDNUWUFJb2p4RUNkZ3lMZS1TTkdZcUZQcks5N1VObS0xTzdCbU9v0gGWAUFVX3lxTE5EZEt6VVQ3NzdNWWNtdHVDMGFJazNOQ1NJX2tPdktReWs5bnMtMXZkVnJFTmFpX3RUM3lHMm9neVc5SExxdXYxdUctTUV1ZklQQUs0M0xGQ191bEN1cW5WdEc1UWhLSDRjMkJ6VXZicUs0WDFRbVUzMG90VkVRemttZUNjZ2FaR3N1SENtSGctOG5tMUpydw?oc=5",
+      "source": "\"Ghana Mahama NDC NPP political controversy\" - Google News",
+      "media": null
+    },
+    {
+      "id": "2080090a0022650038a69c92970cfc2ffadcdc04c81f945fbe4176d066dac92f",
+      "title": "Shatta Wale's House Lesson: The Interview That Got Ghanaians Talking About Love, Legacy, Responsibility, And What Happens After A Man Is Gone When A Simple Question Becomes A National Conversation - Modern Ghana",
+      "summary": "Shatta Wale's House Lesson: The Interview That Got Ghanaians Talking About Love, Legacy, Responsibility, And What Happens After A Man Is Gone When A Simple Question Becomes A National Conversation &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNUlXOTBDNWs2Uk1FdkR6VGtyaklLR044SFN1SXhORncwRWZwcmxOTUVTVmFIV2lpcDNoc3ZpNkUzUTVqYjB1VHltM0g2a1JqdVA4WFdSdWx2X3NzWjkxYUtLX1JUUnVmOUJwNkIybHN0R2hCc2JETy0wa1dIQ2pvcDFxN3FCTkJvWUp0ejdjTzgyTFBoaUHSAZQBQVVfeXFMTmhvS1NhRkJSOUxrdHNpMmJlR29jTTN3YXEwTW9QX0w4YUlDWDFlbnZ0Z01ZdFlwQ2QyUmltUF9lNk8yWjViYzZQaUVKOUpHWEtDSlprb1lBNkxyLTJzVTdZQ3F4dWJQMGRDSGhfemtCZDRVR0g2TFJobTAwLWd1T2FGMHpZd21nOTlYVEpBRmx4dlRiYg?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "127cbd9e0d07f75e386bb51bee7f6136df36dedaa685afe109a9acee72fe4418",
+      "title": "Shatta Wale Makes Bold Claim About Ghanaian Singers' Earnings Compared to Nigerians - Legit.ng",
+      "summary": "Shatta Wale Makes Bold Claim About Ghanaian Singers' Earnings Compared to Nigerians &nbsp;&nbsp; Legit.ng",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWW40V1IxMmRfaklmeEZtNGc3R29pNFJZSEV4M1FzcUw0azUxdlhNLXBSTUpYaGxxUWhmcHRYM2J4ZjRzZG9mTVVmRzVtLTktV0xSLTRId2JPMzdSXy1pZ2R0ZDlfZWtucjVxS1FURUVubS1pUDNOOXNDV0JvXzEyV296TDBFeTBxaHY4dzV2aHZPYTNGYmFZZFZNcDhJTmJCdGs5dEJUZlFaM3Y4OHBQZjJJQUZvRXo2ckZKcEJ2T18?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "faf619f414ca7d6377de2cb736437470127866971f68dd476723dcd1c211aa61",
+      "title": "\"Painful exit\": Mzbel in tears as her sister dies allegedly linked to Korle Bu - Yen News",
+      "summary": "\"Painful exit\": Mzbel in tears as her sister dies allegedly linked to Korle Bu &nbsp;&nbsp; Yen News",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb1NEbXB3eXdRX0cyMGhPSE1ubmY0SUJNcHV5ck1UUVUydE9OWDlDUlNmRVd4WDVTaE90NVpWQmZQUzZNNEpPNnlrZXduZkdUbTBvRlBfTXJUcWFITWVZMHllZnJNbEc5OGdyS3IzUHl5UnJTQURiR1BVc2dqLUxLdXpsMXdIREdURExqU1VXdFhGUF9YS1J3eU5XS3d4MllJZUlIVnpJNXR3VHR0Y1dVQ0Y2c2dablJNNWhj?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "7d1ee6e12bc19ff15860527947af94417dc278f11b3f4ed96853d4528eb712da",
+      "title": "Alex Ekubo and the Weight of Fame - Modern Ghana",
+      "summary": "Alex Ekubo and the Weight of Fame &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTUxrU245YmkwWUpReWI4TU5hNDJjVS1IQjhzMldFUnl6NjdYU19qc1VaLWFjT1ZSOTJUX0lSVW5ia2ZiXzlhcHdhV0Y0YUcyR2pCQjIwTGs3bC1ad0xpLWgzckhzNjFwX1RZbnViRjBzNGF5T0Y4UlpLOUdmanh3VlBQTS1ud9IBhAFBVV95cUxNRGtLdXFKODR0NjJKRk42Wk1PLWp6cWg0LWpNeE4xd3FUNElGNFJ1MV9jTGhKMXJWWUtzbkZpNUJCWFlSdEY4Qy1BYUZCR01BaGJNZks2MmVVdmFBTlRFSkI2c1EwVTAyQTZkaTZQMlpaRTZqMjlySnFTLUxHUUlyaTBXc28?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "dae244c5d7f266819bf521a4fc8860ff17c3adb6bdade2a087b4940a5d3c8854",
+      "title": "The girl from Kwahu Obomeng: Nana Akua’s inspiring media journey - Asaase Radio",
+      "summary": "The girl from Kwahu Obomeng: Nana Akua’s inspiring media journey &nbsp;&nbsp; Asaase Radio",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXNUaFg1b3VhSUc3SHFIcndkb19HOXMwaEUzX0RQekQtaERiSnZOOE55NVM3eHZZSEc0TkYwcmFvUnlQTGRwR0FjWklTTl9OOFMxZXZEa1pMWElKM3V1YUxFeTZKd3o2X1ZQSVJ1WGNVWHdiS284aERjWnhkNThXMmlWS3pMbzhMbjhhdkNPOWI?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "e7c0bfc73231085d88c5983598c74ec02515afdcd9f11b6836fff41b10a41135",
+      "title": "Pulpit or Showbiz?: Inside the viral antics of Ghana's controversial 'celebrity' pastors - GhanaWeb",
+      "summary": "Pulpit or Showbiz?: Inside the viral antics of Ghana's controversial 'celebrity' pastors &nbsp;&nbsp; GhanaWeb",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdklWVmFqeXlTZ1BUWjNfd2dURVZqel9ZM291Y3VTaGFhdXZXczl0MWlReDhJM1gxb1d0NzdLZXpibkdyTndwb2Fia3djRExFRFRpYy1yV0V4WmZDZHlRYkF3dlRtV25FQ1g2VVhqS2VRUVAyWHVpUVBLUE91aXFrUWFKUUhkOFRpdExFUDBxNDh2aEpGZHRnVGp1VmNOT09IXzNrd0xHalZpa09uWUlTVU1iVDFVamdBM1o4cDRsU3BxMUlVOGxHODlsVHMxZWMzNkk1X2ZJMXV2V3pKWXc?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "92c164470e984ad3d5eb723b360f7c72bb399827077f5d7b1b206b4b0fa71d04",
+      "title": "Your Weekly Pulse: Top 5 entertainment stories in Ghana you may have missed(23- 27 June ) - Pulse Ghana",
+      "summary": "Your Weekly Pulse: Top 5 entertainment stories in Ghana you may have missed(23- 27 June ) &nbsp;&nbsp; Pulse Ghana",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWZRVDY5TVM4RVdaa0trdDRMNzhEOGxQUWlVc0JEdE9sOWx6MWdoUWJhYkYzLU9TXzlqV2JSOU9QRGZyU2FqeU5FS0lOd1NFYS1tOFA0Y0djY2xJMU04NWt2V052SUlfQTBLWFJ4eUgyaUhGRkhSQmVvaUNoSmgxMjZfc25rZUx0eDVrc05fTVZvWHRhSDNIWmRrZFNoYWZ4M1RxOGlYOVJsS3AyZzZzNjA5cFpzeENFQXdmM3ZyT3VIa3lSRlUyLVdLbzNrVVFZ?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "f9cbaea163b868e675c14632a3db5b5d4ad3c38aa84acd05666746683a1985fc",
+      "title": "Jarvis Opens Up on Why Peller Proposed in Ghana Instead of Nigeria Despite Their Popularity at Home - Legit.ng",
+      "summary": "Jarvis Opens Up on Why Peller Proposed in Ghana Instead of Nigeria Despite Their Popularity at Home &nbsp;&nbsp; Legit.ng",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDltSFlwbFRUUENfb3RGNnN5NWJYbVdOcEZwekNCSTFYVTJVZ2M0MjVHbjZzd0FzXzdjQ1dwanJZNjR0OFZzWmFRaDV5SUQzb3h3Sk04S0RWTXE0VUVFX0ZwQUlDdGVfQnQ0OFVNQjE1QVJ6dklKeEx1d2lpVmt1dGVCRl90UjBTSGZXdV9FRVRvVElXalh1cnE3MVpkS2pERGlwWk5wWXM0SVVTNUdJSjJiLXY?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "4089c01017ce34468d9ca346277fa7cfe8c1cd15db35a330602bd82882a3d002",
+      "title": "Fans, Celebrities React as Beverly Afaglo Passes Away - Modern Ghana",
+      "summary": "Fans, Celebrities React as Beverly Afaglo Passes Away &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTEVld3ExaWlwWDhTeFB5X0JzQWY0dzJQbDNjYmIxS1RVeXV4NmZYb3htZkhGREJfZ0JQMWVUY1pISm42RWxUU3JhRGFITjlRQnZ6WHhHTXNEd3gwMW54UjYtUk5zaVo1M1dLV09WZXNSZ2c0TC04eXVYc2JueHNaU2N2Q09xX0lVbGMzS3BPTlFNaVlLd1o3bF9nVFR6dUhFbWfSAaABQVVfeXFMT2hhMUItU0NHZW94STNCU2ZwU1hmdWQwMF9JNkJ6Zzc3bm5pQnBFb3ZaWVJYallZWHl0M2VSaVF4QWtqeHZFaDhzQjA2cHhlY3ppNjNvb25DR0NmWmJFcFlaR2k3V280Nmc0alExTVBJSGI5bGpOek4tRWVtV1F6NEpDTzYzNVVRNXFxdWVtSTJ6OXRsY0tocHl5VThwYTEwTA?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "a04582042a3830ec2a1160e767fb6090bf1fa97c462f58df1e11d478fbba7d87",
+      "title": "“Life is indeed short”: Fans mourn popular actor reportedly passes away - Legit.ng",
+      "summary": "“Life is indeed short”: Fans mourn popular actor reportedly passes away &nbsp;&nbsp; Legit.ng",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcE05YWx2MFJqeDdYVFJSU0tDaUVqemZmck1KWVVUZFE2N3R1Yy1LaDM2RjRmTlk3UHhaei0yQVZGUXhtc1YxXy12cFV0UlpScFJWek9hWV9VZGd0THZmNXMyQk9HaC1ObnI2bjV3MnNfU3FkaFkzSnQ1VHg5MFlJbFZYU0p4dGVfWDBpYWZYTWtyLWlBWEk4a2hIdDF0SktOeVlmcUpTQjhXNVJabHZfd3JQcFQxTDNUMi1BamlKRGhMQQ?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "6895124dec712add78bc2afffd22b2f7b91ae30ab699ad5d9f340a7c7466e2e5",
+      "title": "Fella Makafui rocks stylish black gown designed with glass to an event in the US - Yen News",
+      "summary": "Fella Makafui rocks stylish black gown designed with glass to an event in the US &nbsp;&nbsp; Yen News",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORkZQN0FMN2N6VFAwakNwbmdscDcyNE1vX2NydmtHQllQQmJWUG4yWWlNN2RibzJLRWtWemtlV2xCWGF0UVlfbGNuZjhORFBhT3haZDZmdVJLeDR6eHhZcndReTcyUHhGZXVjUDRpdVRhVExXdm5kRHJKblFBSk95SHJuM21Yd2gtWkgtSDVFR3JaeGFmeW9fWVZyLTctUHhUQncyODJKYU52R1lrWHVUV2hlZnFBd3VjemQzdUxrcS1XdDZ3M0VpbGVFTQ?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "c4d0cd20b96cf36b83a6f6b80cd157dba2b8ebfb3fe450824865b53ff830656b",
+      "title": "Ghanaian TikToker sent to prison over false claims about President Mahama - Legit.ng",
+      "summary": "Ghanaian TikToker sent to prison over false claims about President Mahama &nbsp;&nbsp; Legit.ng",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXo2cWxEMmxYMzB6cGgxZEZyclFJWUtwNjBiTVVVVjRxZjJrZEszZ3dVY04yQWc2RzVjdE1iZkFyS2Y4aFcwMy1aQnJ5OW9WU09JUTR4UG5YM25kMGwtVkEyaGNWWmVOVXF3dkVoT0JkRHQ4R0NacGFlMzVvelF0TC0tX0Y3T2cwZVJZcTJ6b2pfQUt3LTJpMXVOYVRaUXpKck9QeVBIQklleVRSLVJr?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "a4bf4dc2afb663132f08cd6543be7778277b36ca224705829701c450dae69cc8",
+      "title": "GhPage Media to cover Ghana Music Awards USA 2026, FIFA World Cup 2026 - Modern Ghana",
+      "summary": "GhPage Media to cover Ghana Music Awards USA 2026, FIFA World Cup 2026 &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa19IWG1IenFJQ1haMnlTa1RYYVMwbnBBaE9XWlkzNE9BeXJJd2w1TnZFMVF2WnNHWjMzSFdEMVV1SVFpZmRrelNBM3NEWmQ2d1E2UmdObVlyZE9ULTNJbC1EdXJQbFFNZjB3bXZ6NlQyRWdxUG83SS01TG95NVR0UDhaSWNiQTZiNjlIUWk4R0NSSktwc0RKS3YwUdIBmgFBVV95cUxQaXRYTml1NExmNFR6WUYxTm9GZGZ6RUkyN29CdzdTRENfem02VjNmMk9KY2VVMDRNbkxLaDRRbnpSdXlhbGpLX1lXWE9kQ19IR2VUVkNpa3Jhdi1xOFFhaGZFN20xQS05dkkxaWYtUUpWQ1dnZUdRTElBeTZjaTRnOUxndGpEQ3NEWkxWUG91NmxGRThweW9tenZ3?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "cce99162ff555a8033ced80eab562adafc263b9239584b9346cbd5be6ecf694c",
+      "title": "The Girl from Kwahu Obomeng: Nana Akua’s inspiring media journey - GhanaWeb",
+      "summary": "The Girl from Kwahu Obomeng: Nana Akua’s inspiring media journey &nbsp;&nbsp; GhanaWeb",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSFVfSzVWalpWaWF3SjlPcDZsNjd3YU00RHc1YjV2NG1STExOc185cjVUa2NoN2U1OG9OdGVGaDN3dUp6NmRnZ0RuZGZDTUdYRC1NdS1QaE9VNkNTZU9ONmxjWWhaaTV1clp2QTBtQlVSbFNpdGUyUmJpc1dqcXplUENvNW9QYVNMRE5Kcm83VGlTVlpUeGlHOW5fa25McnMtbDBhVmFLNnJMZDVBLUdTUG5WZGtxWVNlUjBB?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "5cd2c31a2e08625360475dcaad111a3fe55d40d40ad7c3f46c53851d83ce3b4b",
+      "title": "Rya, Nyamewaa and Duke unveiled as hosts of 'Extra Xtra Show' - GhanaWeb",
+      "summary": "Rya, Nyamewaa and Duke unveiled as hosts of 'Extra Xtra Show' &nbsp;&nbsp; GhanaWeb",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUklDWkxQTGVWYnZEaERybXJUQ3ZSaVBWV0ZES29JMXptQUhndDdLcUg0MWowZE8tcDk4SldLMVl0MFJzaGkyWE9kdDlzT3VWbHZFbkg1N0JnUldGTkh2VjZCbEZqSEwyMEZvNmxxWEI5N0FQajRMSzhqbnpybC1BdEFnVTEwZzk5Zk9NdUhHNHR2VTBXdFRIX3c5YWNxTzloWFVQUm1KaGs5c3dmNm5jb2ZValVHeEdTb0hF?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "7b01eb1b1cb613e6fa442065d8d45c94c52977f72822efc7f9dacd255ff73e16",
+      "title": "'We don't hear anything about Ghana in Nigerian media' - Nasboi - GhanaWeb",
+      "summary": "'We don't hear anything about Ghana in Nigerian media' - Nasboi &nbsp;&nbsp; GhanaWeb",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjdHbEVxWXIyQW8zMmc1bmstTkhLRjdtSGw3dWlqVngyNk9QcUtEMEtRZWRWajRTUTNGVGI4ZEFoUVI4eFpkMjVsSktyeUFMcGNZYjdFQjFNT2ZFSl90QTg1ZGZxdTRnbEhuSlZaTzRTbzluWjVwR0ZYSi1PdzF3Ukd1Vk5JRUJiTmItZzMxYkxsSHh5REdHR0VHenhpakxBM3lRcFBPMk9VdlN5c255UzZFbUVmQl81WGNoZA?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "9fb5b23f6891d6cd5e7cb0203af8f88821dae1b5dd93188f457c36b337d7218d",
+      "title": "Behind the Mic and Beyond: Becky’s Impact on Ghana’s Entertainment and Media Space - MyJoyOnline",
+      "summary": "Behind the Mic and Beyond: Becky’s Impact on Ghana’s Entertainment and Media Space &nbsp;&nbsp; MyJoyOnline",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWYxeGlkZjdZYUdma2NWWmZaaUc5NjRZWWJXYnhzMEwtcnVocnZ1Y3NFdEhhS0NOckNvMWFvSGctaTRUbVRDYjJPSkhiaHRnamZBNW1SUlhlSWtRUmRWYmtQeUNLblRFVDk5RXpBSWlvUUZnQ3VRMGN0TklYQTQ2RWlNby14TDdqcmF5LWI2RU1oOHVuQi11TGtsQ1dDd0k0UW1DOHp0dDZEMWZD?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "f80c04047653528e9e9941df2cb808c9cdabf69f3d1cf5c46b2a07a29c65b281",
+      "title": "10 Ghanaian celebrities who have kept their relationships private - GhanaWeb",
+      "summary": "10 Ghanaian celebrities who have kept their relationships private &nbsp;&nbsp; GhanaWeb",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbW10UVVhNWdteWNNaFNiT1A5X0dyTjFvS2tZTFYtMzJ0QnU0dHp0R0p1MVdVU0FPZ0hqaHVHcXlqNHBpRE9FMWN2b250cWFCMWtwazE4SEQtR2VpSEN1VWpGUHp0cXRVT2Q4M0daS05RWVN2bTBhNHI2dmNtTVluYmxVM0laTWtQWDRnU01DTzFyQzdDS0V0VTJ6SkxGWnUwZVdwWjdJT2xFNGVGUjBNMXN4UFJNQmF5V1FYVm5QOHZKUkxS?oc=5",
+      "source": "\"Ghana entertainment celebrity gossip\" - Google News",
+      "media": null
+    },
+    {
+      "id": "285f066b5fc81cb0ef95718999688ea3eef029ddfc87cf52316deb48cca3e83d",
+      "title": "Black Sherif tops Spotify Wrapped in Ghana for fifth straight year - 3News",
+      "summary": "Black Sherif tops Spotify Wrapped in Ghana for fifth straight year &nbsp;&nbsp; 3News",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93X29ZZ08xVzlKR3dka05vTmRyWW14ckNQcXUtWXBRamFLYlBKY05OcjBMbUFnYUIydUQ1ZmcyWVFrTWlLZkU4SzdJeEZ1ZmR5bzVVQjROQkI0b1VzUldBSVJzakhfMkNXcUhVa2RrUjR2RjRS?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "974ae2830b207d08021e6df22d8f478d6bd793688838a7754d8c9b548ae627ba",
+      "title": "\"Big loss\": Popular Ghanaian showbiz personality Naa Soka passes away - Yen News",
+      "summary": "\"Big loss\": Popular Ghanaian showbiz personality Naa Soka passes away &nbsp;&nbsp; Yen News",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeXZwd09IQlA5T0pKV210T19nWmJnYnZmcjA4MTFjTUEwcWlWcXFqb2tmTFRBdDB3NHp3VDBWMWxVWUtGZTNwWUhRZUVTMmJzWkV3OFBYdlA3UTBqQmJwTVV1cEtKNTM1SHFJelphbkx1Z0paN3ZVYzdpcGthZW9MNG9fQ283S19MOFFqRG1qQUtiYVBFVm9JMEkxVEx6NGVtUDY5Z1V2cHlUVnlqQmVJTzAtY2UzQVpvdVgxWnA0VFFYbHNQU2c?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "98a557323a436c6030c2fbcbd655706c53f1df91756a247aac45a54ff0a96526",
+      "title": "'Some artistes are selfish' — Slim Buster urges unity and collaboration in Ghana's music industry - 3News",
+      "summary": "'Some artistes are selfish' — Slim Buster urges unity and collaboration in Ghana's music industry &nbsp;&nbsp; 3News",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUVBPUEgzMm5RbF9fN0N2d1hUaHFpSlpPVTMtWVNGVWJDalZyb1BydTlvRkdIRmdlUFlBNkFoOG01Z2ZpakR4cXFoZ1hNdGVYMWMxLUVKWnBTQnpMRHdlVHBGSVpRSWRISlBTZmRsUDNPeGkzY2F6WnJDZURndTl6bm1JSFJxSFJLOFFBYkc4SGNQeEpsdXpHLWFUX01XRjRqblFkeDJLMVdMN3RmcnhrTmdTVmwwaFYwUGM4cERFZXVXZw?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "5684fd4b35d66068af7463294a0413584bb2331ebc912e16348c336b5d8631a8",
+      "title": "Wendy Shay wins Artiste of the Year at Ghana Music Awards USA - Graphic Online",
+      "summary": "Wendy Shay wins Artiste of the Year at Ghana Music Awards USA &nbsp;&nbsp; Graphic Online",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUndmdmVyOWtRQTBUMEJ4N2hnX3loaGJTRlU2RjRvdFh6VXhxZ0ZrRXIyM1BJUTBEcXA3VE9YTW1qRFFlOS1rSUw0aXNwdDJuWkNBTlhQVnVweUlwVVJpMTN2VlpuaWg3Nmd3OUpNTmtRQmlZa2FPVHluU1NXcVlOMEIzSFpueFpCbUM0SFh0UW16WTdXZlJTV3c4LXMxdTBOcTZBWmwxV3RTOGVNNnNrNGpsY1FTT0RRNi1NSQ?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "345a96902e2bb7f611ad5d45945463537db5c4570e4c7dc4bd03f68e647becd8",
+      "title": "Top 10 Ghanaian artistes of the last decade - Pulse Ghana",
+      "summary": "Top 10 Ghanaian artistes of the last decade &nbsp;&nbsp; Pulse Ghana",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmJMM3lYNEJIUk9ZbEhhMy01NzVtRE1mRWJHZ2JVcHNFS1dfWFg5RHV3c0VJZGVuVnl1LXV4SXBYRC12b0F1UTRFYUEwOEplb2RCdEx1aXRhQjJXR1lFRUdiankwMDl3MXMxa1RLUWpldkJ3alVWdWdLX1ZVNml5anhYd0kyUlpTNlBYaHU4OTBBQ09xNUZpZkd3?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "f6bedce0de6aeb8488c4b8a8e76c2b3ea504133dbf9b44e131727bb723285b64",
+      "title": "Exploring Ghana's top trending songs on Spotify - Modern Ghana",
+      "summary": "Exploring Ghana's top trending songs on Spotify &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWXRCalBLT3dhMDRyYUFhby1mZElLNmlrZ0pmeWs2dnVsNHo4NVNpQ2pTVGJDMjEtZk01OV9KNmcteldkTWlxdFRVN2dndW5XNEFyWVh1UGhmdHdXb2VKNGtDRWVRM2FCZ05hbzJZbmJTSGlwcEJIZTBuVjVMVmszYVE3NDZHVm0xbjZ0MjlKSml1ODhza3VGa3RKWnNKcVNG0gGfAUFVX3lxTE1FU08yTUVPWWVxQVh1NXVhNnBIcjBidUMyLTdmX0ZiQkkzYlduM3l3d0ZMRjZoV0JycWRaNlUzXzIyenUtNWttbkRJMG9laHdzc3JRQW5tWExCc1hDaDdkLUh5MVk4OGphWnI5VmctZlhnT3BCWnhwcDc0YUhCaW94RDNyT09CWFZ4SVRabGhRSXZqcWNtdmFDS0hCQ2dCSQ?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "348c0f3f49066da1e93b23e79c197c363c79e4c21cc7278f2faa996cf3d3e414",
+      "title": "2024 Spotify Wrapped: Black Sherif leads the charge as most streamed artiste in Ghana - CitiNewsroom.com",
+      "summary": "2024 Spotify Wrapped: Black Sherif leads the charge as most streamed artiste in Ghana &nbsp;&nbsp; CitiNewsroom.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ3F5Z0ZzVURMeVZwRUtHdDZzQmhuWmNPMWszTnJXSTJxck9GN25ZbHA0TjhBSnp0N0N0bWFuUTAzaXh4eHVlbUxXak1ySHdmYUhLLXRtWDdUSkNLMFVRdDhPNGZ2WFdzZWlfdW1NUWFmVk5BeDFhb3hZOHE5dWxleDhIWXRMNnFkeTY0YU4yNG1Ra2EyeW05OGk5TXM3S3d1NGpnWE1YZUNGZ2pqc1FDLWs4LWZOQWEyRHctTlZBZw?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "ea436d6bf407437e91227b971752e11c724269f60934a4e2d3ccbde272e4fc36",
+      "title": "Anny Osabutey: Flowers for Ghanaian artist and film director Blitz the Ambassador - MyJoyOnline",
+      "summary": "Anny Osabutey: Flowers for Ghanaian artist and film director Blitz the Ambassador &nbsp;&nbsp; MyJoyOnline",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDhVdllqc0xkblBLY3BtT0NLcUZtNnhYRUdwQkxwWmtkVm5JcUJBMDU1bG9tQjFzaTUzN25GT0dDMUZMdDFBT2lnRDRnUGRtWmQ2VFIySHl6b19UR2RObkZSa2VVTE9aLW9pVm03RTJMMVF1S2QtME5xLTlicWc0VlIyVDdUdEtRVlZKY2RfbzlLN1pwcDY5Nm5xdjZkNDhqRE5pcUx2ZEpXTUdhdFE?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "7532b66b568433655c8899f0950b036183fa12621ddf53a248aaa2c31244f12e",
+      "title": "Full List: Winners at TGMA 2026 (27th Telecel Ghana Music Awards) - 3News",
+      "summary": "Full List: Winners at TGMA 2026 (27th Telecel Ghana Music Awards) &nbsp;&nbsp; 3News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSE5xM2xueVFnMHdwRWN4QUJYZzI0UnNnNE03MG92eHdZSnNMOFVDbE9DUEY4WGRRMERHMkFJdjdkcVJsaXcwSDU4MU1ZcXV4Ylc4eTA3OFhhMEFQWGY1NE55YVZWT2JIVlM4UUZkSHBubXJXY1M0eF9vQnlPdlk0RkZKUnVTZ3NIUUh3YmZDVWwwRENJcncyTHVn?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "1a9d5500352a096c657c9adcb653e4ae3e22ff31da578c4b77b412ad125a45f6",
+      "title": "Moliy wins World Artist of the Year at 2026 iHeartRadio music awards - Graphic Online",
+      "summary": "Moliy wins World Artist of the Year at 2026 iHeartRadio music awards &nbsp;&nbsp; Graphic Online",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVd2eUoxUFFIeWNtQWNTb0lkeFdPU3k2YWdCcklKUTBid3N4Q0JkbjNreFV0MTlpUnBUZGZCOEJqbVBmMXZMSzVrS1Rmdy1CSlpoTU1IRTdUUkZGMDE2ZnJKdXFDOWN5N3U2Q1ZjWHoxUUxsT1Bsd29fYXRucHRwMTlUMGp0dVVFUUgzdUlCTEN6RDdGNEJTR1dEOXVYYm5LSzAxaEJ5aW5HV0hIWmFLQmhKdTlLWHY0RXYtQXk2aEh3UzFjMGY0bDJvSHNodkE?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "d1dbaef503ca60c0c19f0ea1b0fc7915c174ecfcb2caa7c1970a2fa2dc169ccb",
+      "title": "Focus on global markets — Camidoh tells Ghanaian musicians - Modern Ghana",
+      "summary": "Focus on global markets — Camidoh tells Ghanaian musicians &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYOTBwMVNnWktONWhRXzRRanQwMjN2UUpubDhyc09PXzg5REd4bmk1TGIzdUZfX0hWd3Fhc2p0N3lUSjBQNkJGTGY0T3pCSXhJZS1TRDNMcy1fbjdMb3g4bml1azNWRl9hX2FJckx4WG9UVDFCaHhKbkUxNTlYNG96YktCaVU4MTIzSFgtY2FITDRUTzJWVW9menlmaGYw0gGfAUFVX3lxTE0xQy1ZZ2lLYWNoVGRUbjlUQjZpdGNnazVwY3NhN21zLXAtRDJ4VXJtUDZZckZUY1N2WVdOOF8xSm9ZdlpGbThsNFJxdExXX2ZLbEszUVpLcThmZDJZV3ItcHdVSTladnZWNW5qdGNmZFdqelJXSWljWEE0ZktZZFNlaUJrS0Z3S2Ytc2wtOVFNYUlJYTJxZXFOLW5tWThudw?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "f4059bbaa91cece18e234bf6215fb9eec03515d0ff4c11b2794b54ae0490e074",
+      "title": "Top Music Promotion Platforms in Ghana Every Artist Should Know (2026) - Modern Ghana",
+      "summary": "Top Music Promotion Platforms in Ghana Every Artist Should Know (2026) &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFB2WjNaa2FxRDZvSWdTSWdvcmFuMDJha1BNS05QZVVrc3p6MTN2bF92aG9VQWJMZ2t2cUtkWEZ6TW9mTFpKLUN2bWNaVFk0dkJVSVBwcWxac2FPaVdxVlFyMHkzX3ZQV0JLTVlacVRjbmdIZ1YzZ0hTSFlDdkxWaENXZ2h1ampIeEdQRHBnVE1ub3ZMYlowR20wSThRd9IBnAFBVV95cUxNempPYUJreEFrY3JfWHhqVGZHOWpJa1ZSc2h4OThsMDlZQy1XWDU5dlM5Z2pfUjRUc2o4UXlfX0lORGhkejlZQmcxV1I5bTVUYmxpSC1DODRxZk5SYTRzYWJvckQ1NG51c3UzNXJpUkZEZ3V6QTdSaGVrUGRKNS1ZRU1RR0JZSUxOS0F0dnRFX2JlVEozWWFKeUkwMms?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "f5a7f25c07911327d92ca1354197e68d7901d42e172ef59cd7bf3b9cb4ec891d",
+      "title": "Maccasio wins Artiste of the Year at maiden Ghana Northern Music awards - Graphic Online",
+      "summary": "Maccasio wins Artiste of the Year at maiden Ghana Northern Music awards &nbsp;&nbsp; Graphic Online",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZkVPRTNHbldtVERKdTBzc21ZbGFKN2pLS3I1Wm9aY2FhVDZhS0pJdjR6VVVzVUROWEpaYlQwQnV1VHhvTG1aLWtUTEFNS2RkNWJ6WGM3dkd6enRuTV9JTEhfVkI3b2xKZHJUZW9YUURaTXFIcS16SFRZUWpRbXBzVUV3YlVQa1lrcEhkRUlHa3RNcm5SQ0k5b0puUHVWRm1VaGdwR2RJUnVpZUdnaHdvck51VndhcGZKV1N4M2lzT3pKTzYxeEtHb09B?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "972e9259a542dedbc52938fba6d264ec10281a7f9a806690bd16506741b0c0c8",
+      "title": "Ghana’s Telcos Owe Musicians and It’s Time to Pay Up - Graphic Online",
+      "summary": "Ghana’s Telcos Owe Musicians and It’s Time to Pay Up &nbsp;&nbsp; Graphic Online",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWU0wQjlqT2R3WnpPX3FBT3lKVWotM2ZoVlVkb1ZkRlFFMFlXY2NBNmt1SnVCYkRkakdXeGxqSUExNVZzUjdJN3RxTEpkQ1lMWjJVOW9xa2JPZkZmTEY3am9IRFpYZERLU0hHb3hKUGVzRmN1NDRGZHBPUHhuVDc4WkNxblpmaEFGV19oNllrUWtsSVpIalcxbzJNWXZhbjhPX2wybEk1di1ueVkxdWc?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "537bca90772c9802bd3f5de7626b5fe845338901dca902c97027146c1f52ec9b",
+      "title": "What’s the fine line between art and politics in Ghana? - Graphic Online",
+      "summary": "What’s the fine line between art and politics in Ghana? &nbsp;&nbsp; Graphic Online",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamJNNTRPODJNLXpVWE5mTG82SzZ6SjdnNWctV2UyMlR0d0NHTU1IajJYaUx0bTlEWENzbjVTYVBVNEhzY3FFNnJHa2l6bUQ1dlduLWxMU0tvblRRTUJNWkRzTzB1QlRqNkdXemNjUmhvT1dUcWVZdnRhMVZLcGxjVVNSczd4YS1ka3pWQkxHUGZHMUQ5T3l4d000R3VaMnRkNktZSkZIZy1TRi1FYTdYUm5R?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "856f7d8e76f12c23a6d828f01b304e23fb0658ca77f88671e7259cda70a1c159",
+      "title": "The Six Ghanaian artists who made huge waves in 2022 - Modern Ghana",
+      "summary": "The Six Ghanaian artists who made huge waves in 2022 &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjNfV3lUdzlCQndtNUZLTVI5V0toZGJ4ejNaWEhUTTdjVC1GYmZpOVl6N1VPTGtyTmhfbHYyWU90YW9hRDZXTl9fVEpVbU9Kcmp2ZjZGTElSZzhfaHdLZm91TGxoWG4zUFg3b2NpaXpvZTR3eE5BMVc3Vk11Q1VON2ZtLWdaSmJVdVN6cXdOTlFzYXBDbnR2S1d4LWVscXppaGfSAaABQVVfeXFMUEZiODdWaEFKajVCREoweDZHNkJoWVY2Ymc0dnZ2SnJCcWJmTWU2aHdycVgyT1lKMFVoWFlDY1RzU1lHMi05ZVFDbjZtRFpnWHNHYXRaa0FzSDhSeTczclZ3c25xa1gtMmZadzllOHJjQ1JYNTNvN3gyY252alVSdDd4TmpIMTlMaE9NSXhZZTFLTFoybUFBVHFVdXJWN01YNA?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "4113c3f62d29450b525d7224b8e95351dc8f68ec5e58c47692751d4091c9f219",
+      "title": "Trending songs in GH - Graphic Online",
+      "summary": "Trending songs in GH &nbsp;&nbsp; Graphic Online",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQk40aFBlVjNSc1p6OEl0NU1FOXpGR2NvZEhYczNmM2dGR2RZbFRKbFlnZzREb3J4eFc5SWxCMmFId0pwZVlPUGZKYXc1LVF2RDRJb095ME5tOE9feGVIaXFYcy1UZVVRQXpCTGlBSFhUd2NYVzJreWlOYXI5UVRTczB3eXhlUQ?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "c5db60d80f980ad664f9c987bfee0626c26f183705cacd7d532817e1174e53ec",
+      "title": "‘Case’ remix is the most popular song in Ghana right now - Mr. Drew - 3News",
+      "summary": "‘Case’ remix is the most popular song in Ghana right now - Mr. Drew &nbsp;&nbsp; 3News",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVdJcEVKNF9YQUdKemxKdm1uV2tTNGVvbHRmT21OeFZ1MldTVXlna0FBVF9NX2V3Y0JjMG85T3FRZVJCUm82aUdJS3B0enc1R3RpVkJ6Wi1seUhtOGlvem51RWhRRVBFMlhXeTNtQlVvR0s3aG9xMVFOby1wVEhMMTZuYVdoQ2xWQ0U5Z29GZzlfQQ?oc=5",
+      "source": "\"Ghana music artist showbiz trending\" - Google News",
+      "media": null
+    },
+    {
+      "id": "2e6140fd55c9c81962801b42c2dd67b81adb6af7a3560206033582b8d6f157a2",
+      "title": "Nana Akua Addo: Ghana fashion icon husband deny allegations of abuse afta trending videos - BBC",
+      "summary": "Nana Akua Addo: Ghana fashion icon husband deny allegations of abuse afta trending videos &nbsp;&nbsp; BBC",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93cXR6aHdqZHJCVFlGbXpSLWFob1p2VXVSZzFEUlRfRmFLY2MyVGs0Q2NrNEpKY1N1Z184blVqS3F1TnYxbWtXMWdFdTFpT2FwX3R3QV93dnBaVjhGNUHSAWNBVV95cUxPMTEwUGVqWk1wNGQ1Y3MyYmZhQ2FucGtoRkdBQ2lJQUp5X0M2dnBNY0dwNW02U2lDNUNyM2YzVlZaUEJCNmFsUVVSdmd6OFdmQlVTTVZOQ3BKOWpvbnhFeEJ6dm8?oc=5",
+      "source": "\"Ghana viral video trending social media\" - Google News",
+      "media": null
+    },
+    {
+      "id": "e605e3ecb4e68294458fe8113fd8eb5353105971e3ce7ffddf807c9456d77cc9",
+      "title": "Ghana's TikToker jail term: a lesson on misinformation for West Africa's social media generation - Modern Ghana",
+      "summary": "Ghana's TikToker jail term: a lesson on misinformation for West Africa's social media generation &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXNzMjFseXlNMzZsSDlkd180QXhLcE9td1BNTzhqMlExS1JqdjlSRHJsdjFlS2dlakhaaUZYY0Z5TDU2OTF3MGNabU1xZE9oRlRWa0M4N1NvejdwU1l1YWJMT0lzcGw3aEx2SlhRWkV1NGpRT2tHRVJ2M1kyT0QydWJheVFJTjZ3eXc2RDU5bXJocXhfcXJycEVR0gGYAUFVX3lxTE1VSEZHaW9KeU1lVDJoQWFEeExWMjY0TC1wMS00a1BpLXFYQkNNaHNja3hJVENCbTNTQ0psbUNFTVdfQVNXRHU2RG9IQWowcWRiU1VvclVwWVlGM1FVT09namxsM1NNT1RCdWdmcEYydHl5bnl1UWNEQ1BhQlJkWXBVY0xPS29PTzN6UDJJZEtnY3FGUWJpX0Na?oc=5",
+      "source": "\"Ghana viral video trending social media\" - Google News",
+      "media": null
+    },
+    {
+      "id": "0ec3514e87b5e58084580d7ee9a51076f1a5dd80eb98ece2d62bf8fa32e93c7c",
+      "title": "FACT-CHECK: Viral Video of Peter Obi Speaking on and Miscalculating Ghana’s Health Budget is Old, Manipulated! - https://factcheckafrica.net/",
+      "summary": "FACT-CHECK: Viral Video of Peter Obi Speaking on and Miscalculating Ghana’s Health Budget is Old, Manipulated! &nbsp;&nbsp; https://factcheckafrica.net/",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb1JtMmFmOXZpdHdoVkN0bnVMTDlsb0lJSS1ZQkpWVG12d2g3WUJZOUlZUnYxWXJIQXRubUhOYzNKVU10eGJNdW9mWlFBNmxhVjZvSnY1ckczTlJndjQ5Z2xRVmprX3NidE9KYWlsdkl0QU5FWGhfOVIydHBLNEVjNXUyb0I3SU5lNmMyYkxTemJGcVpET0Q4NXd2Z0VLVktxTDRkbktGRTNOWndOYW02M3RvOEUwNndVSUxGOFk0X1h2SjY2ZW9MSDRRNjFCRm1k?oc=5",
+      "source": "\"Ghana viral video trending social media\" - Google News",
+      "media": null
+    },
+    {
+      "id": "b5ab5615ae7a2c950a22d6ba8a15d17ab33b771c14f06b54b894b61136793373",
+      "title": "Police arrest 22-year-old over viral TikTok video causing panic - CitiNewsroom.com",
+      "summary": "Police arrest 22-year-old over viral TikTok video causing panic &nbsp;&nbsp; CitiNewsroom.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXVCQTFkbkRhRmRuQ3UxYXdyWjFWbGdtczRXYklTaGZPcDB4am0yZmhCeHFIaDBMTmZWSHBoTy1WbzZhV2F3RnBEUnhua1czZ0xQeFdZaDZvb0YtR1RmS3RUc29sNkc3UHF0d3ladDQ0dTg4VEU2ZWVjam9XRWxiVGFjVXNsWFlqV3lIV05YbWxUYkhKOV9wR1RyYzNsRnN4d0tJ?oc=5",
+      "source": "\"Ghana viral video trending social media\" - Google News",
+      "media": null
+    },
+    {
+      "id": "b64a6981cdedc80a6838f4a8adf69bbffb6e62c0c7ee18ae09c7b2f76b9de7c2",
+      "title": "22-year-old man arrested after posing as bandit in viral video — Police - Modern Ghana",
+      "summary": "22-year-old man arrested after posing as bandit in viral video — Police &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjczMTVSZ2FHN2huazQzXy1RMGtsRUZ3cHoxV1R6by11TEFDRDVxQ1BtVEdvaGRHTWpHTmktLTFqY0lOOERpVWNIakxkUGtDNGhKNkl6d1cwS2ZQM0VKOFpYWFNQQkFFLTRSWkNaN05PQjBmNnNfTTJBYTNfUUFPQk5zZERaWC1UXzM1VHdpcVlpOThEa29XcNIBlwFBVV95cUxQQmxxV3RtNENNUFo3T1JkeDNCdkFPd1FiMDlUZUJNMGRnMnQ5cGdnQ2hYZkFjYUx0b0JEajA3X1JKTGJ1MEE1R3E0T3dOQXhPWUxScnJzN3B0aVl4c1BnclVfVnl6VGluT3BCS0E2aFgtYzI3NjVONjFaLXBGaE5iQlhrbGl5WnV3S1RQbm1fSkxhWlMwWkJR?oc=5",
+      "source": "\"Ghana viral video trending social media\" - Google News",
+      "media": null
+    },
+    {
+      "id": "9db16387bb9e73ff75d737eed5bccd1471b3db33718db5cf06710f73f10c6653",
+      "title": "Anti immigration protesters in South Africa: Ghana meet South African authorities - BBC",
+      "summary": "Anti immigration protesters in South Africa: Ghana meet South African authorities &nbsp;&nbsp; BBC",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZRkluWXNWREJycllOU0R6RGo1WnAtRTBKLXU5MXVsTm5EbjBHTkpPVGFfUXdoOU9zZGZVV19xTnFpclpseS10MXNQcS00anVoOGZRV2FPUkw4WlRL0gFiQVVfeXFMT3J5ejg2Y2ZsOS1ubGU4Z2Y3a1g0c0JadjhOakF0X0Q0TklFX3NQTEtWNXp4QzZYLWctRGpmSTdJTk9NclVlSXp5X3RiYXA4S1o5Z0dfd2RiSV96U1AybHplVlE?oc=5",
+      "source": "\"Ghana viral video trending social media\" - Google News",
+      "media": null
+    },
+    {
+      "id": "576b37aef07662fcfbc61a3b9cd9fefb9afcff6bce5813c2d2ffcf971d43e483",
+      "title": "Prophet Opambour reacts to viral videos involving Ghanaian women and alleged Russian man - Pulse Ghana",
+      "summary": "Prophet Opambour reacts to viral videos involving Ghanaian women and alleged Russian man &nbsp;&nbsp; Pulse Ghana",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0pCdmV5b3FpR2JyUERfUnpTVlQ0TDVLeGxCZWpIR0hsZXg3NUZPTFZRVDFWcHl5aFdzU3F5NXlQeTZBZUtZM3NhNkNxbHE5TzVTZDM5ZVRKRnFlTmt1aUxsU0tFX1BCREhOemV0Z1ByZ054TEJvQk9KNjY5bnVEREgxN3FjR0tqUW05Y3o2QmZURXk5ZzBBMk51d29XVzhkYnpsLXBTN294Nnh6OG01TmdOWXk1Rm95S1k2NEtmbVdETUFiUXg1ekl2NmdhcXFPX1Q0SEF3?oc=5",
+      "source": "\"Ghana viral video trending social media\" - Google News",
+      "media": null
+    },
+    {
+      "id": "6b2fb833e5f89a5e0034aa78ac96461de19f274bcf3d1531689a9f070374bcd2",
+      "title": "John Paintsil's house catches fire: Former Black Stars defender escapes unhurt - Yen News",
+      "summary": "John Paintsil's house catches fire: Former Black Stars defender escapes unhurt &nbsp;&nbsp; Yen News",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMDJaTWxGOHU3d0tHcmQ0aW4wMS10MFdqTFZmOFUwRGFvMFhPdC1kT1lPa056ZlAtMnh3Z3NLNHlPbjczVUlZSFNCOW1LM1doUTJYcG1SWGJTVW11SFU2QWs5bDk3bl85bGxMRkpKa0h2OFBtNzBVVTFUMkp6czZBUzJ1UjZXLUhLSkt0UHprUC1pc0RNTXVmMDM5YVdDNl9YbEltRGN4bUV4b1NaMjZZODQ1RlBvWGN1c0Nv?oc=5",
+      "source": "\"Ghana Black Stars football sports\" - Google News",
+      "media": null
+    },
+    {
+      "id": "7c94918c3237d634386e55125ff0850b2b497eaefd643d7aef613a9581d307cf",
+      "title": "Black Stars: Five-member search committee to submit report to Sports Ministry today - Modern Ghana",
+      "summary": "Black Stars: Five-member search committee to submit report to Sports Ministry today &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjY0RF8yVlh6MEt3QllRR2xSVGtHa3VTMUMxX2RjbUdiS09oamxXREs2U3VMUHUzT01yNldlYklWV0lJWmd2V2tWVmtDMlYyRV9BN3dEc3Ntd0xPMG5WN0t5WWplOG9zazJpdnF6UjM3UmJLWTRjaF91UjV0dGo2Q2syQ3dMdnpOZGx2OUhxWkJMWVJZYWpPck50RTVzUdIBnAFBVV95cUxPMlZvYVo3WVFKM0JlLVUxa3I5QThsa1RXUzBBc2hCVnpObGoyQTM0Z0ExTS0wOUJzTXE1Sjczam15RzQ4cGV0dGNudE9KN0NCb3dGbnZjNmREbUR6bWFYYUVnRXdJSHlCSW0zdzcyTWNWOHhmcWNvLXVrNTg4RzE4YW5selF4XzJvTjQ3X3JRV3VJVUUwQm9vVWhNM2U?oc=5",
+      "source": "\"Ghana Black Stars football sports\" - Google News",
+      "media": null
+    },
+    {
+      "id": "37a27bb501bd51afb7955cf06335066e7eb0b39ba4fb302a7d52328c248e8bc5",
+      "title": "Prez Mahama directs Black Stars' $13m payment into the Ghana Sports Fund - 3News",
+      "summary": "Prez Mahama directs Black Stars' $13m payment into the Ghana Sports Fund &nbsp;&nbsp; 3News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPczA3c2F0Y0tRaDUwd3A3WGNVdkRUX2JkNVRMUl9qbTZ0QWNmYVpjN0xXbG9HV0RKaThGYjJLc2M1Nkd3bk5FU09FUGstMy1lcU0wbER2MGhnZUN3U0lJWi1WaWVLNmdjWUJVQWdwTzFCaTFSSS1JZU01VjNsdEFuV3QyRjNZZXBJMVZfUA?oc=5",
+      "source": "\"Ghana Black Stars football sports\" - Google News",
+      "media": null
+    },
+    {
+      "id": "c0c66b47e35d3d6617f73d9e5c393c80a570d976b07698e3f74a825c038c45f7",
+      "title": "Five-man search committee for new Black Stars Coach - Ghana Football Association",
+      "summary": "Five-man search committee for new Black Stars Coach &nbsp;&nbsp; Ghana Football Association",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRDJSWTJ0XzEtYi1WSjZfTTR4UldZVDl5anNDc3p5aDRMZEI5ZVZ2RUNCaUpERV9KQWZEdy01X3VHd3RXNFFJc3d3NUE1eEJwWU52dURsdXBwUVZVT2hYR3JFSjFsZklqTTQtWnJlYmJySURZWTJkRmdiMzBSemNZb9IBiAFBVV95cUxQWjJnd0xLZWt3a0N6OGhLZkh3UElfWHU1aFJsNlhFYV9xYVlhQXo1cFllZUZhbUl1d0ZjOVNZZ3p6Z3dLVGhjRkxjUlFpMnpVX1ZpV2psYnRsako3eGFjQ0V2b0dsa2Y4UkczWi14MTE4eDd1X1VaY3M1THcyWFpIbTJHT0ZQSmVR?oc=5",
+      "source": "\"Ghana Black Stars football sports\" - Google News",
+      "media": null
+    },
+    {
+      "id": "bba45b7e0017c55030cd8fdbede2f5c8b97f64e524f410cb4e02d4114093a7ad",
+      "title": "Mahama directs $13m Black Stars World Cup money into Sports Fund - GhanaSoccernet",
+      "summary": "Mahama directs $13m Black Stars World Cup money into Sports Fund &nbsp;&nbsp; GhanaSoccernet",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUE9waXFBVTVVZjdpZzVVcjl2M2dTbnZiNG5qbUpkcXJuWm83QjVXa293NGFlWks5RUJUcEctcTg2Yl9pV3U5Y3YxU1dNdlA3TkJOMWRmOHVZcWRBazFVdTVvMm9IZDU5V011OU5GMHA4ZG5DakJ5YXRvY0F1MjJCc0NLOGlzWFJLTTdSd2hXWFhiNWNZ?oc=5",
+      "source": "\"Ghana Black Stars football sports\" - Google News",
+      "media": null
+    },
+    {
+      "id": "556c818451e2db53ff027804ad887fe3979bd15b190401f04eeea7935ee0dd7d",
+      "title": "ANNOUNCEMENT - INTERIM TECHNICAL TEAM FOR BLACK STARS' NOVEMBER INTERNATIONAL FIXTURES - Ghana Football Association",
+      "summary": "ANNOUNCEMENT - INTERIM TECHNICAL TEAM FOR BLACK STARS' NOVEMBER INTERNATIONAL FIXTURES &nbsp;&nbsp; Ghana Football Association",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWDBuQzRhaDBRQ3Zwbl9TS0dDcnU3YXN4djYzLXUwSkIyQlJKV1I1Sy1GbWZ4ZGY5ZEpLZGN1VFhzbkdWSXJ5ejJMLXhOT1hQYk40NzhsclZMMlR5NkNybWpZV0x2Zk9JQXRPU2g1UkgyZkdHTDZUcDJ1MHZWREdOSGZueHA1OUZ5Yk9LbTU5ajkzY2xkMVVqamV0ZThvcXk4Wkd4VjlsUFBHVEXSAbMBQVVfeXFMTXd2MWw4alFsMk5oNGFycEhRaTBYTnViZWppaEdmUHQ1QUdHNE5pbmp2ZlBwczlpZl9QQURrdlBLNVRDd1BVZ1hpZTNNSnVHOExZWGtKeVVHa0RmMjNnSjhNd2lRckZ6aDhnNlo1V2Y4Y0tEMU5JOHFvS19uYV9neWlSOWc2RnV6T3czcFpJbWVwam5mVVBqMU9Xei1PZE42RzlJNDNOS1FOZ2U4T2pueHlvazQ?oc=5",
+      "source": "\"Ghana Black Stars football sports\" - Google News",
+      "media": null
+    },
+    {
+      "id": "24d1aa13717bae9df8b1de28ab39c4ff3c17840bd0c09c67defa282a07c195d2",
+      "title": "Sports Minister directs GFA to dissolve Black Stars technical team - 3News",
+      "summary": "Sports Minister directs GFA to dissolve Black Stars technical team &nbsp;&nbsp; 3News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUF5R21OeGRneTZQZkpFMFlqQXBBejFkUmRXRWZsdFhDUklsSEJyN0RMLWE5ZjNuRzV4aWhWU2h0WGNrNUNMWTdsVVoxSExwZWhVdnNQdGNKX0kwVkFpNGNmNHB0eFhlVDJkSFV0bHZCX0VuWjVHNGNpOTB3QzkzRVFja0tKT0NJN0NrMVlCOXBMVk12dVE?oc=5",
+      "source": "\"Ghana Black Stars football sports\" - Google News",
+      "media": null
+    },
+    {
+      "id": "106b8a363cf32b7968c4f2eaa8ccf7b109dfd3ae0f43a6ca52966d265b3b49e1",
+      "title": "Queiroz exits Ghana as Black Stars crisis deepens - RFI",
+      "summary": "Queiroz exits Ghana as Black Stars crisis deepens &nbsp;&nbsp; RFI",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUVUNWYyTU5TZ19YbVZXVzE3MlJ0Q3FYWXllWlRuVlQ4TnctTnBkOGxVd255MDJVUndxZ2RxV1JmUHB2aFRrSFZUNGNVZGVuZWJheVNsYmdCRldWNFlRczdaWkhWanhVdmx2Z001dVlId2hFMmJRT0tiVmpYdmdtVk1mU1ZiNFB2YWw4QzBRbFg?oc=5",
+      "source": "\"Ghana Black Stars football sports\" - Google News",
+      "media": null
+    },
+    {
+      "id": "097879f941283eec574899713810df97e583fb5c8a93c7ced506fb474a739902",
+      "title": "‘My heart is for Ghana’ – King Samuel Manu opens door to Black Stars call-up - 3News",
+      "summary": "‘My heart is for Ghana’ – King Samuel Manu opens door to Black Stars call-up &nbsp;&nbsp; 3News",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BOWR1b1VndW5vWnlybUVYcHB5a1FQeHJXRkk3YkhJaHNEOTZoOEZCSkxYX3RKY3h3Y2tuOUZkeDZfTlVfelc3TVppZFRoc1FBU3k1WnZyVmVROEtBckZKa0hrazZTa2wzZUlXdFltaDBYTG5palE?oc=5",
+      "source": "\"Ghana Black Stars football sports\" - Google News",
+      "media": null
+    },
+    {
+      "id": "bf9f8af1192ebfefaa8077e7800cae3557b60db6811cc4cef60561c9634721e8",
+      "title": "Ghana Sports Fund to take a share of local and international player transfers - Citi Sports Online",
+      "summary": "Ghana Sports Fund to take a share of local and international player transfers &nbsp;&nbsp; Citi Sports Online",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeWl3WXpVZEwwMng4OS1EaGpoVDc1NDJMUDdSMkFOOTh2YV9EeTFYbWkwb3pJMm9RUXB1SUFqRlF0dzRhbVEyelg2RWxpOGZYekt4Zk1reUdjMVprd01HdjNmVDU5cFlKRjIzeUE4bndpdG5wSk1TS0xOblBmRF9RX0w1bnZVV2YzT0pnRGRfRXRPeFBZaTNXVW5lelVlYkxKd3JmNUdOQk9ZZHBhR242ZXQ4UkRRZw?oc=5",
+      "source": "\"Ghana Premier League players transfers\" - Google News",
+      "media": null
+    },
+    {
+      "id": "115056767c0d8b15070c7570a4fb05524d5a157fe2ed02f8ce4ea20630b4613e",
+      "title": "Sam George announces new data bundles effective July 1 - Modern Ghana",
+      "summary": "Sam George announces new data bundles effective July 1 &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1d2bFM4dnozd3hxR2tZS0hYOUs0UVRvS0tmeFp0MGg1LUI0Q2w0MVZfbFRKVUVQOUR5SW5WMkd1MU91QUlmckZTc1BwWXBKaGZiWGVVZ29IWC13eFZaTlU2WGg5WVd6VE9QMTFZbTlsY3ZHcnJYN1llRkZqU3pHOHNmd2JkbEdFZHdmOVRmNDhlanFHZHpnVtIBlwFBVV95cUxNMkMtSkU0YzVmWTVzWXNITWZyM0t0c3gtVU1JdHlJNkhwVU9fVzlxdXZOdzRYRXpJX1Z1b1JQcnhjOEF6U2RsTGxvcjUzVFFtTWlfeGhnQmVwNDZEdWlKcWkzbTVhZk1hU1NxVE9sNlhhMFd6V2ZkaEFPb211VC1pSGphWFlBMFFwRkJKY2ZzWjBDQXNoR1Qw?oc=5",
+      "source": "\"Ghana MTN Telecel AT Ghana data bundles\" - Google News",
+      "media": null
+    },
+    {
+      "id": "a9ba314731c84402bc8adec6c5febbea597b659c6bf25411a2dfb6f35b86c034",
+      "title": "Cyberattacks Disrupt Ghana's Banking System: Are Customers' Deposits, Personal Information And Financial Security Really Safe? - Modern Ghana",
+      "summary": "Cyberattacks Disrupt Ghana's Banking System: Are Customers' Deposits, Personal Information And Financial Security Really Safe? &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaTVBM1daX3p4Wm14cEpBUE9EWTBGMmVGVWlKRFlLeGt3T3hZOE5Zd2k1Q0VLUGg1NkNPdFdMTEIxN3A5V2swWFM5TlAxbHdNQmVCUE03RWhYSnNmQ3ZGd3ZuelZqQ2VmMlVWcU9lRmdFVEFkd2FrOHpPUDhoY1gwaG14OHQxa2ZYdDh2NGV6S3lCVEZfWFg1StIBlwFBVV95cUxNZXZSTHpBeFZEVTR4eUM0WmNrWHlTRUhzR3NYcC0ySUNOb00zQWNsYXFZVVR3NGhWM1FoZFBFc0RKU0h6dkNpeVF4UG82NlRrQnI3bUhLeDFEWmpoTElQM0RhNFRxS0g4Zms0QTRqMnBJVjhaRXgtTXNnRE5mdnFtbVlGdVFaaE93X1VzclpaSnZWbFVzR21r?oc=5",
+      "source": "\"Ghana technology internet mobile money cybersecurity\" - Google News",
+      "media": null
+    },
+    {
+      "id": "9cb69cd26b2e7734bbab59d872fefab2c32a14e312e362c514f2f6c61667d963",
+      "title": "Lawyer Challenges Two-Year BECE Ban for Early Candidates in High Court - Modern Ghana",
+      "summary": "Lawyer Challenges Two-Year BECE Ban for Early Candidates in High Court &nbsp;&nbsp; Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMEI2SkYwcGRuQnZnNDBRWUIyN3VDcWVmOThTVXp4a1Y0TGJtN1YtLXRPQzJKaDlkbXdmUFlOTWJRZ0YtZ1NtMTVWZnluZzZ3ZUpUMU9DOTRwb2NUOEdMeHJKTXJhUVNqendsaHVuREFxeDZ0Nk01TDRhQnhRTHNrT2w1bE1meGtsQ0NQdExkSklEZk11VWhfRlctTVLSAZsBQVVfeXFMUExMOHJCdUhCbGtFeTk4bWJDdHFWWWEtcjlZNnZxWkkwRkNKbFFrcEQxRElHQVBFY0tWZjRhRjk3R3ZRVUNyclN5dkxweWZfTGo0UUpjcDN0U0p3bUNyRXdzT0JFWDgyQWROci1IZWswSEJ2ams1TFk2Y2l2SWlWSFdYNVZDR29VOVc5bEJUQl9FWjBPWm5URFVFWHM?oc=5",
+      "source": "\"Ghana education GES WAEC schools examinations\" - Google News",
+      "media": null
+    },
+    {
+      "id": "c818e0dbdc364924b278e9126d1b4fab4e45ccb5718f6da4c54dfc62268b2d04",
+      "title": "Ghana Baptist University College offers up to 100% tuition scholarships for 2026 admissions - 3News",
+      "summary": "Ghana Baptist University College offers up to 100% tuition scholarships for 2026 admissions &nbsp;&nbsp; 3News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMzhrbjBJaEFyemlyOUFiUXdWOU84eUN3WHJ2d0xPNEVFZlNsSmozUUxNRzdkU2huT2xuUmxxTlM0VVlEVjRtVERzVDRNaTA1M2N4a2NRNXdvWklJa0xsM0xkdlVMMVlucERzMzQ2amNzRmhUUGNpZTB1dUpqUjVWeDI2TWttaU1KM2tJeFVac0NDMHVGUkt0ZjBRMXpGTjV2NjZ0Q1RuLWFMU2M5UDNCaElfTUJSUGhhWWVmUG1Eb2g?oc=5",
+      "source": "\"Ghana scholarships grants admissions\" - Google News",
+      "media": null
+    },
+    {
+      "id": "c46dfbc3b886828177d677fd3f901b8f1e2568bea207b45d9964f44c7e62f2bd",
+      "title": "Wisconsin University, Ghana: requirements, courses, fees and application - Yen News",
+      "summary": "Wisconsin University, Ghana: requirements, courses, fees and application &nbsp;&nbsp; Yen News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2Y0cFRIZjIyRWF5aWY4NG52cV9lOXRIT1pGTmhNcnVpeEIyUTJpbzF4VVpqMzYtcFc5d0VBQ3A4SU9Kb1VsWlRNLTA1RWpITG83YVJndHpvblRaRGhqa2xrUFlRdkZZU3RCbjdSQlc1TENFZ3hSZFJ3bVVsbTk1TEtQelNnS2h0VHVYZ3pRWTBSenZEeW9JTjZzY3JZUEFraEVPNjI0ZlVqQVR3dW5yU19aN2U?oc=5",
+      "source": "\"Ghana scholarships grants admissions\" - Google News",
+      "media": null
+    },
+    {
+      "id": "ea7dbb60147043a9305eac3e71184f00dbe790295d5ab0dd409acbe5b6fdc029",
+      "title": "Sustaining investments made in Ghana's healthcare requires prioritisation of resources - WHO Country Rep - 3News",
+      "summary": "Sustaining investments made in Ghana's healthcare requires prioritisation of resources - WHO Country Rep &nbsp;&nbsp; 3News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNU4yNjlOek10dDdnSW1uSmlBN0FIZ0hXMkkyMktiS213OVlHSDR0Njd4NHlnLWpDSlJsdVAyblIySWd6UElWdUl0Zm5SS3JtVTVERzRidFlIZTlwbm43Q2ZpTlNobFp6cnpSZE53VUxRbHRCRGJhc00tWndPTWdpR0o3X1pmMjZkbU55Sg?oc=5",
+      "source": "\"Ghana health hospital public health\" - Google News",
       "media": null
     }
   ]
